@@ -1,0 +1,23 @@
+# --{ =-=-=-=-=-=-=-=-=-= ItemJoin's Custom Item Configurations, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
+# See the tutorial page for a more in-depth explanation; https://github.com/RockinChaos/ItemJoin/wiki
+# Join the discord for easy plugin support; https://discord.gg/D5FnJ7C
+# 
+# Modifying the Version will cause this file to break and regenerate.
+items-Version: 8
+items-Delay: 0
+items-Overwrite: false
+items-Spamming: false
+items-RestrictCount: false
+items:
+items:
+  item_1:
+    id: BOOK
+    slot: 0
+    name: '&7&l| &eМеню &7&l|'
+    interact:
+    - 'default: menu'
+    commands-sound: BLOCK_NOTE_BLOCK_PLING
+    commands-cooldown: 0
+    use-cooldown: 0
+    triggers: JOIN
+    itemflags: first-join

@@ -1,0 +1,192 @@
+quests:
+  '1':
+    type: block-break
+    variable: stone
+    name: Шахтер 80 уровня
+    required-progress: 1000
+    points: 100
+    item:
+      material: stone_pickaxe
+      name: '&6&m|=     &r&f Шахтер 80 уровня &6&m    =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСломай &61000 блоков камня'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                  =|'
+  '2':
+    type: craft
+    variable: diamond_chestplate
+    name: Алмазный магнат
+    required-progress: 1
+    points: 50
+    item:
+      material: diamond_chestplate
+      name: '&6&m|=       &r&f Алмазный магнат &6&m       =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСкрафти &6алмазный нагрудник'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+      - ''
+      - '&6&m|=                                      =|'
+  '3':
+    type: block-break
+    variable: ancient_debris
+    name: Илон Маск в аду
+    required-progress: 32
+    points: 100
+    item:
+      material: ancient_debris
+      name: '&6&m|=       &r&f Илон Маск в аду &6&m       =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fДобудь &632 древних обломка'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                     =|'
+  '4':
+    type: craft
+    variable: netherite_ingot
+    name: Черное золото
+    required-progress: 1
+    points: 80
+    item:
+      material: netherite_ingot
+      name: '&6&m|=        &r&f Черное золото &6&m         =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСкрафти &6незеритовый слиток'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a80&f опыта'
+      - ''
+      - '&6&m|=                                      =|'
+  '5':
+    type: kill-mob
+    variable: skeleton
+    name: Снайперская дуэль
+    required-progress: 250
+    points: 100
+    item:
+      material: bow
+      name: '&6&m|= &r&f Снайперская дуэль &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &6250 скелетов'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                             =|'
+  '6':
+    type: kill-mob
+    variable: zombie
+    name: Зомби-апокалипсис
+    required-progress: 300
+    points: 150
+    item:
+      material: zombie_head
+      name: '&6&m|= &r&f Зомби-апокалипсис &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &6300 зомби'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a150&f опыта'
+      - ''
+      - '&6&m|=                             =|'
+  '7':
+    type: kill-mob
+    variable: enderman
+    name: Не смотри ему в глаза
+    required-progress: 32
+    points: 200
+    item:
+      material: ender_pearl
+      name: '&6&m|= &r&f Не смотри ему в глаза &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &632 эндермена'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a200&f опыта'
+      - ''
+      - '&6&m|=                                 =|'
+  '8':
+    type: kill-mob
+    variable: creeper
+    name: Tssss... БУМ!
+    required-progress: 32
+    points: 100
+    item:
+      material: gunpowder
+      name: '&6&m|=      &r&f Tssss... БУМ! &6&m       =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &632 крипера'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '9':
+    type: block-break
+    variable: emerald_ore
+    name: Еврей
+    required-progress: 64
+    points: 300
+    item:
+      material: emerald_ore
+      name: '&6&m|=          &r&f Еврей &6&m          =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fДобудь &664 изумруда'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a300&f опыта'
+      - ''
+      - '&6&m|=                             =|'
+  '10':
+    type: milk
+    variable: none
+    name: Фермер
+    required-progress: 500
+    points: 100
+    item:
+      material: milk_bucket
+      name: '&6&m|=         &r&f Фермер &6&m          =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПодои &6500 коров'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+actions-version: 2

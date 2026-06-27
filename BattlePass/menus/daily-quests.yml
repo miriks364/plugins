@@ -1,0 +1,80 @@
+menu-title: '&0&m|=    &r Ежедневные задания &0&m   =|'
+menu-rows: 6
+
+quest-slots:
+  slots: '20,21,22,23,24,29,30,31,32,33'
+
+menu:
+  '49':
+    item:
+      material: conduit
+      name: '&3&m|=                       =|'
+      lore:
+        - '&f  Вернуться назад'
+        - '&3&m|=                       =|'
+    actions:
+      - '[menu] {portal}'
+      - '[sound] {BLOCK_NOTE_BLOCK_CHIME:1:1}'
+  filler2:
+    slots: fill
+    item:
+      material: air
+  0:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  1:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  9:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+  44:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  53:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  52:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  7:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  8:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  17:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  36:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  45:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  46:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'

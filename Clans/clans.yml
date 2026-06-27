@@ -1,0 +1,16 @@
+clans:
+  acublets:
+    leader: Shaypix
+    co_leader: []
+    members: []
+    prefix: '&cAcublets'
+    pvp: true
+    joins: true
+    balance: 25000
+    max_members: 50
+    prefix_change: 1
+    enemies: []
+    allies: []
+    kills: 0
+    deaths: 3
+    chest_size: 9

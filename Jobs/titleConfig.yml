@@ -1,0 +1,63 @@
+# Title configuration
+# Stores the titles people gain at certain levels.
+# Each title requires to have a name, short name (used when the player has more than 1 job)
+# the colour of the title and the level requirement to attain the title.
+# Colour can ether be a word like Brown, can be color character like &5 or hex color code like {#6600cc}
+# It is recommended but not required to have a title at level 0.
+# Titles are completely optional.
+# Possible variable are {level} to add current jobs level.
+# Optionally you can set different titles based by job.
+#   JobName: Miner
+
+Titles:
+  Newbie:
+    Name: "[Новичек]"
+    ShortName: "{level}"
+    ChatColour: "{#86e400}"
+    levelReq: 0
+  Member:
+    Name: "[Работник]"
+    ShortName: "{level}"
+    ChatColour: "{#147317}"
+    levelReq: 5
+  Trusted:
+    Name: "[Доверенный]"
+    ShortName: "{level}"
+    ChatColour: "{#682995}"
+    levelReq: 15
+  Skilled:
+    Name: "Квалифицированный"
+    ShortName: "{level}"
+    ChatColour: "{#d6e600}"
+    levelReq: 20
+  Proficient:
+    Name: "Умелый"
+    ShortName: "{level}"
+    ChatColour: "{#005b8b}"
+    levelReq: 30
+  Experienced:
+    Name: "Опытный"
+    ShortName: "{level}"
+    ChatColour: "{#4a8784}"
+    levelReq: 40
+  Advanced:
+    Name: "Продвинутый"
+    ShortName: "{level}"
+    ChatColour: "{#ff0025}"
+    levelReq: 50
+  Expert:
+    Name: "Эксперт"
+    ShortName: "{level}"
+    ChatColour: "{#ff7630}"
+    levelReq: 75
+  Intermediate:
+    Name: "Предпрофессиональный"
+    ShortName: "{level}"
+    ChatColour: "{#14c0c0}"
+    levelReq: 100
+  Professional:
+    Name: "Профессионал"
+    ShortName: "{level}"
+    ChatColour: "{#EFD528}"
+    levelReq: 150
+# 16OVcGnvferqcbjKmRqHMkiWnLCizoDyQrPM2p1kxlqPMumDkROs2P9kjy

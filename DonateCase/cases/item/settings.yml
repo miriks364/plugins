@@ -1,0 +1,21 @@
+type: item
+default-menu: default_menu
+animation: RANDOM
+hologram:
+  enabled: false
+  height: 1.5
+  range: 8
+  message:
+  - https://t.me/hplugin
+level-groups:
+  default: 0
+no-key-actions:
+- '[message] #FB9C08&lСЕРВЕР&7: &fКупить #FB9C08ключ &fможно здесь&7: #FB9C08toolrise.space'
+- '[sound] ENTITY_ENDERMAN_TELEPORT'
+open-type: GUI
+cooldown-before-animation: 0
+history-data-size: 10
+display-name: '#FB9C08предметного кейса'
+config:
+  version: 1
+  type: CASE_SETTINGS

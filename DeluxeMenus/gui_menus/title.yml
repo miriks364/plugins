@@ -1,0 +1,783 @@
+menu_title: '&7&l>_ &0Титулы'
+open_command:
+- titul
+- tituls
+- титул
+- титулы
+register_command: true 
+size: 54
+items:
+  'suffix_1_yes':
+    material: emerald_block
+    data: 5
+    slot: 11
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.1
+    display_name: '&fТитул &eБан&6ан'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &eБан&6ан"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &eБан&6ан"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_1_no':
+    material: red_wool
+    data: 14
+    slot: 11
+    priority: 2
+    update: true
+    display_name: '&fТитул &eБан&6ан'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_2_yes':
+    material: emerald_block
+    data: 5
+    slot: 12
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.2
+    display_name: '&fТитул &x&3&6&3&8&3&F&oП&x&6&8&3&8&3&D&oа&x&9&A&3&8&3&C&oл&x&C&B&3&8&3&A&oа&x&F&D&3&8&3&8&oч'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &x&3&6&3&8&3&F&oП&x&6&8&3&8&3&D&oа&x&9&A&3&8&3&C&oл&x&C&B&3&8&3&A&oа&x&F&D&3&8&3&8&oч"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &x&3&6&3&8&3&F&oП&x&6&8&3&8&3&D&oа&x&9&A&3&8&3&C&oл&x&C&B&3&8&3&A&oа&x&F&D&3&8&3&8&oч"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_2_no':
+    material: red_wool
+    data: 14
+    slot: 12
+    priority: 2
+    update: true
+    display_name: '&fТитул &c&oПалач'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_3_yes':
+    material: emerald_block
+    data: 5
+    slot: 13
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.3
+    display_name: '&fТитул &8&mМертвец'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &8&mМертвец&f"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &8&mМертвец"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_3_no':
+    material: red_wool
+    data: 14
+    slot: 13
+    priority: 2
+    update: true
+    display_name: '&fТитул &8&mМертвец'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_4_yes':
+    material: emerald_block
+    data: 5
+    slot: 14
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.4
+    display_name: '&fТитул &2Школьник'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2Школьник"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2Школьник"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_4_no':
+    material: red_wool
+    data: 14
+    slot: 14
+    priority: 2
+    update: true
+    display_name: '&fТитул &2Школьник'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_5_yes':
+    material: emerald_block
+    data: 5
+    slot: 15
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.5
+    display_name: '&fТитул &6🔥'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &6🔥"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &6🔥"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_5_no':
+    material: red_wool
+    data: 14
+    slot: 15
+    priority: 2
+    update: true
+    display_name: '&fТитул &6🔥'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_7_yes':
+    material: emerald_block
+    data: 5
+    slot: 20
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.6
+    display_name: '&fТитул &aNo&2Name'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &aNo&2Name"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &aNo&2Name"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_7_no':
+    material: red_wool
+    data: 14
+    slot: 20
+    priority: 2
+    update: true
+    display_name: '&fТитул &aNo&2Name'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_8_yes':
+    material: emerald_block
+    data: 5
+    slot: 21
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.7
+    display_name: '&fТитул &dЛалка'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &dЛалка"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &dЛалка"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_8_no':
+    material: red_wool
+    data: 14
+    slot: 21
+    priority: 2
+    update: true
+    display_name: '&fТитул &dЛалка'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_9_yes':
+    material: emerald_block
+    data: 5
+    slot: 22
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.8
+    display_name: '&fТитул &e⚡'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &e⚡"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &e⚡"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_9_no':
+    material: red_wool
+    data: 14
+    slot: 22
+    priority: 2
+    update: true
+    display_name: '&fТитул &e⚡'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]' 
+  'suffix_10_yes':
+    material: emerald_block
+    data: 5
+    slot: 23
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.9
+    display_name: '&fТитул &2Кустик'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2Кустик"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2Кустик"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_10_no':
+    material: red_wool
+    data: 14
+    slot: 23
+    priority: 2
+    update: true
+    display_name: '&fТитул &2Кустик'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_11_yes':
+    material: emerald_block
+    data: 5
+    slot: 24
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.10
+    display_name: '&fТитул &2&oОбрыган'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2&oОбрыган"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &2&oОбрыган"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_11_no':
+    material: red_wool
+    data: 14
+    slot: 24
+    priority: 2
+    update: true
+    display_name: '&fТитул &2&oОбрыган'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_13_yes':
+    material: emerald_block
+    data: 5
+    slot: 29
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.11
+    display_name: '&fТитул &cДжокер'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &cДжокер"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &cДжокер"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_13_no':
+    material: red_wool
+    data: 14
+    slot: 29
+    priority: 2
+    update: true
+    display_name: '&fТитул &cДжокер'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_14_yes':
+    material: emerald_block
+    data: 5
+    slot: 30
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.12
+    display_name: '&fТитул &x&8&8&3&B&F&9Б&x&9&7&5&4&F&Aл&x&A&6&6&C&F&Bе&x&B&5&8&5&F&Bс&x&C&4&9&D&F&Cт&x&D&2&B&6&F&Dя&x&E&1&C&E&F&Eш&x&F&0&E&7&F&Eк&x&F&F&F&F&F&Fа'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &x&8&8&3&B&F&9Б&x&9&7&5&4&F&Aл&x&A&6&6&C&F&Bе&x&B&5&8&5&F&Bс&x&C&4&9&D&F&Cт&x&D&2&B&6&F&Dя&x&E&1&C&E&F&Eш&x&F&0&E&7&F&Eк&x&F&F&F&F&F&Fа"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &x&8&8&3&B&F&9Б&x&9&7&5&4&F&Aл&x&A&6&6&C&F&Bе&x&B&5&8&5&F&Bс&x&C&4&9&D&F&Cт&x&D&2&B&6&F&Dя&x&E&1&C&E&F&Eш&x&F&0&E&7&F&Eк&x&F&F&F&F&F&Fа"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_14_no':
+    material: red_wool
+    data: 14
+    slot: 30
+    priority: 2
+    update: true
+    display_name: '&fТитул &x&8&8&3&B&F&9б&x&9&7&5&4&F&Aл&x&A&6&6&C&F&Bе&x&B&5&8&5&F&Bс&x&C&4&9&D&F&Cт&x&D&2&B&6&F&Dя&x&E&1&C&E&F&Eш&x&F&0&E&7&F&Eк&x&F&F&F&F&F&Fа'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_15_yes':
+    material: emerald_block
+    data: 5
+    slot: 31
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.13
+    display_name: '&fТитул &a⭐'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &a⭐"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &a⭐"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_15_no':
+    material: red_wool
+    data: 14
+    slot: 31
+    priority: 2
+    update: true
+    display_name: '&fТитул &a⭐'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_16_yes':
+    material: emerald_block
+    data: 5
+    slot: 32
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.14
+    display_name: '&fТитул &c⚠'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &c⚠"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &c⚠"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_16_no':
+    material: red_wool
+    data: 14
+    slot: 32
+    priority: 2
+    update: true
+    display_name: '&fТитул &c⚠'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'suffix_17_yes':
+    material: emerald_block
+    data: 5
+    slot: 33
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        permission:
+          type: has permission
+          permission: suffix.15
+    display_name: '&fТитул &6Бешеный сыр'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул.'
+    - '&fИмеется ли у вас: &aда&f.'
+    - ''
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &6Бешеный сыр"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_XYLOPHONE'
+    - '[console] lp user %player_name% meta setsuffix " &6Бешеный сыр"'
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fВы изменили свой титул.'
+    - '[close]'
+  'suffix_17_no':
+    material: red_wool
+    data: 14
+    slot: 33
+    priority: 2
+    update: true
+    display_name: '&fТитул &6Бешеный сыр'
+    lore:
+    - ''
+    - '&fВнимание: У вас нет этого титула!'
+    - '&fИмеется ли у вас: &cнет&f.'
+    - ''
+    left_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+    right_click_commands:
+    - '[message] &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fУ вас нет этого титула.'
+    - '[close]'
+  'glass':
+    material: purple_stained_glass_pane
+    display_name: '&6'
+    slots:
+    - 46
+    - 48
+    - 50
+    - 52
+    - 36
+    - 44
+    - 49
+    data: 1
+  'glass1':
+    material: orange_stained_glass_pane
+    display_name: '&6'
+    data: 7
+    slots:
+    - 2
+    - 4
+    - 7
+    - 1
+    - 8
+    - 18
+    - 27
+    - 17
+    - 38
+    - 18
+    - 26
+    - 9
+    - 3
+    - 35
+    - 43
+    - 37
+    - 5
+    - 6
+    - 16
+    - 17
+    - 10
+    - 16
+    - 19
+    - 25
+    - 28
+    - 42
+    - 41
+    - 40
+    - 39
+    - 38
+    - 34
+    - 47
+    - 51 
+  '1':
+    material: spectral_arrow
+    slot: 45
+    display_name: '&6⚡ &#C77843М&#CA5C38е&#CC3F2Eн&#CF2323ю'
+    left_click_commands:
+      - '[openguimenu] menu'
+    right_click_commands:
+      - '[openguimenu] menu' 
+  'close':
+    material: structure_void
+    slot: 53
+    display_name: '&c❌ &#E6727DЗ&#EA5F68а&#EE4C53к&#F3393Fр&#F7262Aы&#FB1315т&#FF0000ь'
+    left_click_commands:
+      - '[close]'
+    right_click_commands:
+      - '[close]'   
+  'clear':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWZkMjQwMDAwMmFkOWZiYmJkMDA2Njk0MWViNWIxYTM4NGFiOWIwZTQ4YTE3OGVlOTZlNGQxMjlhNTIwODY1NCJ9fX0=
+    slot: 40
+    display_name: '&6Стереть титул'
+    lore:
+    - ''
+    - ' &8∙ &aНажмите &fчтобы'
+    - ' &8∙ &cстереть &fданный &eтитул.'
+    - ''
+    - '&c⊡ &fНажмите, чтобы стереть титул.'
+    left_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[message]    &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fИдет &cудаление &fтитула.'      
+    - '[close]'    
+    right_click_commands:
+    - '[sound] BLOCK_NOTE_BLOCK_CHIME 2 1'
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[message]    &#FF4D00&lТ&#FF6B00&lи&#FF8800&lт&#FFA600&lу&#FFC400&lл&#FFE100&lы &#FFFF00&l➸ &fИдет &cудаление &fтитула.'      
+    - '[close]'  
+  '123':
+    material: writable_book
+    slot: 0
+    display_name: '&3 '
+    lore:
+    - '&3 Титулы так-же взяты с'
+    - '&3 сервера &#FF4900&lD&#DB6302&le&#B67D03&lc&#929705&le&#6DB106&ln&#49CB08&lt&#24E509&lM&#00FF0B&lC' 
+    left_click_commands:
+    - '[message] &e🔥 &fАйпи: &emc.decent.su &2| &fСайи: &ewww.decent.su'    
+    - '[close]'
+    right_click_commands:
+    - '[message] &e🔥 &fАйпи: &emc.decent.su &2| &fСайи: &ewww.decent.su'     
+    - '[close]'

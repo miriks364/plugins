@@ -1,0 +1,79 @@
+# 
+#  ExamplePortal:
+#    world: it will be the world name
+#    triggerblock: LAVA # will only be used if the hastriggerblock is true and can be id or text
+#    pos1: # dont mess with the data here, if you do it may stop the portal from working.
+#      X:
+#      Y:
+#      Z:
+#    pos2:
+#      X:
+#      Y:
+#      Z:
+#    destination:
+#      issetpoint: true # if this was false point name would not be used and the coordinates would be saved here, it just adds more customisation.
+#      pointname: examplepoint # if issetpoint is false this wont be here and tppos will be.
+#      tppos:
+#        X:
+#        Y:
+#        Z:
+
+
+endp:
+  world: spawn
+  triggerblock: END_PORTAL
+  destination: мир-края
+  pos1:
+    X: 69
+    Y: 53
+    Z: 39
+  pos2:
+    X: 67
+    Y: 53
+    Z: 37
+rtp:
+  world: spawn
+  triggerblock: WATER
+  pos1:
+    X: 1
+    Y: 56
+    Z: -40
+  pos2:
+    X: -1
+    Y: 52
+    Z: -40
+  portalArgs:
+    command:
+      '1': '#betterrtp player @player world NODELAY IGNORECOOLDOWN'
+    cooldowndelay: '60'
+    delayed: 'false'
+to_spawn_nether:
+  world: world_nether
+  triggerblock: NETHER_PORTAL
+  destination: мир-спавна
+  pos1:
+    X: 5
+    Y: 72
+    Z: -6
+  pos2:
+    X: 4
+    Y: 70
+    Z: -6
+  portalArgs:
+    delayed: 'false'
+    cooldowndelay: '0'
+to_nether:
+  world: spawn
+  triggerblock: NETHER_PORTAL
+  pos1:
+    X: 59
+    Y: 57
+    Z: 40
+  pos2:
+    X: 58
+    Y: 54
+    Z: 40
+  portalArgs:
+    command:
+      '1': world
+# 15NkbcmSeuqpbQiDlQpjLGhUmiBlyzCqPNOS2o1lwKpbLJlMjJNE2O9tiU

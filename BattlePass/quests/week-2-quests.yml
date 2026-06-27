@@ -1,0 +1,192 @@
+quests:
+  '1':
+    type: fish
+    variable: none
+    name: Улов моей мечты
+    required-progress: 64
+    points: 100
+    item:
+      material: fishing_rod
+      name: '&6&m|=   &r&f Улов моей мечты &6&m   =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСлови &664 предмета'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '2':
+    type: smelt
+    variable: iron_ingot
+    name: Металлургический завод
+    required-progress: 64
+    points: 80
+    item:
+      material: iron_ore
+      name: '&6&m|=  &r&f Металлургический завод &6&m  =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПереплавь &664 железной руды'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a80&f опыта'
+      - ''
+      - '&6&m|=                                      =|'
+  '3':
+    type: block-break
+    variable: obsidian
+    name: Ломай меня полностью
+    required-progress: 128
+    points: 300
+    item:
+      material: obsidian
+      name: '&6&m|= &r&f Ломай меня полностью &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСломай &6128 обсидиана'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a300&f опыта'
+      - ''
+      - '&6&m|=                                 =|'
+  '4':
+    type: tame
+    variable: wolf
+    name: Хороший мальчик
+    required-progress: 3
+    points: 10
+    item:
+      material: bone
+      name: '&6&m|=   &r&f Хороший мальчик &6&m   =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПриручи &63 волка'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '5':
+    type: tame
+    variable: cat
+    name: Диснеевская принцесса
+    required-progress: 3
+    points: 100
+    item:
+      material: cod
+      name: '&6&m|= &r&f Диснеевская принцесса &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПриручи &63 кота'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                   =|'
+  '6':
+    type: move
+    variable: none
+    name: Путешественник
+    required-progress: 5000
+    points: 60
+    item:
+      material: leather_boots
+      name: '&6&m|=       &r&f Путешественник &6&m      =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПройди пешком &65000 блоков'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a600&f опыта'
+      - ''
+      - '&6&m|=                                    =|'
+  '7':
+    type: fly
+    variable: none
+    name: Икар
+    required-progress: 10000
+    points: 100
+    item:
+      material: elytra
+      name: '&6&m|=              &r&f Икар &6&m             =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПролети &610000 блоков'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                   =|'
+  '8':
+    type: swim
+    variable: none
+    name: Аквамен?
+    required-progress: 500
+    points: 60
+    item:
+      material: turtle_helmet
+      name: '&6&m|=         &r&f Аквамен? &6&m        =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПроплыви &6500 блоков'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a60&f опыта'
+      - ''
+      - '&6&m|=                               =|'
+  '9':
+    type: kill-mob
+    variable: wither_skeleton
+    name: Костлявая смерть
+    required-progress: 32
+    points: 100
+    item:
+      material: wither_skeleton_skull
+      name: '&6&m|=   &r&f Костлявая смерть &6&m   =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &632 визер-скелета'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                =|'
+  '10':
+    type: kill-mob
+    variable: blaze
+    name: Fire in the hole!
+    required-progress: 128
+    points: 100
+    item:
+      material: blaze_rod
+      name: '&6&m|=    &r&f Fire in the hole! &6&m    =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &6128 ифритов'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+actions-version: 2

@@ -1,0 +1,67 @@
+menu-title: '&0&m|=            &r Награды &0&m           =|'
+menu-rows: 5
+draw-past-max-tier: true 
+hide-tiers-without-rewards: false
+close-on-reward-claim: false 
+
+free-reward-slots:
+  slots: '9...17' 
+
+premium-reward-slots:
+  slots: '27...35'
+
+progress-track-slots:
+  slots: '18...26'
+
+menu:
+  '40':
+    item:
+      material: conduit:0
+      name: '&3&m|=                       =|'
+      lore:
+        - '&f  Вернуться назад'
+        - '&3&m|=                       =|'
+    actions:
+      - '[menu] {portal}'
+      - '[sound] {BLOCK_NOTE_BLOCK_CHIME:1:1}'
+  '36':
+    item:
+      material: red_stained_glass_pane:0
+      name: '&c&m|=                             =|'
+      lore:
+        - '&f  Предыдущая страница'
+        - '&c&m|=                             =|'
+    actions:
+      - '[sound] {BLOCK_NOTE_BLOCK_BANJO:1:1}'
+      - '[menu](page = 1) {portal}'
+      - '[menu](page ! 1) {previous-page}'
+  '44':
+    item:
+      material: lime_stained_glass_pane:0
+      name: '&a&m|=                            =|'
+      lore:
+        - '&f  Следующая страница'
+        - '&a&m|=                            =|'
+    actions:
+      - '[sound] {BLOCK_NOTE_BLOCK_BANJO:1:1}'
+      - '[menu](page = 5) {}'
+      - '[menu](page ! 5) {next-page}'
+  filler:
+    slots: fill
+    item:
+      material: gray_stained_glass_pane:0
+      name: '&f'
+
+static-items:
+  progress-track-locked-item:
+    material: 'light_gray_stained_glass_pane:0'
+    name: '&7&m|=               =|'
+    lore:
+      - '&f  Уровень &c%tier%'
+      - '&7&m|=               =|'
+  progress-track-unlocked-item:
+    material: 'lime_stained_glass_pane:0'
+    name: '&a&m|=               =|'
+    lore:
+      - '&f  Уровень &c%tier%'
+      - '&a&m|=               =|'

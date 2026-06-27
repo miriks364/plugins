@@ -1,0 +1,549 @@
+menu_title: '&0Спавнеры мобов'
+open_command: mob_shop
+size: 53
+items: 
+  'spawner1':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTMzMGFmMTdmODUxMmVkM2I0OWU3OGJjYTdlZjJkODNmMmRjMWU1OThhOGNiNTQyZWNjM2I2YmVjZWU5ZjU3In19fQ==
+    slot: 11
+    display_name: '&6Спавнер слизней'
+    lore:
+    - ''
+    - '&fЦена: &e50&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '50'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e50 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '50'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e50 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% slime 1'
+    - '[console] p take %player_name% 50'
+    right_click_commands:
+    - '[console] ss give %player_name% slime 1'
+    - '[console] p take %player_name% 50'
+  'spawner2':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc3MDU1Y2FkYWNiYjBmOGYzNWMxZDE4YWNjMmVkODZlMGJjYzZkNzNkZGE3MWU0YzU5ZjdlYTI4YjdiMjdiNiJ9fX0=
+    slot: 12
+    display_name: '&6Спавнер скелета'
+    lore:
+    - ''
+    - '&fЦена: &e59&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '59'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e59 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '59'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e59 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% skeleton 1'
+    - '[console] p take %player_name% 59'
+    right_click_commands:
+    - '[console] ss give %player_name% skeleton 1'
+    - '[console] p take %player_name% 59'
+  'spawner3':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWI0NWFhZTI0MTc3OWYwNjE3ZmZhZmY0NjhmM2YyY2Y2NjZkMmY4YTgwMzAwMmY5YWUxYmEwZjE0ZWQ3OWZkZCJ9fX0=
+    slot: 13
+    display_name: '&6Спавнер зимогора'
+    lore:
+    - ''
+    - '&fЦена: &e79&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '79'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e79 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '79'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e79 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% stray 1'
+    - '[console] p take %player_name% 79'
+    right_click_commands:
+    - '[console] ss give %player_name% stray 1'
+    - '[console] p take %player_name% 79'
+  'spawner4':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY0YjRjOTRkZGE5MDllY2M3NzhkYjkzNTcyYjg0N2E1ZGY1MWM0YTQ5ODk0ZDZhOWRmNTliOGRmOTc4NDJjNSJ9fX0=
+    slot: 14
+    display_name: '&6Спавнер зомби-жителя'
+    lore:
+    - ''
+    - '&fЦена: &e550&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '550'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e550 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '550'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e550 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% zombie_villager 1'
+    - '[console] p take %player_name% 550'
+    right_click_commands:
+    - '[console] ss give %player_name% zombie_villager 1'
+    - '[console] p take %player_name% 550'
+  'spawner5':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU4ZTNkZTc3MThhNTQ1NTNkZDJmYzViMjQxNWEwOGIwNWYyMzM5Yjc3MmZlMTgxYjY1YzUwN2ZkYTRlMzRjMSJ9fX0=
+    slot: 15
+    display_name: '&6Спавнер поборника'
+    lore:
+    - ''
+    - '&fЦена: &e249&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e249 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '249'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e249 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% vindicator 1'
+    - '[console] p take %player_name% 249'
+    right_click_commands:
+    - '[console] ss give %player_name% vindicator 1'
+    - '[console] p take %player_name% 249'
+    
+    
+  'spawner6':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODdjNjNkOTA3OWI3NWY5MDk3OTc4M2NmMDdjYTcyNmY2NWUzMDI0NDE1YWM2MjJhN2M5MDZjZDI1MDgyYWYifX19
+    slot: 20
+    display_name: '&6Спавнер криперов'
+    lore:
+    - ''
+    - '&fЦена: &e149&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '149'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e149 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '149'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e149 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% creeper 1'
+    - '[console] p take %player_name% 149'
+    right_click_commands:
+    - '[console] ss give %player_name% creeper 1'
+    - '[console] p take %player_name% 149'
+  'spawner7':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzM3MjIzZDAxOTA2YWI2M2FmMWExNTk4ODM0M2I4NjM3ZTg1OTMwYjkwNWMzNTEyNWI1NDViMzk4YzU5ZTFjNSJ9fX0=
+    slot: 21
+    display_name: '&6Спавнер скелетов-иссушителей'
+    lore:
+    - ''
+    - '&fЦена: &e199&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '199'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e199 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '199'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e199 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% wither_skeleton 1'
+    - '[console] p take %player_name% 199'
+    right_click_commands:
+    - '[console] ss give %player_name% wither_skeleton 1'
+    - '[console] p take %player_name% 199'
+  'spawner8':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzQ0MmMyMjhmMDk5ZmRmYzFjNmI0NmRmYzgwYjI1MmQ4MWY3ZmIxNzM5ZGViMTZlZTdhNTk3YzE3ZjdjOSJ9fX0=
+    slot: 22
+    display_name: '&6Спавнер гастов'
+    lore:
+    - ''
+    - '&fЦена: &e699&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '699'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e699 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '699'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e699 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% ghast 1'
+    - '[console] p take %player_name% 699'
+    right_click_commands:
+    - '[console] ss give %player_name% ghast 1'
+    - '[console] p take %player_name% 699'
+  'spawner9':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTMzYWNhZTZlMDc1YTU3OGNjZmM3ZGMyZDVhMTVkYmNjZmE4ZjU5YzYwOWY5NzAzODg5ZWY1NGM3NDJjNTYifX19
+    slot: 23
+    display_name: '&6Спавнер ифритов'
+    lore:
+    - ''
+    - '&fЦена: &e99&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '99'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e99 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '99'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e99 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% blaze 1'
+    - '[console] p take %player_name% 99'
+    right_click_commands:
+    - '[console] ss give %player_name% blaze 1'
+    - '[console] p take %player_name% 99'
+  'spawner10':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzdjMGQwMTBkZDBlNTEyZmZlYTEwOGQ3YzVmZTY5ZDU3NmMzMWVjMjY2Yzg4NGI1MWVjMGIyOGNjNDU3In19fQ==
+    slot: 24
+    display_name: '&6Спавнер Эндерменов'
+    lore:
+    - ''
+    - '&fЦена: &e159&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '159'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e159 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '159'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e159 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% ender 1'
+    - '[console] p take %player_name% 159'
+    right_click_commands:
+    - '[console] ss give %player_name% ender 1'
+    - '[console] p take %player_name% 159'
+    
+    
+    
+  'spawner11':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTE4NTY1N2MzOGFjZGQ4Zjk1ZTFkMmNkMTExNWJiMGYxMTEzOWFkMmIzY2U0NDIyNjdlNjk3MDZkOTE2ZSJ9fX0=
+    slot: 30
+    display_name: '&6Спавнер Магмовых Кубов'
+    lore:
+    - ''
+    - '&fЦена: &e169&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '169'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e169 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '169'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e169 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% magma_cube 1'
+    - '[console] p take %player_name% 169'
+    right_click_commands:
+    - '[console] ss give %player_name% magma_cube 1'
+    - '[console] p take %player_name% 169'
+  'spawner12':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTQxOWYxNWZmNTRkYWU1ZDA0MGY5YjlkOGViMmE4OTg5ZTY3NjcxMDkyMmEwY2ExNjRkYTYxM2NhNjFlOSJ9fX0=
+    slot: 31
+    display_name: '&6Спавнер Коров'
+    lore:
+    - ''
+    - '&fЦена: &e69&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '69'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e69 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '69'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e69 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% cow 1'
+    - '[console] p take %player_name% 69'
+    right_click_commands:
+    - '[console] ss give %player_name% cow 1'
+    - '[console] p take %player_name% 69'
+  'spawner13':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDQyOWZmMWQyMDE1Y2IxMTM5ODQ3MWJiMmY4OTVmN2I0YzNjY2VjMjAxZTRhZDdhODZmZjI0Yjc0NDg3OGMifX19
+    slot: 32
+    display_name: '&6Спавнер Куриц'
+    lore:
+    - ''
+    - '&fЦена: &e49&fℙ'
+    - ''
+    - '&fНажмите, чтобы купить спавнер'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '49'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e49 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    right_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '49'
+      deny_commands:
+       - '[close]'
+       - '[message] &f⎛&c&l!&f⎠ &fНедостаточно коинов!'
+       - '[message] &f⎛&c&l!&f⎠ &fНужно&f: &6ℙ &e49 &f(У вас &6ℙ &e%playerpoints_points%&f)'
+    left_click_commands:
+    - '[console] ss give %player_name% chicken 1'
+    - '[console] p take %player_name% 49'
+    right_click_commands:
+    - '[console] ss give %player_name% chicken 1'
+    - '[console] p take %player_name% 49'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] unique_shop'
+    right_click_commands:
+    - '[openguimenu] unique_shop'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 48
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'
+  'oplata_info':
+    material: paper
+    slot: 49
+    display_name: '&6Способы оплаты'
+    lore:
+    - '&fЗдесь перечислены, все возможные способы оплаты:'
+    - ''
+    - '&fQiwi, WebMoney, Яндекс Деньги, Альфа-Банк'
+    - '&fVisa, MasterCard, Maestro, Мир'
+    - '&fБилайн, МТС, МегаФон, Теле2'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[close] '
+    right_click_commands:
+    - '[close] '
+  'customize':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQxOWM2ODQ2MTY2NmFhY2Q3NjI4ZTM0YTFlMmFkMzlmZTRmMmJkZTMyZTIzMTk2M2VmM2IzNTUzMyJ9fX0=
+    slot: 50
+    display_name: '&6Кастомизация'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете'
+    - '&fПолностью настроить образ Вашего персонажа'
+    - '&fна сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] customize'
+    right_click_commands:
+    - '[openguimenu] customize'
+
+# 17PIdPolgysKdQkMnKrrNajDoLDCaDEbRtQT2i1OyTroNSngltPv2Y9MkD

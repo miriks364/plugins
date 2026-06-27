@@ -1,0 +1,175 @@
+menu_title: '&0Телепорты'
+open_command: warps
+size: 53
+items: 
+  'case':
+    material: ender_chest
+    slot: 20
+    display_name: '&6Кейсы'
+    lore:
+    - ''
+    - '&fЗдесь Вы сможете открыть кейсы'
+    - '&fИ получить уникальные плюшки'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp case'
+    right_click_commands:
+    - '[player] warp case'
+  'works':
+    material: lectern
+    slot: 21
+    display_name: '&6Работы'
+    lore:
+    - ''
+    - '&fЗдесь Вы сможете найти хобби или'
+    - '&fРаботу, обязательно посетите это место'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp works'
+    right_click_commands:
+    - '[player] warp works'
+  'seller':
+    material: gold_nugget
+    slot: 13
+    display_name: '&6Скупщик'
+    lore:
+    - ''
+    - '&fУ скупщика Вы сможете продать весь хлам'
+    - '&fНо будьте внимательный, хитрый торгашь'
+    - '&fобязательно попробует Вас обмануть!'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp buyer'
+    right_click_commands:
+    - '[player] warp buyer'
+  'magic':
+    material: enchanted_book
+    slot: 14
+    display_name: '&cМаг'
+    lore:
+    - ''
+    - '&fПознай новые чары для твоих предметов'
+    - '&fМаг требует много денег'
+    - '&fНо его зачарования &dуникальны!'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp magic'
+    right_click_commands:
+    - '[player] warp magic'
+  'merchants':
+    material: knowledge_book
+    slot: 22
+    display_name: '&6Торговцы'
+    lore:
+    - ''
+    - '&fТорговцы продают самые уникальные предметы'
+    - '&fНо чтобы стать их клиентом, для начала нужно будет'
+    - '&fзаработать их доверие'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp shop'
+    right_click_commands:
+    - '[player] warp shop'
+  'auc':
+    material: writable_book
+    slot: 12
+    display_name: '&6Аукционист'
+    lore:
+    - ''
+    - '&fНа аукционе Вы сможете продать абсолютно'
+    - '&fПредмет'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp auc'
+    right_click_commands:
+    - '[player] warp auc'
+  'woodcutter':
+    material: wooden_axe
+    slot: 23
+    hide_attributes: true
+    display_name: '&6Работа лесоруба'
+    lore:
+    - ''
+    - '&fРубите дерево,'
+    - '&fи получайте зарплату'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp sawmill'
+    right_click_commands:
+    - '[player] warp sawmill'
+  'miner':
+    material: wooden_pickaxe
+    slot: 24
+    hide_attributes: true
+    display_name: '&6Работа шахтёра'
+    lore:
+    - ''
+    - '&fВскапывайте руду, сдавайте её начальнику'
+    - '&fИ получайте зарплату'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp mine'
+    right_click_commands:
+    - '[player] warp mine'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] menu'
+    right_click_commands:
+    - '[openguimenu] menu'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 49
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'
+
+# 17PldbofgosedDkfnCrBNcjroPDMamEuRWQt2e1KyaryNYnuliPF2r9cke

@@ -1,0 +1,239 @@
+# DO NOT DELETE THIS LINE
+config-version: '2.0'
+
+# ******************************************************
+# * Chatty
+#   Универсальная чат-система для Bukkit-серверов.
+#
+#   Создатель: MrBrikster
+#
+# * Дополнительные зависимости:
+#   Vault, PlaceholderAPI, NameTagEdit.
+# ******************************************************
+
+# * ОСНОВНЫЕ НАСТРОЙКИ
+general:
+  locale: ru
+  priority: high
+  log: true
+  completely-cancel: false
+  keep-old-recipients: true
+  hide-vanished-recipients: true
+  uuid: false
+  bungeecord: false
+
+# * ЧАТЫ
+chats:
+  local:
+    enable: true
+    display-name: 'Локальный'
+    format: '&dЛ&7 &7[&d{prefix}&7 |&r {player}&7] %essentials_vanished% &d&l > &f{message}'
+    range: 50
+    cooldown: 5
+    command: 'localchat'
+    aliases: [ 'lchat' ]
+    permission: false
+  global:
+    enable: true
+    display-name: 'Глобальный'
+    format: '&6Г&7 &7[&6{prefix}&7 |&r {player}&7] %essentials_vanished% &6&l > &f{message}'
+    range: -2
+    symbol: '!'
+    cooldown: 7
+    command: 'globalchat'
+    aliases: [ 'gchat' ]
+    permission: false
+  notify:
+    enable: false
+    format: |
+
+      &7==========================================
+        &c{player}&8: &7{message}
+      &7==========================================
+    range: -3
+    symbol: '$'
+    cooldown: -1
+    sound: CLICK
+    moderation:
+      caps: false
+      swear: false
+      advertisement: false
+    spy: false
+
+# * ЛИЧНЫЕ СООБЩЕНИЯ
+pm:
+  enable: true
+  allow-console: true
+  allow-pm-vanished: false
+  format:
+    recipient: '&d[&6{sender-name}&r &d-›&r &6{recipient-name}&r&d]: &f{message}'
+    sender: '&d[&6{sender-name}&r &d-›&r &6{recipient-name}&r&d]: &f{message}'
+  sound: CLICK
+  sound-volume: 1.0
+  sound-pitch: 1.0
+  commands:
+    msg:
+      enable: true
+      aliases: [ 'message', 'pm', 'm', 'whisper', 'w', 'tell', 't' ]
+    reply:
+      enable: true
+      aliases: [ 'reply' ]
+    ignore:
+      enable: true
+      aliases: [ ]
+
+# * СЛЕЖКА
+spy:
+  enable: true
+  format:
+    chat: '&d[ЛОГ] &r{format}'
+    pm: '&d[ЛОГ] &r{format}'
+
+# * JSON
+json:
+  enable: true
+  suggest: '/m {player} '
+  tooltip:
+    - '&f%luckperms_prefix% &e{player}'
+  mentions:
+    enable: true
+    format: '&6&l@{player}'
+    sound: CLICK
+    sound-volume: 1.0
+    sound-pitch: 1.0
+    allow-vanished: false
+    command: /m {player}
+    suggest: '/m {player}'
+    tooltip:
+    - '&f%luckperms_prefix% &e{player}'
+    - '&fНажмите, чтобы написать личное сообщение.'
+  swears:
+    enable: false
+    tooltip:
+      - '&o{word}'
+      - ''
+      - '&eНажмите, чтобы добавить слово в белый список.'
+    suggest: /swears add {word}
+
+# * УВЕДОМЛЕНИЯ
+notifications:
+  chat:
+    enable: true
+    lists:
+      default:
+        time: 120
+        prefix: '&d&lMineVibe &6►'
+        messages:
+          - '&fДобро пожаловать на &d&lMineVibe&f! Исследуй мир, строй и общайся!'
+          - '&fОзнакомься с правилами сервера: &6/правила'
+          - '&fХочешь изменить настройки? Используй &6/settings'
+          - '&fПосмотри квесты для новичков: &6/quests'
+          - '&fПодпишись на наш Телеграм: &dt.me/MineVibe_ch'
+          - '&fИграй честно и получай удовольствие! &d❤'
+        permission: false
+        random: true
+  actionbar:
+    enable: false
+    time: 60
+    prefix: ''
+    messages:
+      - '&cСервер использует Chatty!'
+      - '&aСервер использует Chatty!'
+    permission: false
+    random: true
+  title:
+    enable: false
+    lists:
+      default:
+        time: 3600
+        messages:
+          - '&d&lMineVibe &fДобро пожаловать на сервер! Используйте &6/menu &fдля основных функций.'
+          - '&d&lMineVibe &fПокупайте донат только на официальном сайте!'
+        permission: false
+        random: false
+  advancements:
+    enable: false
+    lists:
+      default:
+        time: 60
+        messages:
+          - icon: 'minecraft:diamond'
+            header: '&dMineVibe'
+            footer: '&fСпасибо, что играете на нашем сервере!'
+          - icon: 'minecraft:gold_ingot'
+            header: '&6MineVibe'
+            footer: '&fВы можете приобрести донат на нашем сайте!'
+        permission: false
+        random: false
+
+# * МОДЕРАЦИЯ
+moderation:
+  caps:
+    enable: true
+    length: 6
+    percent: 80
+    block: true
+  advertisement:
+    enable: true
+    patterns:
+      ip: '\b((\d{1,2}|2(5[0-5]|[0-4]\d))[._,)(-]+){3}(\d{1,2}|2(5[0-5]|[0-4]\d))(:\d{2,7})?'
+      web: '(?i)\b(https?:\/\/)?[\w\.а-яА-Я-]+\.([a-z]{2,4}|[рР][фФ]|[уУ][кК][рР])\b(:\d{2,7})?(\/\S+)?'
+    block: true
+    replacement: '<РЕКЛАМА>'
+    whitelist:
+      - 'youtube.com'
+      - 'tiktok.com'
+      - 'minevibe.ru'
+      - '192.168.1.1'
+      - '127.0.0.1'
+  swear:
+    enable: false
+    block: true
+    replacement: '<НЕЦЕНЗУРНОЕ ВЫСКАЗЫВАНИЕ, СООБЩЕНИЕ НЕ ОТПРАВЛЕНО>'
+
+# * РАЗНОЕ
+miscellaneous:
+  commands:
+    chat:
+      enable: true
+      aliases: [ 'chats', 'switchchat' ]
+    clearchat:
+      enable: true
+      aliases: [ 'chatclear' ]
+    prefix:
+      enable: true
+      after-prefix: ' '
+      length-limit:
+        min: 3
+        max: 16
+      auto-nte: false
+    suffix:
+      enable: true
+      before-suffix: ' '
+      length-limit:
+        min: 3
+        max: 16
+      auto-nte: false
+  vanilla:
+    join:
+      enable: true
+      message: '&d> &6{prefix} {player}{suffix} &dприсоединился к серверу.'
+      sound-volume: 1.0
+      sound-pitch: 1.0
+      permission: false
+      first-join:
+        message: '&d> &6{prefix} {player}{suffix} &6впервые зашёл на сервер!'
+        sound-volume: 0.5
+        sound-pitch: 1.0
+    quit:
+      enable: true
+      message: '&d> &6{prefix} {player}{suffix} &dпокинул сервер.'
+      sound-volume: 1.0
+      sound-pitch: 1.0
+      permission: false
+    death:
+      enable: false
+      message: '&8> &e{prefix}{player}{suffix} &eумер.'
+      sound-volume: 1.0
+      sound-pitch: 1.0
+      permission: false

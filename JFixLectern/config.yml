@@ -1,0 +1,3 @@
+message: "&cИгрок &e{player} &cПытался крашнуть сревер"
+command: "kick {player} &e&lПопытка крашнуть сервер"
+#

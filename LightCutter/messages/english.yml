@@ -1,0 +1,46 @@
+woodcutter-messages:
+  world-messages:
+    earn: "&c ⛃ &fYou earned &a%amount% per %block%"
+  region-messages:
+    earn: "&c ⛃ &fYou earned &a%amount%"
+    remained: "&c ⛃ &fIt remains to break %number%"
+
+logs-names:
+  oak_log: "&cOak"
+  spruce_log: "&cSpruce"
+  birch_log: "&cBirch"
+  jungle_log: "&cTropical oak"
+  acacia_log: "&cAcacia"
+  dark_log: "&cDark oak"
+
+notification-messages:
+  reload-config: "&aThe configuration has been successfully reloaded"
+  modes:
+    not-survival: "&cTurn on survival mode to start earning" # установите "" для отключения уведомления
+    is-flying: "&cTurn off the flight to start earning" # установите "" для отключения уведомления
+    is-invisible: "&cDisable invisibility to start earning" # установите "" для отключения уведомления
+  region:
+    info: "\n &fName: &e%name% \n &fEarn: &e%earn% \n &fNeed break: &e%break% &fblocks \n &fCooldown: &e%cooldown%\n "
+    added: "&fRegion &e%name% &fsuccessfully &aadded"
+    removed: "&fRegion &e%name% &fsuccessfully &cremoved"
+    exists: "&fRegion &e%name% &falready &cexists"
+    not-exists: "&fRegion &e%name% &fdoes &cnot exist"
+    cooldown: "&fYou can't break blocks %value% seconds"
+  changed:
+    earn: "&aThe cost of the %name% changed to %value%"
+    drop: "&aThe tree drop is set to %value%"
+    cooldown: "&aCooldown in the region %name% changed to %value%"
+    particle:
+      status: "&aEffects %value%"
+      count: "&aThe amount of effect has been changed to %value%"
+    sound:
+      status: "&aSound %value%"
+      volume: "&aSound volume changed to %value%"
+    animation:
+      status: "&aThe animation value is set to %value%"
+      type: "&aAnimation type changed to %value%"
+    regeneration:
+      status: "&aThe regeneration value is set to %value%"
+      time: "&aRegeneration time changed to %value%"
+    need-break: "&aThe number of %value% is set for the %name% region"
+    messages-type: "&aThe type of message output has been changed to %value%"

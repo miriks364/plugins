@@ -1,0 +1,68 @@
+config: # Please do not touch this section
+  version: 27
+  type: lang
+
+# Local Placeholders
+# %casetype% - case type
+# %casetitle% - case title
+# %casedisplayname% - case displayname
+# %key% - number of keys
+# %keys_<casetype>% - number of keys
+# %keys_<casetype>_format% - number of keys with format
+# %player% - player nickname
+
+prefix: '§x§F§B§9§C§0§8&lСЕРВЕР&7:&f '
+no-permission: 'У вас §x§F§B§9§C§0§8недостаточно &fправ!'
+update-check: '&fДоступна §x§F§B§9§C§0§8новая&f версия §x§F§B§9§C§0§8DonateCase'
+case-not-exist: 'Кейса §x§F§B§9§C§0§8%casetype% &fне существует!'
+case-already-exist: 'Кейс с названием §x§F§B§9§C§0§8%casename% &fуже существует!'
+block-already-has-case: 'Данный §x§F§B§9§C§0§8блок&f уже §x§F§B§9§C§0§8зарегистрирован &fкак кейс!'
+case-added: 'Новый §x§F§B§9§C§0§8кейс&f успешно создан!'
+case-removed: 'Кейс был §x§F§B§9§C§0§8удалён'
+block-not-case: 'В этом блоке не §x§F§B§9§C§0§8найдено&f кейса!'
+keys-given: 'Игроку §x§F§B§9§C§0§8%player% &fвыдано §x§F§B§9§C§0§8%key% &fключей'
+keys-given-target: 'Получен ключ для §x§F§B§9§C§0§8%casetitle% &7(x%key%)'
+keys-set: 'Игроку §x§F§B§9§C§0§8%player% &fустановлено §x§F§B§9§C§0§8%key% &fключей!'
+keys-set-target: 'Вам было установлено §x§F§B§9§C§0§8%key% &fключей от кейса §x§F§B§9§C§0§8%casetitle%'
+keys-cleared: 'Игроку §x§F§B§9§C§0§8%player% &fудалены все ключи кейса §x§F§B§9§C§0§8%casetype%'
+all-keys-cleared: 'Все §x§F§B§9§C§0§8ключи&f игроков были §x§F§B§9§C§0§8успешно &fудалены!'
+case-destroy-disallow: 'Купить §x§F§B§9§C§0§8ключи&f для §x§F§B§9§C§0§8кейса&f можно здесь: §x§F§B§9§C§0§8toolrise.space'
+case-opens: '&fПодождите, этот §x§F§B§9§C§0§8кейс &fуже открывается!'
+no-keys: 'Купить §x§F§B§9§C§0§8ключи&f для §x§F§B§9§C§0§8кейса&f можно здесь: §x§F§B§9§C§0§8toolrise.space'
+case-opening: 'Данный §x§F§B§9§C§0§8кейс &fуже открывается!'
+config-reloaded: 'Конфигурация §x§F§B§9§C§0§8успешно &fперезагружена!'
+cases-list: '§x§F§B§9§C§0§8%casename% &7- &r%casetitle% (%num%)'
+number-format-exception: '&fСтрока §x§F§B§9§C§0§8%string%&f не является числом'
+player-not-found: '&fИгрок §x§F§B§9§C§0§8%player%&f не найден!'
+
+help:
+  - '&9/%cmd% help &3- &2Помощь по плагину'
+  - '&9/%cmd% keys &7(&aИгрок&7) &3- &2Показать ключи'
+  - '&9/%cmd% opencase &7(&aТип Кейса&7) &3- &2Открыть кейс'
+  - '&9/%cmd% cases &3- &2Показать все возможные кейсы'
+  - '&9/%cmd% create &7(&aТип кейса&7) (&aНазвание кейса&7) &3- &2Установить кейс &7(&6Смотрите на блок&7)'
+  - '&9/%cmd% delete &7[&aНазвание кейса&7] &3- &2Удалить кейс &7(&6Смотрите на кейс&7)'
+  - '&9/%cmd% givekey &7(&aИгрок&7) &7(&aТип Кейса&7) &7(&aКлючи&7) &3- &2Выдать ключи игроку'
+  - '&9/%cmd% setkey &7(&aИгрок&7) &7(&aТип Кейса&7) &7(&aКлючи&7) &3- &2Установить ключи игроку'
+  - '&9/%cmd% delkey &7(&aИгрок&7) &7(&aТип Кейса&7) &3- &2Удалить все ключи игроку'
+  - '&9/%cmd% delkey all &3- &2Удалить все ключи всем игрокам'
+  - '&9/%cmd% reload &3- &2Перезапустить конфиг'
+
+help-addons:
+  format:
+    addon-name: '&6%addon%'
+    addon-description: '&3- &2%description%'
+    addon-command: '&9/dc %cmd% %args% %description%'
+
+help-player:
+  - '&9/%cmd% help &3- &2Помощь по плагину'
+  - '&9/%cmd% keys &3- &2Показать свои ключи'
+  - '&9/%cmd% opencase &7(&aТип Кейса&7) &3- &2Открыть кейс'
+
+my-keys:
+  - '&7Ваши ключи:'
+  - '&c&lДонат-&a&lКейс &7- &a%keys_case% &7ключей'
+
+player-keys:
+  - '&7Ключи для %player%:'
+  - '&c&lДонат-&a&lКейс &7- &a%keys_case% &7ключей'

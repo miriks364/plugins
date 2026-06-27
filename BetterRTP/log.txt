@@ -1,0 +1,33 @@
+2026-06-16 01:40:34 [INFO]: Loading Overrides...
+2026-06-16 01:40:34 [INFO]: Loading World Types...
+2026-06-16 01:40:34 [INFO]: - World Type for 'world' set to 'NORMAL'
+2026-06-16 01:40:34 [INFO]: - World Type for 'world_nether' set to 'NETHER'
+2026-06-16 01:40:34 [INFO]: - World Type for 'world_the_end' set to 'NORMAL'
+2026-06-16 01:40:34 [INFO]: Loading Defaults...
+2026-06-16 01:40:34 [INFO]: Loading Custom Worlds...
+2026-06-16 01:40:34 [INFO]: [WARN] - Custom World 'custom_world_1' was not registered because world does NOT exist
+2026-06-16 01:40:34 [INFO]: [WARN] - Custom World 'other_custom_world' was not registered because world does NOT exist
+2026-06-16 01:40:34 [INFO]: Loading Locations...
+2026-06-16 01:40:34 [INFO]: - Loading Location world:
+2026-06-16 01:40:34 [INFO]: - - World: world
+2026-06-16 01:40:34 [INFO]: - - World: 0
+2026-06-16 01:40:34 [INFO]: - - CenterZ: 0
+2026-06-16 01:40:34 [INFO]: - - MaxRadius: 2000
+2026-06-16 01:40:34 [INFO]: - - MinRad: 5
+2026-06-16 01:40:34 [INFO]: - - Shape: SQUARE
+2026-06-16 01:40:34 [INFO]: - - MinY: 0
+2026-06-16 01:40:34 [INFO]: - - MaxY: 320
+2026-06-16 01:40:34 [INFO]: - - Cooldown: 300
+2026-06-16 01:40:34 [INFO]: - Location 'world' registered
+2026-06-16 01:40:45 [INFO]: Database COOLDOWN:world configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database PLAYERS:Players configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database COOLDOWN:world_nether configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database COOLDOWN:world_the_end configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database COOLDOWN:spawn configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database COOLDOWN:test configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database QUEUE:Queue configured and loaded!
+2026-06-16 01:40:45 [INFO]: Database CHUNK_DATA:ChunkData configured and loaded!
+2026-06-16 01:40:46 [INFO]: Attempting to queue up some more safe locations...
+2026-06-16 01:40:47 [INFO]: Queueing paused, max queue limit reached!
+2026-06-16 13:49:46 [INFO]: -Removed a queue Location{world=CraftWorld{name=world},x=304.5,y=63.0,z=-486.5,pitch=0.42522,yaw=338.63962}
+2026-06-28 02:23:08 [INFO]: Disabling BetterRTP v3.6.12

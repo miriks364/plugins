@@ -1,0 +1,16 @@
+location: spawn:-45.542:54.000:47.532
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: "&6&l=========== Лесопилка ==========="
+    height: 0.23
+  - content: "&f&l* &eРуби деревья и получайте за это деньги"
+    height: 0.23
+  - content: "&6&l================================"
+    height: 0.23
+  actions: {}

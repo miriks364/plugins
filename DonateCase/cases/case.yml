@@ -1,0 +1,181 @@
+config:
+  version: 13
+  type: old_case
+case:
+  Animation: POP
+  Hologram:
+    Toggle: false
+    Height: 1.5
+    Range: 8
+    Message:
+    - https://t.me/hplugin
+  OpenType: GUI
+  NoKeyActions:
+  - '[message] #FB9C08&lСЕРВЕР&7: &fКупить #FB9C08ключ &fможно здесь&7: #FB9C08toolrise.space'
+  - '[sound] ENTITY_ENDERMAN_TELEPORT'
+  HistoryDataSize: 10
+  CooldownBeforeAnimation: 0
+  LevelGroups:
+    default: 0
+  DisplayName: '#FB9C08основной кейс'
+  Gui:
+    Title: '&0ToolRise &8| &0Кейсы'
+    Size: 54
+    UpdateRate: 300
+    Items:
+      '1':
+        Material:
+          ID: CHAIN
+          DisplayName: '#FB9C08✰ &fСайт&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          Enchanted: false
+          Lore: []
+          ModelData: -1
+        Slots:
+        - 18
+        - 26
+        - 27
+        - 35
+        Type: DEFAULT
+        Enchanted: false
+        Lore: []
+        ModelData: -1
+      '2':
+        Material:
+          ID: ORANGE_STAINED_GLASS_PANE
+          DisplayName: '#FB9C08✰ &fСайт&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          Enchanted: false
+          Lore: []
+          ModelData: -1
+        Slots:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 36
+        - 45
+        - 46
+        - 47
+        - 49
+        - 48
+        - 50
+        - 53
+        - 51
+        - 52
+        - 44
+        - 17
+        Type: DEFAULT
+        Enchanted: false
+        Lore: []
+        ModelData: -1
+      DonateCase:
+        Material:
+          ID: HEAD:invictusplayer
+          DisplayName: '#FB9C08&l⭐ &fДонат #FB9C08кейс &7(100 рублей)'
+          Enchanted: false
+          Lore:
+          - '&r'
+          - '#FB9C08╔ §fДонат §x§F§1§A§7§1§F§lꜱ§x§E§D§A§3§1§D§lʜ§x§E§8§9§F§1§A§lᴜ§x§E§4§9§C§1§8§lʟ§x§D§F§9§8§1§6§lᴋ§x§D§B§9§4§1§3§lᴇ§x§D§6§9§0§1§1§lʀ'
+          - '#FB9C08╠ §fДонат §x§6§9§6§6§6§6§lᴅ§x§6§F§6§B§6§B§l.§x§7§5§7§0§7§0§lᴀ§x§7§B§7§5§7§5§lᴅ§x§8§0§7§9§7§9§lᴍ§x§8§6§7§E§7§E§lɪ§x§8§C§8§3§8§3§lɴ'
+          - '#FB9C08╠ &fДонат §x§C§A§1§8§1§8§lx§x§C§B§1§6§1§6§lᴏ§x§C§C§1§3§1§3§lᴢ§x§C§D§1§1§1§1§lʏ§x§C§E§0§F§0§F§lᴀ§x§C§F§0§C§0§C§lɪ§x§D§0§0§A§0§A§lɴ'
+          - '#FB9C08╠ &fДонат §x§E§5§D§F§1§A§lꜱ§x§E§2§D§C§1§A§lᴘ§x§D§F§D§9§1§A§lᴏ§x§D§C§D§6§1§B§lɴ§x§D§8§D§3§1§B§lꜱ§x§D§5§D§0§1§B§lᴏ§x§D§2§C§D§1§B§lʀ'
+          - '#FB9C08╠ &fДонат §x§B§E§1§F§F§5§lᴍ§x§B§B§1§D§F§2§lᴇ§x§B§9§1§B§E§F§lꜰ§x§B§6§1§A§E§C§lɪ§x§B§3§1§8§E§9§lꜱ§x§B§1§1§6§E§6§lᴛ§x§A§E§1§4§E§3§lᴏ'
+          - '#FB9C08╚ &fДонат §x§F§5§1§F§A§1§lᴠ§x§F§2§1§F§9§F§lʟ§x§F§0§1§F§9§E§lᴀ§x§E§D§1§E§9§C§lꜱ§x§E§B§1§E§9§A§lᴛ§x§E§8§1§E§9§8§lᴇ§x§E§5§1§E§9§7§lʟ§x§E§3§1§D§9§5§lɪ§x§E§0§1§D§9§3§lɴ'
+          - '&r'
+          - '#FB9C08╔ &fУ вас имеется&7: #FB9C08%donatecase_keys_dcase%&f шт'
+          - '#FB9C08╚ &fПриобрести&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          - '&r'
+          ModelData: -1
+        Slots:
+        - 21
+        Type: OPEN_dcase
+        Enchanted: false
+        Lore: []
+        ModelData: -1
+      FreeCase:
+        Material:
+          ID: HEAD:invictusplayer
+          DisplayName: '#FB9C08&l⭐ &fБесплатный #FB9C08донат &fкейс &7(/free)'
+          Enchanted: false
+          Lore:
+          - '&r'
+          - '#FB9C08╔ &fДонат §x§1§F§E§4§F§5§lᴡ§x§1§F§E§7§E§E§lɪ§x§1§F§E§B§E§7§lᴛ§x§1§F§E§E§E§0§lʜ§x§1§F§F§2§D§9§lᴇ§x§1§F§F§5§D§2§lʀ'
+          - '#FB9C08╠ &fДонат §x§F§5§B§2§1§F§lᴘ§x§F§5§A§E§2§8§lʜ§x§F§5§A§A§3§1§lᴏ§x§F§5§A§7§3§A§lᴇ§x§F§4§A§3§4§2§lɴ§x§F§4§9§F§4§B§lɪ§x§F§4§9§B§5§4§lx'
+          - '#FB9C08╚ &fДонат §x§1§6§C§1§3§6§lᴘʀɪɴᴄᴇ'
+          - '&r'
+          - '#FB9C08╔ &fУ вас имеется&7: #FB9C08%donatecase_keys_fcase%&f шт'
+          - '#FB9C08╚ &fПриобрести&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          - '&r'
+        Slots:
+        - 23
+        Type: OPEN_fcase
+      ItemCase:
+        Material:
+          ID: HEAD:invictusplayer
+          DisplayName: '#FB9C08&l⭐ &fПредметный #FB9C08кейс &7(10 рублей)'
+          Enchanted: false
+          Lore:
+          - '&r'
+          - '#FB9C08╔ &fЗачарованное #FB9C08золотое&f яблоко &7(x1)'
+          - '#FB9C08╠ &fУникальное #FB9C08перышко &7(x1)'
+          - '#FB9C08╠ &fТотем #FB9C08бессмертия &7(x1)'
+          - '#FB9C08╠ &fСпавнер #FB9C08мобов &7(x1)'
+          - '#FB9C08╠ &fКристаллы #FB9C08энда &7(x8)'
+          - '#FB9C08╠ &fЗолотые #FB9C08яблоки &7(x16)'
+          - '#FB9C08╠ &fЭндер #FB9C08жемчуг &7(x32)'
+          - '#FB9C08╠ &fЗолотая #FB9C08морковь &7(x32)'
+          - '#FB9C08╠ &fПузырьки #FB9C08опыта &7(x64)'
+          - '#FB9C08╚ &fФейерверки &7(x32)'
+          - '&r'
+          - '#FB9C08╔ &fУ вас имеется&7: #FB9C08%donatecase_keys_item%&f шт'
+          - '#FB9C08╚ &fПриобрести&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          - '&r'
+        Slots:
+        - 22
+        Type: OPEN_item
+      RublesCase:
+        Material:
+          ID: HEAD:invictusplayer
+          DisplayName: '#FB9C08&l⭐ &fРублевой #FB9C08кейс &7(15 рублей)'
+          Enchanted: false
+          Lore:
+          - '&r'
+          - '#FB9C08╔ &61000Ⓟ &fрублей'
+          - '#FB9C08╠ &6750Ⓟ &fрублей'
+          - '#FB9C08╠ &6500Ⓟ &fрублей'
+          - '#FB9C08╠ &6300Ⓟ &fрублей'
+          - '#FB9C08╠ &6150Ⓟ &fрублей'
+          - '#FB9C08╚ &650Ⓟ &fрублей'
+          - '&r'
+          - '#FB9C08╔ &fУ вас имеется&7: #FB9C08%donatecase_keys_rubles%&f шт'
+          - '#FB9C08╚ &fПриобрести&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          - '&r'
+        Slots:
+        - 30
+        Type: OPEN_rubles
+      MoneyCase:
+        Material:
+          ID: HEAD:invictusplayer
+          DisplayName: '#FB9C08&l⭐ &fМонетный #FB9C08кейс &7(10 рублей)'
+          Enchanted: false
+          Lore:
+          - '&r'
+          - '#FB9C08╔ &e50000⛁ &fмонет'
+          - '#FB9C08╠ &e35000⛁ &fмонет'
+          - '#FB9C08╠ &e25000⛁ &fмонет'
+          - '#FB9C08╠ &e10000⛁ &fмонет'
+          - '#FB9C08╠ &e5000⛁ &fмонет'
+          - '#FB9C08╚ &e2500⛁ &fмонет'
+          - '&r'
+          - '#FB9C08╔ &fУ вас имеется&7: #FB9C08%donatecase_keys_money%&f шт'
+          - '#FB9C08╚ &fПриобрести&7: #FB9C08ᴛᴏᴏʟʀɪsᴇ.sᴘᴀᴄᴇ'
+          - '&r'
+        Slots:
+        - 32
+        Type: OPEN_money
+  Items: {}

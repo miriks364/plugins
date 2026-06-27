@@ -1,0 +1,226 @@
+
+menu_title: '&0Квестовые титулы'
+open_command: rang_titles
+size: 53
+items: 
+  'title6':
+    material: book
+    slot: 20
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'fisher.title.1'
+    display_name: '&fТитул: %vault_ranksuffix%ок, бай'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " %vault_ranksuffix%ок, бай"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " %vault_ranksuffix%ок, бай"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title7':
+    material: book
+    slot: 21
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'fisher.title.2'
+    display_name: '&fТитул: %vault_ranksuffix%не окуп'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " %vault_ranksuffix%не окуп"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " %vault_ranksuffix%не окуп"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title8':
+    material: book
+    slot: 22
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'fisher.title.3'
+    display_name: '&fТитул: %vault_ranksuffix%ушёл...'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " %vault_ranksuffix%ушёл..."'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " %vault_ranksuffix%ушёл..."'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title9':
+    material: book
+    slot: 23
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'fisher.title.4'
+    display_name: '&fТитул: %vault_ranksuffix%зачем?'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " %vault_ranksuffix%зачем?"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " %vault_ranksuffix%зачем?"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title10':
+    material: book
+    slot: 24
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'fisher.title.5'
+    display_name: '&fТитул: %vault_ranksuffix%кик пж'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " %vault_ranksuffix%кик пж"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " %vault_ranksuffix%кик пж"'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+
+  'title_all_no':
+    material: red_stained_glass_pane
+    display_name: ' &cВам недоступен данный титул'
+    priority: 2
+    slots:
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+  'clear':
+    material: barrier
+    slot: 40
+    priority: 1
+    data: 14
+    display_name: '&cОчистить титул'
+    lore:
+    - ''
+    - '&fНажмите, чтобы очистить свой титул.'
+    - ''
+    left_click_commands:
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы очистили себе титул'
+    - '[console] nte reload'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[console] titlemsg %player_name% &5Успешно!&f%subtitle%&fВы очистили себе титул'
+    - '[console] nte reload'
+    - '[close]'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] customize'
+    right_click_commands:
+    - '[openguimenu] customize'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 48
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'
+  'oplata_info':
+    material: paper
+    slot: 49
+    display_name: '&6Способы оплаты'
+    lore:
+    - '&fЗдесь перечислены, все возможные способы оплаты:'
+    - ''
+    - '&fQiwi, WebMoney, Яндекс Деньги, Альфа-Банк'
+    - '&fVisa, MasterCard, Maestro, Мир'
+    - '&fБилайн, МТС, МегаФон, Теле2'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[close] '
+    right_click_commands:
+    - '[close] '
+  'customize':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQxOWM2ODQ2MTY2NmFhY2Q3NjI4ZTM0YTFlMmFkMzlmZTRmMmJkZTMyZTIzMTk2M2VmM2IzNTUzMyJ9fX0=
+    slot: 50
+    display_name: '&6Кастомизация'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете'
+    - '&fПолностью настроить образ Вашего персонажа'
+    - '&fна сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] customize'
+    right_click_commands:
+    - '[openguimenu] customize'
+
+# 18QTeipkhPtaeTlroRsmODkSpoEibbFcSpRD2H1AzXsZOjoOmmQg2Q9Plz

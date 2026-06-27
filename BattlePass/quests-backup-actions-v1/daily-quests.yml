@@ -1,0 +1,384 @@
+quests:
+  1:
+    type: block-break
+    variable: oak_log
+    name: Буратино
+    required-progress: 32
+    points: 30
+    item:
+      material: oak_log
+      name: '&6&m|=        &r&f Буратино &6&m        =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСломай &632 блока дуба'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a30&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  2:
+    type: block-break
+    variable: stone
+    name: Каменное сердце
+    required-progress: 64
+    points: 20
+    item:
+      material: cobblestone
+      name: '&6&m|=   &r&f Каменное сердце &6&m   =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fДобудь &664 булыжника'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a20&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  3:
+    type: craft
+    variable: crafting_table
+    name: Верстак всему голова
+    required-progress: 1
+    points: 10
+    item:
+      material: crafting_table
+      name: '&6&m|= &r&f Верстак всему голова &6&m =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &6верстак'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                                =|'
+  4:
+    type: chat
+    variable: '!'
+    name: Есть кто?
+    required-progress: 1
+    points: 10
+    item:
+      material: cobweb
+      name: '&6&m|=         &r&f Есть кто? &6&m          =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fНапиши &6любое сообщение'
+        - '  &fв чат на сервере'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                                 =|'
+  5:
+    type: sprint
+    variable: none
+    name: Форест, беги!
+    required-progress: 500
+    points: 30
+    item:
+      material: diamond_boots
+      name: '&6&m|=     &r&f Форест, беги! &6&m      =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПробеги &6500 блоков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a30&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  6:
+    type: sneak
+    variable: none
+    name: Ниндзя из Ашана
+    required-progress: 50
+    points: 10
+    item:
+      material: pufferfish
+      name: '&6&m|=      &r&f Ниндзя из Ашана &6&m      =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПройди &650 блоков на шифте'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                                    =|'
+  7:
+    type: consume
+    variable: rotten_flesh
+    name: Невкусно и грустно
+    required-progress: 16
+    points: 50
+    item:
+      material: rotten_flesh
+      name: '&6&m|=  &r&f Невкусно и грустно &6&m  =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСъешь &616 гнилой плоти'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+        - ''
+        - '&6&m|=                               =|'
+  8:
+    type: bucket-place
+    variable: water_bucket
+    name: Аквамен
+    required-progress: 1
+    points: 10
+    item:
+      material: water_bucket
+      name: '&6&m|=         &r&f Аквамен &6&m         =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fРазлей &6воду из ведра'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  9:
+    type: craft
+    variable: shield
+    name: Готовка к ПвП
+    required-progress: 1
+    points: 15
+    item:
+      material: shield
+      name: '&6&m|=     &r&f Готовка к ПвП &6&m     =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &6щит'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a15&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  10: 
+    type: kill-mob
+    variable: cow
+    name: Жертвы неспроста
+    required-progress: 25
+    points: 20
+    item:
+      material: cow_spawn_egg
+      name: '&6&m|=   &r&f Жертвы неспроста &6&m   =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fУбей &625 коров'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a20&f опыта'
+        - ''
+        - '&6&m|=                                =|'
+  11:
+    type: kill-mob
+    variable: chicken
+    name: KFC
+    required-progress: 25
+    points: 25
+    item:
+      material: cooked_chicken
+      name: '&6&m|=            &r&f KFC &6&m            =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fУбей &625 куриц&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a25&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  12:
+    type: shear
+    variable: none
+    name: Барбершоп
+    required-progress: 15
+    points: 30
+    item:
+      material: shears
+      name: '&6&m|=         &r&f Барбершоп &6&m        =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПостриги &615 овец&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a30&f опыта'
+        - ''
+        - '&6&m|=                                =|'
+  13:
+    type: milk
+    variable: none
+    name: Молочко
+    required-progress: 10
+    points: 20
+    item:
+      material: milk_bucket
+      name: '&6&m|=         &r&f Молочко &6&m         =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПодой &610 коров'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a20&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  14:
+    type: block-place
+    variable: white_bed
+    name: Спи моя радость, усни
+    required-progress: 1
+    points: 10
+    item:
+      material: white_bed
+      name: '&6&m|= &r&f Спи моя радость, усни &6&m =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПоставь &6кровать'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                                 =|'
+  15:
+    type: harvest-crops
+    variable: wheat
+    name: Копатыч
+    required-progress: 25
+    points: 50
+    item:
+      material: wheat
+      name: '&6&m|=        &r&f Копатыч &6&m         =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСобери &625 пшеницы'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  16:
+    type: throw-projectile
+    variable: snowball
+    name: Снежок в лицо
+    required-progress: 1
+    points: 10
+    item:
+      material: snowball
+      name: '&6&m|=     &r&f Снежок в лицо &6&m     =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fКинь &6снежок в лицо'
+        - '  &6любимого - любимой'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  17:
+    type: craft
+    variable: red_dye
+    name: Краски жизни
+    required-progress: 1
+    points: 10
+    item:
+      material: red_dye
+      name: '&6&m|=         &r&f Краски жизни &6&m        =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &6красный краситель'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                                    =|'
+  18:
+    type: consume
+    variable: apple
+    name: Врачам назло
+    required-progress: 1
+    points: 10
+    item:
+      material: apple
+      name: '&6&m|=      &r&f Врачам назло &6&m     =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСъешь &6яблоко'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a10&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  19:
+    type: smelt
+    variable: iron_ingot
+    name: Железный человек
+    required-progress: 10
+    points: 30
+    item:
+      material: iron_ore
+      name: '&6&m|=    &r&f Железный человек &6&m      =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПереплавь &615 железных руд'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a30&f опыта'
+        - ''
+        - '&6&m|=                                    =|'
+  20:
+    type: gain-experience
+    variable: none
+    name: Дзынь!
+    required-progress: 10
+    points: 50
+    item:
+      material: experience_bottle
+      name: '&6&m|=            &r&f Дзынь! &6&m            =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПолучи &610 уровень опыта'
+        - '    '
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+        - ''
+        - '&6&m|=                                  =|'

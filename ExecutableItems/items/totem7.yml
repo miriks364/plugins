@@ -1,0 +1,87 @@
+name: §6§l[✧] Талисман Скалы
+lore:
+- §9
+- '§7Когда во второстепенной руке:'
+- §9+2 Броня
+- §9+3 Твёрдость брони
+- §9+10 Сопротивление к отбрасыванию
+- §c-20% Скорость атаки
+material: TOTEM_OF_UNDYING
+glow: false
+disableStack: false
+keepItemOnDeath: false
+canBeUsedOnlyByTheOwner: false
+cancelEventIfNotOwner: false
+onlyOwnerBlackListedActivators: []
+storeItemInfo: false
+unbreakable: false
+usage: 0
+usageLimit: -1
+cancelEventIfNoPerm: false
+disabledWorlds: []
+recognitions: []
+config_5: true
+config_update: false
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+hiders:
+  hideEnchantments: true
+  hideUnbreakable: false
+  hideAttributes: true
+  hidePotionEffects: false
+  hideUsage: false
+  hideDestroys: false
+  hidePlacedOn: false
+enchantments:
+  enchantment0:
+    enchantment: feather_falling
+    level: 6
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions: {}
+variables: {}
+activators: {}
+displayConditions:
+  playerConditions:
+    ifIsOnTheBlock:
+      blocks: []
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false
+attributes:
+  attribute4:
+    attribute: GENERIC_ARMOR
+    operation: ADD_NUMBER
+    amount: 2.0
+    slot: OFF_HAND
+    uuid: ef8aefaa-4f25-4ea7-8383-3470914bfcb1
+  attribute1:
+    attribute: GENERIC_ARMOR_TOUGHNESS
+    operation: ADD_NUMBER
+    amount: 3.0
+    slot: OFF_HAND
+    uuid: b0807a4d-02a4-4f6c-bbef-e2d1095f38f9
+  attribute0:
+    attribute: GENERIC_ATTACK_SPEED
+    operation: ADD_NUMBER
+    amount: -0.2
+    slot: OFF_HAND
+    uuid: a598e49e-0aaf-494f-8e0b-405b67a4b607
+  attribute3:
+    attribute: GENERIC_KNOCKBACK_RESISTANCE
+    operation: ADD_NUMBER
+    amount: 10.0
+    slot: OFF_HAND
+    uuid: bfe382dc-0c78-47f4-a0e2-fcf025096f94
+  attribute2:
+    attribute: GENERIC_ATTACK_DAMAGE
+    operation: ADD_NUMBER
+    amount: 1.0
+    slot: OFF_HAND
+    uuid: 3bbd2932-6a20-45c1-9555-15f30e6d43e4
+config_5_98: true

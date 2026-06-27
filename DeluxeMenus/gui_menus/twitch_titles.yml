@@ -1,0 +1,400 @@
+menu_title: '&0TWITCH Титулы'
+open_command: twitch_titles
+size: 53
+items: 
+  'title1':
+    material: book
+    slot: 11
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.brff'
+    display_name: '&fТитул: %vault_ranksuffix%brff'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " brff"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " brff"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title2':
+    material: book
+    slot: 12
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.bat9'
+    display_name: '&fТитул: %vault_ranksuffix%bat9'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " bat9"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " bat9"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title3':
+    material: book
+    slot: 13
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.buster'
+    display_name: '&fТитул: %vault_ranksuffix%buster'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " buster"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " buster"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title4':
+    material: book
+    slot: 14
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.jojohf'
+    display_name: '&fТитул: %vault_ranksuffix%jojohf'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " jojohf"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " jojohf"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title5':
+    material: book
+    slot: 15
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.лгбт'
+    display_name: '&fТитул: %vault_ranksuffix%лгбт'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " лгбт"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " лгбт"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title6':
+    material: book
+    slot: 20
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.папич'
+    display_name: '&fТитул: %vault_ranksuffix%папич'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " папич"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " папич"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title7':
+    material: book
+    slot: 21
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.валакас'
+    display_name: '&fТитул: %vault_ranksuffix%валакас'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " валакас"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " валакас"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title8':
+    material: book
+    slot: 22
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.guzlik'
+    display_name: '&fТитул: %vault_ranksuffix%guzlik'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " guzlik"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " guzlik"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title9':
+    material: book
+    slot: 23
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.89'
+    display_name: '&fТитул: %vault_ranksuffix%89'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " 89"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " 89"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title10':
+    material: book
+    slot: 24
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.freak'
+    display_name: '&fТитул: %vault_ranksuffix%freak'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " freak"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " freak"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title11':
+    material: book
+    slot: 30
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.squad'
+    display_name: '&fТитул: %vault_ranksuffix%squad'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " squad"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " squad"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title12':
+    material: book
+    slot: 31
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.клоун'
+    display_name: '&fТитул: %vault_ranksuffix%клоун'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " клоун"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " клоун"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title13':
+    material: book
+    slot: 32
+    priority: 1
+    view_requirement:
+      requirements:
+        complete:
+         type: has permission
+         permission: 'twitch.title.стрим'
+    display_name: '&fТитул: %vault_ranksuffix%стрим'
+    lore:
+    - ''
+    - '&fНажмите, чтобы установить этот титул&f.'
+    left_click_commands:
+    - '[console] lp user %player_name% meta setsuffix " стрим"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta setsuffix  " стрим"'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы установили себе титул'
+    - '[close]'
+  'title_all_no':
+    material: red_stained_glass_pane
+    display_name: ' &cВам недоступен данный титул'
+    priority: 2
+    slots:
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 30
+    - 31
+    - 32
+  'clear':
+    material: barrier
+    slot: 40
+    priority: 1
+    data: 14
+    display_name: '&cОчистить титул'
+    lore:
+    - ''
+    - '&fНажмите, чтобы очистить свой титул.'
+    - ''
+    left_click_commands:
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы очистили себе титул'
+    - '[console] nte reload'
+    - '[close]'
+    right_click_commands:
+    - '[console] lp user %player_name% meta clear suffix'
+    - '[console] titlemsg %player_name% &6Успешно!&f%subtitle%&fВы очистили себе титул'
+    - '[console] nte reload'
+    - '[close]'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] customize'
+    right_click_commands:
+    - '[openguimenu] customize'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 48
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'
+  'oplata_info':
+    material: paper
+    slot: 49
+    display_name: '&6Способы оплаты'
+    lore:
+    - '&fЗдесь перечислены, все возможные способы оплаты:'
+    - ''
+    - '&fQiwi, WebMoney, Яндекс Деньги, Альфа-Банк'
+    - '&fVisa, MasterCard, Maestro, Мир'
+    - '&fБилайн, МТС, МегаФон, Теле2'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[close] '
+    right_click_commands:
+    - '[close] '
+  'customize':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGQxOWM2ODQ2MTY2NmFhY2Q3NjI4ZTM0YTFlMmFkMzlmZTRmMmJkZTMyZTIzMTk2M2VmM2IzNTUzMyJ9fX0=
+    slot: 50
+    display_name: '&6Кастомизация'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете'
+    - '&fПолностью настроить образ Вашего персонажа'
+    - '&fна сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] customize'
+    right_click_commands:
+    - '[openguimenu] customize'
+
+# 14MLaSlvdnpxaihQkYoRKAgslIAYxZBPOtNM2F1evvooKpkyiIMY2l9Vhh

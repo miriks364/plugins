@@ -1,0 +1,380 @@
+menu_title: '&0Список привилегий'
+open_command: groups
+size: 53
+items:
+  'lite':
+    material: light_gray_bed
+    slot: 20
+    display_name: '&x&e&e&e&e&6&6&lLITE &f%player_name%'
+    lore:
+    - ''
+    - ' &x&e&e&e&e&6&6Команды:'
+    - ' &x&e&e&e&e&6&6&n▌&r &fВоспользоваться верстаком - &x&e&e&e&e&6&6/wb'
+    - ' &x&e&e&e&e&6&6&n▌&r &fОтключить/Включить телепортацию - &x&e&e&e&e&6&6/ec'
+    - ' &x&e&e&e&e&6&6&n▌&r &fНабор &x&e&e&e&e&6&6LITE&r&f - &x&e&e&e&e&6&6/kits'
+    - ''
+    - ' &x&e&e&e&e&6&6Возможности:'
+    - ' &x&e&e&e&e&6&6&n▌&r &f﹢ до 6 &fслотов на аукционе'
+    - ' &x&e&e&e&e&6&6&n▌&r &f﹢ таймаут до 2 &fчасов на аукционе' 
+    - ' &x&e&e&e&e&6&6&n▌&r &f﹢ до 2-х &fточек дома'
+    - ''
+    - ' &x&e&e&e&e&6&6◆ &fИнформация:'
+    - '   &x&e&e&e&e&6&6➤ &fЦена: &7&l29 &fрублей'
+    - '   &x&e&e&e&e&6&6➤ &fДонат покупать на сайте: &x&e&e&e&e&6&6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'warrior':
+    material: green_bed
+    slot: 21
+    display_name: '&x&b&1&4&d&b&f&lWARRIOR &f%player_name%'
+    lore:
+    - ''
+    - ' &x&b&1&4&d&b&fКоманды:'
+    - ' &x&b&1&4&d&b&f&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&b&1&4&d&b&f&n▌&r &fВосстановить голод - &x&b&1&4&d&b&f/feed'
+    - ' &x&b&1&4&d&b&f&n▌&r &fОдеть предмет на голову - &x&b&1&4&d&b&f/hat'
+    - ' &x&b&1&4&d&b&f&n▌&r &fНабор &x&b&1&4&d&b&fWARRIOR&r&f - &x&b&1&4&d&b&f/kits'
+    - ' &x&b&1&4&d&b&f&n▌&r &fОткрыть ткацкий станок - &x&b&1&4&d&b&f/loom'
+    - ' &x&b&1&4&d&b&f&n▌&r &fУстановить время дня себе - &x&b&1&4&d&b&f/ptime'
+    - ''
+    - ' &x&b&1&4&d&b&fВозможности:'
+    - ' &x&b&1&4&d&b&f&n▌&r &f﹢ 2 &fрегиона привата'
+    - ' &x&b&1&4&d&b&f&n▌&r &f﹢ 10 &fслотов на аукционе'
+    - ' &x&b&1&4&d&b&f&n▌&r &f﹢ таймаут до 4 &fчасов на аукционе' 
+    - ' &x&b&1&4&d&b&f&n▌&r &f﹢ до 2 &fблоков привата' 
+    - ' &x&b&1&4&d&b&f&n▌&r &f﹢ 3 &fточки дома'
+    - ''
+    - ' &x&b&1&4&d&b&f◆ &fИнформация:'
+    - '   &x&b&1&4&d&b&f➤ &fЦена: &7&l49 &fрублей'
+    - '   &x&b&1&4&d&b&f➤ &fДонат покупать на сайте: &x&b&1&4&d&b&fwww.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'elite':
+    material: orange_bed
+    slot: 22
+    display_name: '&x&1&1&e&e&1&1&lELITE &f%player_name%'
+    lore:
+    - ''
+    - ' &x&1&1&e&e&1&1Команды:'
+    - ' &x&1&1&e&e&1&1&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&1&1&e&e&1&1&n▌&r &fУзнать кто рядом - &x&1&1&e&e&1&1/near'
+    - ' &x&1&1&e&e&1&1&n▌&r &fОчистить себе инвентарь - &x&1&1&e&e&1&1/clear'
+    - ' &x&1&1&e&e&1&1&n▌&r &fИгнорировать игрока - &x&1&1&e&e&1&1/ignore'
+    - ' &x&1&1&e&e&1&1&n▌&r &fНабор &x&1&1&e&e&1&1ELITE&r&f - &x&1&1&e&e&1&1/kits'
+    - ' &x&1&1&e&e&1&1&n▌&r &fПотушить себя - &x&1&1&e&e&1&1/ext'
+    - ' &x&1&1&e&e&1&1&n▌&r &fВстать в АФК - &x&1&1&e&e&1&1/afk'
+    - ''
+    - ' &x&1&1&e&e&1&1Возможности:'
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ Разблокировка &fизумрудного региона'
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ 16 &fслотов на аукционе'
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ таймаут до 8 &fчасов на аукционе' 
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ разблокировка &fизумрудного блока привата' 
+    - ' &x&1&1&e&e&1&1&n▌&r &f﹢ 4 &fточки дома'
+    - ''
+    - ' &x&1&1&e&e&1&1◆ &fИнформация:'
+    - '   &x&1&1&e&e&1&1➤ &fЦена: &7&l129 &fрублей'
+    - '   &x&1&1&e&e&1&1➤ &fДонат покупать на сайте: &x&1&1&e&e&1&1www.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'titan':
+    material: magenta_bed
+    slot: 23
+    display_name: '&x&3&b&3&b&b&3&lT&x&2&c&5&4&c&5&lI&x&1&e&6&d&d&6&lT&x&0&f&8&6&e&8&lA&x&0&0&9&f&f&9&lN &f%player_name%'
+    lore:
+    - ''
+    - ' &x&1&e&6&d&d&6Команды:'
+    - ' &x&1&e&6&d&d&6&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&1&e&6&d&d&6&n▌&r &fУвеличенный радиус команды(150) - &x&1&e&6&d&d&6/near'
+    - ' &x&1&e&6&d&d&6&n▌&r &fОткрыть эндер-сундук - &x&1&e&6&d&d&6/ec'
+    - ' &x&1&e&6&d&d&6&n▌&r &fНабор &x&1&e&6&d&d&6TITAN&r&f - &x&1&e&6&d&d&6/kits'
+    - ' &x&1&e&6&d&d&6&n▌&r &fПочинить предмет - &x&1&e&6&d&d&6/repair'
+    - ' &x&1&e&6&d&d&6&n▌&r &fУстановить варп - &x&1&e&6&d&d&6/setwarp'
+    - ' &x&1&e&6&d&d&6&n▌&r &fУдалить варп - &x&1&e&6&d&d&6/delwarp'
+    - ''
+    - ' &x&1&e&6&d&d&6Возможности:'
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ 3 &fрегиона привата'
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ 24 &fслотов на аукционе'
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ таймаут до 16 &fчасов на аукционе' 
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ до 3 &fблоков привата'
+    - ' &x&1&e&6&d&d&6&n▌&r &f﹢ 5 &fточек дома'
+    - ' &x&1&e&6&d&d&6&n▌&r &f+ 30% бонус к доходу со всех работ!'
+    - ''
+    - ' &x&1&e&6&d&d&6◆ &fИнформация:'
+    - '   &x&1&e&6&d&d&6➤ &fЦена: &7&l229 &fрублей'
+    - '   &x&1&e&6&d&d&6➤ &fДонат покупать на сайте: &x&1&e&6&d&d&6www.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'master':
+    material: red_bed
+    slot: 24
+    display_name: '&x&0&0&9&5&1&c&lM&x&0&0&a&a&1&a&lA&x&0&0&b&f&1&8&lS&x&0&0&d&5&1&6&lT&x&0&0&e&a&1&4&lE&x&0&0&f&f&1&2&lR &f%player_name%'
+    lore:
+    - ''
+    - ' &x&0&0&9&5&1&cКоманды:'
+    - ' &x&0&0&9&5&1&c&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&0&0&9&5&1&c&n▌&r &fУвеличенный радиус команды(200) - &x&0&0&9&5&1&c/near'
+    - ' &x&0&0&9&5&1&c&n▌&r &fПочинить все предметы - &x&0&0&9&5&1&c/repair all'
+    - ' &x&0&0&9&5&1&c&n▌&r &fВосстановить здоровье - &x&0&0&9&5&1&c/heal'
+    - ' &x&0&0&9&5&1&c&n▌&r &fОткрыть наковалню - &x&0&0&9&5&1&c/anvil'
+    - ' &x&0&0&9&5&1&c&n▌&r &fУзнать реальный ник игрока - &x&0&0&9&5&1&c/realname'
+    - ' &x&0&0&9&5&1&c&n▌&r &fНабор &x&0&0&9&5&1&cMASTER&r&f - &x&0&0&9&5&1&c/kits'
+    - ' &x&0&0&9&5&1&c&n▌&r &fУбить себя - &x&0&0&9&5&1&c/suicide'
+    - ' &x&0&0&9&5&1&c&n▌&r &fУзнать координаты смерти - &x&0&0&9&5&1&c/death'
+    - ''
+    - ' &x&0&0&9&5&1&cВозможности:'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ 4 &fрегиона привата'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ 32 &fслотов на аукционе'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ таймаут до 24 &fчасов на аукционе'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ до 4 &fблоков привата'
+    - ' &x&0&0&9&5&1&c&n▌&r &f﹢ 6 &fточек дома'
+    - ' &x&0&0&9&5&1&c&n▌&r &f+ 50% бонус к доходу со всех работ!'
+    - ' &x&0&0&9&5&1&c&n▌&r &f+ 2 доступных варпа!'
+    - ''
+    - ' &x&0&0&9&5&1&c◆ &fИнформация:'
+    - '   &x&0&0&9&5&1&c➤ &fЦена: &7&l379 &fрублей'
+    - '   &x&0&0&9&5&1&c➤ &fДонат покупать на сайте: &x&0&0&9&5&1&cwww.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'legend':
+    material: fire_charge
+    slot: 30
+    display_name: '&x&f&f&0&0&f&f&lL&x&f&b&2&7&f&f&lE&x&f&7&4&f&f&f&lG&x&f&3&7&6&f&f&lE&x&e&f&9&e&f&f&lN&x&e&b&c&5&f&f&lD&f %player_name%'
+    lore:
+    - ''
+    - ' &x&f&7&4&f&f&fКоманды:'
+    - ' &x&f&7&4&f&f&f&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&f&7&4&f&f&f&n▌&r &fУвеличенный радиус команды(250) - &x&f&7&4&f&f&f/near'
+    - ' &x&f&7&4&f&f&f&n▌&r &fПосмотреть инвентарь игркоа - &x&f&7&4&f&f&f/invsee'
+    - ' &x&f&7&4&f&f&f&n▌&r &fПроверить в бане ли человек - &x&f&7&4&f&f&f/checkban'
+    - ' &x&f&7&4&f&f&f&n▌&r &fНабор &x&f&7&4&f&f&fLEGEND&r&f - &x&f&7&4&f&f&f/kits'
+    - ' &x&f&7&4&f&f&f&n▌&r &fПроверить в муте ли человек - &x&f&7&4&f&f&f/checkmute'
+    - ' &x&f&7&4&f&f&f&n▌&r &fУстановить погоду себе - &x&f&7&4&f&f&f/pweather'
+    - ''
+    - ' &x&f&7&4&f&f&fВозможности:'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ 5 &fрегионов привата'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ 48 &fслотов на аукционе'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ таймаут до 1 дня и 12 &fчасов на аукционе'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ до 5 &fблоков привата'
+    - ' &x&f&7&4&f&f&f&n▌&r &f﹢ 7 &fточек дома'
+    - ' &x&f&7&4&f&f&f&n▌&r &f+ 75% бонус к доходу со всех работ!'
+    - ' &x&f&7&4&f&f&f&n▌&r &f+ В X1.2 меньше кулдаун на использование яблок!'
+    - ' &x&f&7&4&f&f&f&n▌&r &f+ В X1.2 меньше кулдаун на использование эндер-жемчуга!'
+    - ' &x&f&7&4&f&f&f&n▌&r &f+ 1 доступная работа!'
+    - ' &x&f&7&4&f&f&f&n▌&r &f+ 3 доступных варпа!'
+    - ''
+    - ' &x&f&7&4&f&f&f◆ &fИнформация:'
+    - '   &x&f&7&4&f&f&f➤ &fЦена: &7&l549 &fрублей'
+    - '   &x&f&7&4&f&f&f➤ &fДонат покупать на сайте: &x&f&7&4&f&f&fwww.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'overlord':
+    material: ender_pearl
+    slot: 31
+    display_name: '&r&x&0&0&8&c&f&fO&x&0&0&9&b&f&fV&x&0&0&a&b&f&fE&x&0&0&b&a&f&fR&x&0&0&c&9&f&fLOR&x&0&0&f&7&f&fD&f %player_name%'
+    lore:
+    - ''
+    - ' &x&0&0&c&9&f&fКоманды:'
+    - ' &x&0&0&c&9&f&f&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&0&0&c&9&f&f&n▌&r &fУвеличенный радиус команды(300) - &x&0&0&c&9&f&f/near'
+    - ' &x&0&0&c&9&f&f&n▌&r &fУстановить ник - &x&0&0&c&9&f&f/nick'
+    - ' &x&0&0&c&9&f&f&n▌&r &fПосмотреть эндер сундук игрока - &x&0&0&c&9&f&f/endersee <player>'
+    - ' &x&0&0&c&9&f&f&n▌&r &fУдарить молнией - &x&0&0&c&9&f&f/lightning'
+    - ' &x&0&0&c&9&f&f&n▌&r &fНабор &x&0&0&c&9&f&fOVERLORD&r&f - &x&0&0&c&9&f&f/kits'
+    - ' &x&0&0&c&9&f&f&n▌&r &fУстановить день на сервере - &x&0&0&c&9&f&f/day'
+    - ' &x&0&0&c&9&f&f&n▌&r &fОтключить личные сообщения - &x&0&0&c&9&f&f/msgtoggle'
+    - ' &x&0&0&c&9&f&f&n▌&r &fВыдать кейс - &x&0&0&c&9&f&f/givecase'
+    - ''
+    - ' &x&0&0&c&9&f&fВозможности:'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ 6 &fрегионов привата'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ 64 &fслота на аукционе'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ таймаут до 2 &fдней на аукционе'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ до 6 &fблоков привата'
+    - ' &x&0&0&c&9&f&f&n▌&r &f﹢ 8 &fточек дома'
+    - ' &x&0&0&c&9&f&f&n▌&r &f+ В X1.5 меньше кулдаун на использование яблок!'
+    - ' &x&0&0&c&9&f&f&n▌&r &f+ В X1.5 меньше кулдаун на использование эндер-жемчуга!'
+    - ' &x&0&0&c&9&f&f&n▌&r &f+ X2 бонус к доходу со всех работ!'
+    - ' &x&0&0&c&9&f&f&n▌&r &f+ 4 доступных варпа!'
+    - ''
+    - ' &x&0&0&c&9&f&f◆ &fИнформация:'
+    - '   &x&0&0&c&9&f&f➤ &fЦена: &7&l749 &fрублей'
+    - '   &x&0&0&c&9&f&f➤ &fДонат покупать на сайте: &x&0&0&c&9&f&fwww.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'phoenix':
+    material: ender_eye
+    slot: 32
+    display_name: '&x&f&f&5&4&0&0&lP&x&f&f&6&6&0&0&lH&x&f&f&7&8&0&0&lO&x&f&f&8&a&0&0&lE&x&f&f&9&b&0&0&lN&x&f&f&a&d&0&0&lI&x&f&f&b&f&0&0&lX&f %player_name%'
+    lore:
+    - ''
+    - ' &x&f&f&8&a&0&0Команды:'
+    - ' &x&f&f&8&a&0&0&n▌&r &fВсе команды предыдущих привилегий'
+    - ' &x&f&f&8&a&0&0&n▌&r &fУвеличенный радиус команды(400) - &x&f&f&8&a&0&0/near'
+    - ' &x&f&f&8&a&0&0&n▌&r &fУстановить ночь на сервере - &x&f&f&8&a&0&0/night'
+    - ' &x&f&f&8&a&0&0&n▌&r &fУстановить солнечную погоду на сервере - &x&f&f&8&a&0&0/sun'
+    - ' &x&f&f&8&a&0&0&n▌&r &fНабор &x&f&f&8&a&0&0PHOENIX&r&f - &x&f&f&8&a&0&0/kits'
+    - ' &x&f&f&8&a&0&0&n▌&r &fВернуться на точку смерти - &x&f&f&8&a&0&0/back'
+    - ' &x&f&f&8&a&0&0&n▌&r &fУстановить дождливую погоду на сервере - &x&f&f&8&a&0&0/rain'
+    - ' &x&f&f&8&a&0&0&n▌&r &fВыдать 1 донат &x&e&e&e&e&6&6LITE&r&f - &x&f&f&8&a&0&0/grant'
+    - ' &x&f&f&8&a&0&0&n▌&r &fВиртуальный камнерез - &x&f&f&8&a&0&0/stonecutter'
+    - ' &x&f&f&8&a&0&0&n▌&r &fПолучить голову игрока - &x&f&f&8&a&0&0/skull <player>'
+    - ''
+    - ' &x&f&f&8&a&0&0Возможности:'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ Все возможности предыдущих привилегий'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ 8 &fрегионов привата'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ 128 &fслотов на аукционе'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ таймаут до 4 &fдней на аукционе'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ до 8 &fблоков привата'
+    - ' &x&f&f&8&a&0&0&n▌&r &f﹢ 10 &fточек дома'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ X3 бонус к доходу со всех работ!'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ 2 доступных работ!'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ 5 доступных варпов!'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ В X2 меньше кулдаун на использование яблок!'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ В X2 меньше кулдаун на использование эндер-жемчуга!'
+    - ' &x&f&f&8&a&0&0&n▌&r &f+ 5 доступных варпов!'
+    - ''
+    - ' &x&f&f&8&a&0&0◆ &fИнформация:'
+    - '   &x&f&f&8&a&0&0➤ &fЦена: &7&l1099 &fрублей'
+    - '   &x&f&f&8&a&0&0➤ &fДонат покупать на сайте: &x&f&f&8&a&0&0www.hosting-minecraft.pro(DeluxeMenus/gui_menus/groups.yml)'
+    - ' &7&l| &8Нажми, чтобы узнать подробнее'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    data: 15
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    data: 14
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    data: 1
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] menu'
+    right_click_commands:
+    - '[openguimenu] menu'
+  'oplata_info':
+    material: paper
+    slot: 49
+    display_name: '&6Способы оплаты'
+    lore:
+    - '&fЗдесь перечислены, все возможные способы оплаты:'
+    - ''
+    - '&fAdvCash, VISA РФ, MASTERCARD РФ'
+    - '&fМИР, MASTERCARD СНГ(usd), СБП'
+    - '&fМегаФон, Билайн'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДонат покупать на сайте - &6Укажите свою ссылку здесь: deluxemenus/gui_menus/groups.yml'
+    - '[message] '
+    - '[close]'
+# 01ZmnJyFqdcanRuLxDbfXjtKyfNWkdOEBHAk2J1wiCbhXNxsvuZY2B9TuR

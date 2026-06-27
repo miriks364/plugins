@@ -1,0 +1,192 @@
+quests:
+  1:
+    type: kill-player
+    variable: none
+    name: 1х1 или зассал?
+    required-progress: 500
+    points: 200
+    item:
+      material: diamond_sword
+      name: '&6&m|=   &r&f 1х1 или зассал? &6&m   =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fУбей &6500 игроков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a200&f опыта'
+        - ''
+        - '&6&m|=                             =|'
+  2:
+    type: craft
+    variable: ender_chest
+    name: Карманное измерение
+    required-progress: 128
+    points: 150
+    item:
+      material: ender_chest
+      name: '&6&m|=    &r&f Карманное измерение &6&m    =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &6128 эндер-сундуков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a150&f опыта'
+        - ''
+        - '&6&m|=                                      =|'
+  3:
+    type: craft
+    variable: beacon
+    name: Маяк надежды
+    required-progress: 16
+    points: 100
+    item:
+      material: beacon
+      name: '&6&m|=     &r&f Маяк надежды &6&m     =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &616 маяков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  4:
+    type: ride-mob
+    variable: pig
+    name: Хог Райдер
+    required-progress: 1
+    points: 50
+    item:
+      material: saddle
+      name: '&6&m|=       &r&f Хог Райдер &6&m       =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПрокатись &6на свинье'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  5:
+    type: consume
+    variable: pufferfish
+    name: Фугу
+    required-progress: 32
+    points: 150
+    item:
+      material: pufferfish
+      name: '&6&m|=           &r&f Фугу &6&m           =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСъешь &632 иглобрюха'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a150&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  6:
+    type: craft
+    variable: tnt
+    name: Бабах!
+    required-progress: 256
+    points: 100
+    item:
+      material: tnt
+      name: '&6&m|=          &r&f Бабах! &6&m          =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСкрафти &6256 динамита'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  7:
+    type: item-break
+    variable: diamond_pickaxe
+    name: Богатые тоже плачут
+    required-progress: 1
+    points: 80
+    item:
+      material: diamond_pickaxe
+      name: '&6&m|= &r&f Богатые тоже плачут &6&m =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fСломай &6алмазную кирку'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a80&f опыта'
+        - ''
+        - '&6&m|=                               =|'
+  8:
+    type: sneak
+    variable: none
+    name: Скрытность 100
+    required-progress: 500
+    points: 50
+    item:
+      material: leather_boots
+      name: '&6&m|=       &r&f Скрытность 100 &6&m       =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПройди на шифте &6500 блоков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+        - ''
+        - '&6&m|=                                    =|'
+  9:
+    type: block-place
+    variable: none
+    name: Строитель века
+    required-progress: 10000
+    points: 200
+    item:
+      material: stone_bricks
+      name: '&6&m|=    &r&f Строитель века &6&m    =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПоставь &610000 блоков'
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a200&f опыта'
+        - ''
+        - '&6&m|=                              =|'
+  10:
+    type: glide
+    variable: none
+    name: А я лечу...
+    required-progress: 2500
+    points: 100
+    item:
+      material: elytra
+      name: '&6&m|=        &r&f А я лечу... &6&m        =|'
+      lore:
+        - ''
+        - '  &fЧтобы пройти задание'
+        - '  &fПролети на элитрах'
+        - '  &62500 блоков '
+        - ''
+        - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+        - ''
+        - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+        - ''
+        - '&6&m|=                              =|'

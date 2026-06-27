@@ -1,0 +1,43 @@
+#-----------------------------------------------------------------------------------------------------------#
+#							  MyCommand Language config file (last update v5.6.9)							#
+#		   Use & as color code ,and %s for variables - COOLDOWN accept $days$hours$minutes$seconds			#
+#						BukkitDev Help page : http://dev.bukkit.org/server-mods/mycommand/					#
+#-----------------------------------------------------------------------------------------------------------#
+LANGUAGE:
+ PREFIX: "&7MyCmd&8&r "
+ ECONOMY_COST: "&6Эта команда стоит %s. New balance %с"
+ ECONOMY_NO_MONEY: "&6Для запуsка этой команды вам понадобитsя &e%s&6$."
+ DEBUG_EXECUTE: "Выполнение: "
+ COMMAND_ARGS_LINE1: "Недостаточно аргументов... Вы набрали "
+ COMMAND_ARGS_LINE2: "- Выходные команды:"
+ ITEM_NOSET: "&dДля этого элемента нет команд"
+ NO_PERMISSIONS: "&c Вы не можете этого сделать. Недостаточно разрешений."
+ SIGN_REMOVED: "Знак удален!."
+ SIGN_EMPTY: "Все строки пусты."
+ SIGN_CREATED: "&aЗнак создан! &2 Проверьте /mycmd-signset для получения дополнительных опций."
+ BLOCK_REMOVED: "Блок снят!."
+ BLOCK_DELAY: "&cВы можете снова взаимодействовать с этим блоком в %ss"
+ NPCS_DELAY: "&cВы должны подождать %с секунд для повторного взаимодействия"
+ NPCS_NO_COMMAND: "&cУ этого NPC нет команд для выполнения."
+ HOLOGRAM_DELAY: "&cВы можете снова взаимодействовать с этой голограммой в %ss" # 20a
+ INTERACTION_DELAY: "&cВы должны подождать %с секунд для повторного взаимодействия"
+ WARMUP1: "&6Команда будет выполнена через &e%s &6секунд"
+ WARMUP2: "&aВы пропустили разминку по этой команде"
+ WARMUP3: "&cВы уже готовитеsь к этой команде. Подождите &e%s&c sекунд"
+ COOLDOWN1: "&cПодождите $дни$hours$минуты$seconds, прежде чем вы сможете снова использовать эту команду"
+ COOLDOWN2: "&cВы пропустили время восстановления этой команды"
+ RUN_AS_CONSOLE_MESSAGE: "&aПроверьте вывод консоли."
+ DENY_CONSOLE_EXECUTION: "&cВы не можете запустить эту команду из консоли"
+ CHARACTERS_NOT_ALLOWED: "&cВведенный вами текст содержит недопустимые символы."
+ SKIPPED_EXECUTE_MODE: "&eВы пропустили проверку режима выполнения команды."
+ BROADCAST_RADIUS_NOT_FOUND: "&cНикто не получил это сообщение"
+ TIME_DAYS: "дни "
+ TIME_DAY: "день "
+ TIME_SECONDS: "секунды"
+ TIME_SECOND: "второй"
+ TIME_HOURS: "часы "
+ TIME_HOUR: "час "
+ TIME_MINUTES: "минуты "
+ TIME_MINUTE: "минута "
+ #The PLAYERDATA_ERROR_MESSAGE is used also to check when a value isn't stored at all.
+ PLAYERDATA_ERROR_MESSAGE: "Нет данных"

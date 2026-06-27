@@ -1,0 +1,98 @@
+items:
+  25000MONEY:
+    group: 25000money
+    chance: 8.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e25000⛁ &fмонет'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] eco give %player% 25000'
+    alternative-actions: []
+  35000MONEY:
+    group: 35000money
+    chance: 7.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e35000⛁ &fмонет'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] eco give %player% 35000'
+    alternative-actions: []
+  2500MONEY:
+    group: 2500money
+    chance: 40.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e2500⛁ &fмонет'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] eco give %player% 2500'
+    alternative-actions: []
+  5000MONEY:
+    group: 5000money
+    chance: 30.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e5000⛁ &fмонет'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] eco give %player% 5000'
+    alternative-actions: []
+  50000MONEY:
+    group: 50000money
+    chance: 5.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e50000⛁ &fмонет'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[broadcast] #FB9C08╔'
+    - '[broadcast] #FB9C08╠ &fИгрок §x§F§B§9§C§0§8%player%&f получил &e50000⛁'
+    - '[broadcast] #FB9C08╠ &fИз §x§F§B§9§C§0§8монетного&f кейса &7(/warp case)'
+    - '[broadcast] #FB9C08╚'
+    - '[command] eco give %player% 50000'
+    alternative-actions: []
+  10000MONEY:
+    group: 10000money
+    chance: 10.0
+    index: 1
+    material:
+      id: SUNFLOWER
+      display-name: '&e10000⛁ &fмонет'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] eco give %player% 10000'
+    alternative-actions: []
+config:
+  version: 1
+  type: CASE_ITEMS

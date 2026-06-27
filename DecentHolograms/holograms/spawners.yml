@@ -1,0 +1,18 @@
+location: spawn:32.500:55.300:17.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&7Спавнеры можно &a&lДобывать &7и &a&lпрокачивать'
+    height: 0.3
+  - content: '&7Спавнер выпадает с зачарованием &a&lШёлковое косание'
+    height: 0.3
+  - content: '&a&lШанс &7выпадения спавнера: &a&l25%'
+    height: 0.3
+  - content: '&7Для &a&lпрокачки &7спавнера, нажмите &c&lПКМ'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,3 @@
+[06-13-2026] [10:46:53] dhhdsds провалил Hitbox (Тип B) [VL: 1] [Пинг: 94] [TPS: 20] [Версия: HIGHER.THAN.SUPPORTED.VERSIONS] [Клиент: Unresolved] angle=40.19430747297479 distance=0.527092363957782
+[06-13-2026] [10:48:15] dhhdsds провалил Hitbox (Тип B) [VL: 2] [Пинг: 95] [TPS: 20] [Версия: HIGHER.THAN.SUPPORTED.VERSIONS] [Клиент: Unresolved] angle=30.90980593793385 distance=0.6572221930033693
+[06-13-2026] [10:49:42] dhhdsds провалил Hitbox (Тип B) [VL: 1] [Пинг: 93] [TPS: 20] [Версия: HIGHER.THAN.SUPPORTED.VERSIONS] [Клиент: Unresolved] angle=27.072291473518867 distance=1.5130179781775954

@@ -1,0 +1,68 @@
+signs:
+    top:
+        default:
+        - '&7&m       &r #{POSITION} &7&m       '
+        - '&6{NAME}'
+        - '&e{VALUE} {VALUENAME}'
+        - '&7&m                   '
+formatted:
+    k: k
+    m: m
+    t: t
+    b: b
+    q: q
+    qi: qi
+    sx: sx
+    sp: sp
+    o: o
+    n: n
+    d: d
+    ud: ud
+time:
+    w: 'н '
+    d: 'д '
+    h: 'ч '
+    m: 'м '
+    s: с
+noperm: У вас нет прав для выполнения этого действия!
+commands:
+    reload:
+        success: '&aКонфигурации перезагружены!'
+        fail: '&cПроизошла ошибка при перезагрузке одной из конфигураций. Проверьте
+            консоль для получения дополнительной информации.'
+    export:
+        fileexists: '&cФайл &f{FILE}&c уже существует!'
+        starting: '&7Получение всех игроков из базы данных. Это может занять некоторое
+            время.'
+        fail: '&cПроизошла ошибка при экспорте. Проверьте консоль для получения дополнительной
+            информации.'
+        progress: '&eПрогресс: &f{DONE}&7/&f{TOTAL}&7 досок получено'
+        success: '&aКэш был экспортирован в файл &f{FILE}&a!'
+    viewer:
+        success: |4
+
+            &aКэш был загружен и доступен для просмотра по адресу&f <hover:show_text:'<yellow>Нажмите для перехода&f {URL}'><click:open_url:'{URL}'><white><underlined>{URL}</click></hover>
+        uploading: '&7Загрузка..'
+    import:
+        nofile: '&cФайл &f{FILE}&c не существует!'
+        starting: '&7Загрузка всех кешированных данных из &f{FILE}'
+        fail: '&cПроизошла ошибка при импорте. Проверьте консоль для получения дополнительной
+            информации.'
+        insertprogress: '&eПрогресс: &f{DONE}&7/&f{TOTAL}&7 досок импортировано'
+        success: '&aКэш был импортирован из файла &f{FILE}&a!'
+no-data:
+    lb:
+        name: '---'
+        value: '---'
+    extra: '---'
+    rel:
+        position: '{POSITION}'
+        name: '---'
+        value: '---'
+loading:
+    text: Загрузка
+    short: -?-
+    position: ..
+    size: '...'
+no-player-skin:
+    default: Superman00800

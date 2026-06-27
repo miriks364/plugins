@@ -1,0 +1,215 @@
+# NOTE: Remember to check each update for language file changes or you may receive 'null' messages in chat.
+
+could-not-find-user: '&7Игрок &e%player% &7не найден'
+no-permission: '&7У вас нет прав для выполнения этой команды.'
+inventory-full: '&cВаш инвентарь заполнен.'
+disallowed-permission: '&7У вас нет доступа к Боевому Пропуску.'
+collectable-rewards-notification: '&eВы можете получить награду. Подробнее о них вы
+  можете узнать командой /bp'
+daily-quest-reset: ' &e• &fЕжедневные задания обнулены.'
+week-status-locked: §x§F§F§8§8§8§8Заблокировано
+week-status-unlocked: §x§9§D§F§F§8§8Разблокировано
+season-finished-message: '&aПройдено'
+progress-bar:
+  complete-color: '&a'
+  incomplete-color: '&c'
+  symbol: '|'
+bpa:
+  command:
+  - ''
+  - '&bBattlePass Admin Help:'
+  - /bpa - Эта страница.
+  - /bpa reload - Перезагрузить все файлы.
+  - /bpa editor - Открыть редактор заданий.
+  - /bpa set pass <игрок/online/all> <тип пропуска> - Установить тип пропуска игроку.
+  - /bpa set points <игрок> <очки> - Установить очки игроку.
+  - /bpa give points <игрок> <очки> - Выдать очки игроку.
+  - /bpa delete user <игрок> - Удалить все данные игрока.
+  - /bpa quest ids <неделя> - Список id заданий недели и их названия.
+  - /bpa daily quest ids - Список id ежедневных заданий и их названия.
+  - /bpa reset quest <игрок> <неделя> <id> - Сбросить задание игрока.
+  - /bpa progress quest <игрок> <неделя> <id задания> <кол-во> - Продвинуть задание
+    игрока.
+  - /bpa progress daily quest <игрок> <id задания> <кол-во> - Продвинуть ежедневное
+    задание игрока.
+  - /bpa refresh daily quests - Обновить ежедневные задания.
+  - /bpa new season - Сбросить уровни, ожидающие награды и очки.
+  - /bpa material <блок/предмет> - Получить название предмета в руке или блока перед
+    вами.
+  - /bpa bypass locked quests <игрок> - Разрешить игроку выполнять заблокированные
+    задания.
+  - /bpa close menu <игрок> - Закрыть открытое меню игрока.
+  internal-balance:
+  - /bpa give balance <игрок> <кол-во> - Выдать внутренний баланс.
+  - /bpa remove balance <игрок> <кол-во> - Убрать внутренний баланс.
+  - /bpa set balance <игрок> <кол-во> - Установить внутренний баланс игрока.
+help-command:
+- ''
+- '&8 &n▕&r&f Боевой Пропуск'
+- '&8 &n▕&r&a /battlepass /bp - &fОткрыть меню боевого пропуска.'
+- '&8 ▕&r&a /battlepass stats - &fСтатистика боевого пропуска.'
+- ''
+stats-command:
+- ''
+- '&8 &n▕&r&f Ваша статистика Боевого Пропуска:'
+- '&8 &n▕&r&f Тип пропуска: &f%pass_type%'
+- '&8 &n▕&r&e Уровень: &f%tier%'
+- '&8 ▕&r&f Общие баллы: &f%total_points%'
+- ''
+quests:
+  base-message-progressed: ' &e• Боевой Пропуск &7Ты продвинулся в задании &e%quest_name%
+    &8(&e%progress%&7/&8&e%required_progress%&8)'
+  base-message-completed: ' &e• Боевой Пропуск &7Ты выполнил задание &e%quest_name%'
+  boss-bar-message-progressed: ' &e• Боевой Пропуск - задание &e%quest_name% &8(&e%progress%&7/&8&e%required_progress%&8)'
+  boss-bar-message-completed: ' &e• Боевой Пропуск - задание &e%quest_name% &7выполнено'
+  askyblock_createisland-progressed: ''
+  askyblock_createisland-completed: ''
+  steps:
+    completed-info: '&7Уже выполнено'
+    base-message-step-completed: ' &e• Боевой Пропуск &7Ты выполнил этап задания &e%quest_name%'
+    boss-bar-message-step-completed: ' &e• &7Этап задания &e%quest_name% &7выполнен'
+daily-quests:
+  base-message-progressed: ' &e• Боевой Пропуск &7Ты продвинулся в ежедневном задании
+    &e%quest_name% &8(&e%progress%&7/&8&e%required_progress%&8)'
+  base-message-completed: ' &e• Боевой Пропуск &7Ты выполнил ежедневное задание &e%quest_name%'
+  boss-bar-message-progressed: ' &e• Боевой Пропуск - задание &e%quest_name% &8(&e%progress%&7/&8&e%required_progress%&8)'
+  boss-bar-message-completed: ' &e• Боевой Пропуск - ежедневное задание &e%quest_name%
+    &7выполнено'
+  askyblock_createisland-progressed: ''
+  askyblock_createisland-completed: ''
+  steps:
+    base-message-step-completed: ' &e• Боевой Пропуск &7Ты выполнил этап ежедневного
+      задания &e%quest_name%'
+    boss-bar-message-step-completed: ' &e• &7Этап задания &e%quest_name% &7выполнен'
+condition-status:
+  pass: В процессе выполнения...
+  fail: Закрыто
+  completed: Выполнено
+event-status:
+  before: '&cНачало через %date%'
+  started: '&eЗаканчивается через %date%'
+  ended: '&cУже завершено'
+  no-permission: '&cНет прав'
+  not-completed-required: '&cСначала выполни %categories%'
+boosters:
+  points: Очки
+  progress: Прогресс
+  rewards: Награды
+  serverStarted: '&7&l+&a&l%percent%% &6&l%type% &r&eсерверный бустер запущен на &6&l%time%&7.
+    &eВлияет на &6&l%affects%'
+  playerStarted: '&7&l+&a&l%percent%% &6&l%type% &r&eбустер запущен на &6&l%time%&7.
+    &eВлияет на &6&l%affects%'
+  serverEnded: '&7&l+&a&l%percent%% &4&l%type% &r&cсерверный бустер завершён. &cВлиял
+    на &6&l%affects%'
+  playerEnded: '&7&l+&a&l%percent%% &4&l%type% &r&cбустер завершён. &cВлиял на &6&l%affects%'
+  menu: '&6✰ &2&l+%booster%% &a%type% бустер'
+  command:
+    booster: '&6✰ &2&l+%booster%% &a%type% бустер, влияет на &2&l%affects% &7(&c%time%&7)'
+    server: '&7» &2&lСерверные бустеры'
+    player: '&7» &2&lЛичные бустеры'
+    permission: '&7» &2&lPermission Boosters'
+  affects:
+    join: '&r&f, '
+    all: всё
+    daily: ежедневные задания
+    week: еженедельные задания
+    n-week: неделя %num%
+    tier: уровень %tier%
+    event: событие %event%
+date-time-format: <months:мес ><weeks:нед ><days:д ><hours:ч ><minutes:м ><seconds:с>
+quest-select:
+  cancel: '&cЛКМ - отменить задание'
+  select: '&aЛКМ - выбрать задание'
+  limit: '&cВы не можете выбрать больше заданий!'
+  selected: '&aВыбрано задание %quest%'
+  cancelled: '&cОтменено задание %quest%'
+leaderboard-command:
+  tier-leaderboard:
+  - '&7&m=====&r&7[ &2Топ по уровням &7]&m====='
+  - '&7>> &b1. &r&a%battlepass_top_tier_name_1% &7- &2%battlepass_top_tier_value_1%'
+  - '&7>> &b2. &r&a%battlepass_top_tier_name_2% &7- &2%battlepass_top_tier_value_2%'
+  - '&7>> &b3. &r&a%battlepass_top_tier_name_3% &7- &2%battlepass_top_tier_value_3%'
+  - '&7>> &b4. &r&a%battlepass_top_tier_name_4% &7- &2%battlepass_top_tier_value_4%'
+  - '&7>> &b5. &r&a%battlepass_top_tier_name_5% &7- &2%battlepass_top_tier_value_5%'
+  - '&7>> ...'
+  - '&7>> &aВаш результат: &2%battlepass_top_tier_value_me% &7(&2&b%battlepass_top_tier_place_me%&r&7)'
+  - '&7>> &aОбновление через: &2%battlepass_top_time%'
+  quests-leaderboard:
+  - '&7&m=====&r&7[ &2Топ по заданиям &7]&m====='
+  - '&7>> &b1. &r&a%battlepass_top_quests_name_1% &7- &2%battlepass_top_quests_value_1%'
+  - '&7>> &b2. &r&a%battlepass_top_quests_name_2% &7- &2%battlepass_top_quests_value_2%'
+  - '&7>> &b3. &r&a%battlepass_top_quests_name_3% &7- &2%battlepass_top_quests_value_3%'
+  - '&7>> &b4. &r&a%battlepass_top_quests_name_4% &7- &2%battlepass_top_quests_value_4%'
+  - '&7>> &b5. &r&a%battlepass_top_quests_name_5% &7- &2%battlepass_top_quests_value_5%'
+  - '&7>> ...'
+  - '&7>> &aВаш результат: &2%battlepass_top_quests_value_me% &7(&2&b%battlepass_top_quests_place_me%&r&7)'
+  - '&7>> &aОбновление через: &2%battlepass_top_time%'
+storage-migrate:
+  confirm:
+  - '&cВведите команду повторно в течение 30 секунд для подтверждения.'
+  - '&cВсе игроки будут сохранены и выкинуты. Миграция может вызвать лаги - никто
+    не должен заходить во время процесса.'
+  - '&cУбедитесь, что настройки нового типа хранилища указаны верно.'
+  - '&cБустеры и текущие ежедневные задания будут сброшены.'
+  - '&cСервер выключится после завершения.'
+  - '&cПри проблемах можно вернуться к старому типу хранилища через storage-type в
+    settings.yml.'
+  kick: '&cМиграция хранилища. Не заходите на сервер до завершения...'
+  same: '&cНельзя мигрировать на тот же тип хранилища.'
+  invalid: '&cНеверный тип хранилища!'
+successful-refresh-daily: '&aУспешно &7обновлены &aежедневные &7задания.'
+successful-booster-updated: '&aУспешно &7обновлены бустеры.'
+successful-sync-daily: '&aУспешно &7синхронизированы все &aежедневные &7задания.'
+cant-refresh-daily: '&cНельзя обновить ежедневные задания - задания отключены или
+  включён режим bungee. В режиме bungee обновление доступно только на главном сервере.'
+cant-sync-daily: '&cНельзя синхронизировать ежедневные задания - режим bungee отключён
+  или задания уже синхронизированы.'
+invalid-quest-type: '&7Тип задания &c%quest_type% &7не найден.'
+quest-ids-title: '&eId заданий и их названия'
+quest-id: '&7   id: &e%quest_id% &7название: &e%quest_name%'
+invalid-quest-id: '&7Id задания &c%quest_id% &7не найден для типа &c%quest_type%&7.
+  Используй &c/bpa quest ids <тип>&7.'
+successful-reload: '&aУспешно &7перезагружены все файлы за &a%milliseconds% &7мс.'
+successful-quest-reset: '&aУспешно &7сброшено задание &a%quest_name% &7для &a%player_name%&7.'
+failed-quest-reset: '&cНе удалось &7сбросить задание &c%quest_name% &7для &c%player_name%&7.'
+successful-quest-progress: '&aУспешно &7продвинуто задание &a%quest_name%&7.'
+failed-quest-progress: '&cНе удалось продвинуть задание &a%quest_name%&c.'
+invalid-pass-id: '&7Тип пропуска с id &c%pass_id% &7не найден.'
+successful-set-pass: '&aУспешно &7установлен тип пропуска &a%pass_type% &7игроку &a%player_name%&7.'
+successful-set-pass-online: '&aУспешно &7установлен тип пропуска &a%pass_type% &7всем
+  онлайн игрокам.'
+successful-set-pass-global: '&aУспешно &7установлен тип пропуска &a%pass_type% &7всем
+  игрокам.'
+successful-give-points: '&aУспешно &7выдано &a%points% &7очков игроку &a%player_name%&7.'
+successful-give-all-points: '&aУспешно &7выдано &a%points% &7очков всем онлайн игрокам.'
+successful-set-points: '&aУспешно &7установлено &a%points% &7очков игроку &a%player_name%&7.'
+failed-set-pass-require-permission: '&7Нельзя установить тип пропуска &c%pass_type%&7
+  - включён параметр &crequired-permission&7 со значением &c%permission%&7.'
+successful-deleted-user: '&aУспешно &7удалён игрок &a%player_name%&7.'
+quest-already-done: '&a%player_name% &7уже выполнил это задание.'
+toggle-lock-bypass-on: '&c%player_name% &7теперь обходит блокировки недель.'
+toggle-lock-bypass-off: '&c%player_name% &7больше не обходит блокировки недель.'
+target-toggle-lock-bypass-on: '&cТеперь вы обходите блокировки недель.'
+target-toggle-lock-bypass-off: '&cВы больше не обходите блокировки недель.'
+user-data-deleted: '&aВы успешно удалили данные игрока &a%player_name%&7.'
+target-user-data-deleted: '&cВаши данные заданий были удалены.'
+user-data-deleted-null-player: '&cДанные игрока удалены.'
+debug-dumped: '&cДамп отладки записан в файл %file_name%'
+debug-start: '&aОтладчик запущен.'
+debug-stop: '&cОтладчик остановлен.'
+debug-not-running: '&cОтладчик не запущен.'
+debug-already-running: '&cОтладчик уже запущен.'
+debug-cleared: '&aОтладчик очищен.'
+cooldown-has-seconds: '&cПодождите %seconds% сек. перед повторным использованием.'
+confirm-new-season: '&cВведите команду повторно в течение 30 секунд. Команда необратима
+  - сначала прочитайте вики.'
+new-season-reset: '&cСброшены уровни, очки, прогресс заданий и ожидающие награды.'
+blocked-from-pass: '&c%player_name% &7заблокирован в боевом пропуске.'
+closed-player-menu: '&aЗакрыто меню игрока &a%player_name%&7, если оно было открыто.'
+invalid-number-input: '&cНе удалось распознать число.'
+given-user-balance: '&aВыдано %amount% баланса игроку %player_name%.'
+given-user-all-balance: '&aВыдано %amount% баланса всем онлайн игрокам.'
+removed-user-balance: '&aСнято %amount% баланса у %player_name%.'
+set-user-balance: '&aУстановлен баланс %amount% игроку %player_name%.'
+menu-id: '&8&o%id%'
+last-config-update: 5.0.8

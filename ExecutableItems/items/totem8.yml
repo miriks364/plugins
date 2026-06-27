@@ -1,0 +1,74 @@
+name: §6§l[✧] Талисман Рыцаря
+lore:
+- §9
+- '§7Когда во второстепенной руке:'
+- §9+25% Скорость атаки
+- §9+2 Максимальное здоровье
+- §c-3 Урон
+material: TOTEM_OF_UNDYING
+glow: false
+disableStack: false
+keepItemOnDeath: false
+canBeUsedOnlyByTheOwner: false
+cancelEventIfNotOwner: false
+onlyOwnerBlackListedActivators: []
+storeItemInfo: false
+unbreakable: false
+usage: 0
+usageLimit: -1
+cancelEventIfNoPerm: false
+disabledWorlds: []
+recognitions: []
+config_5: true
+config_update: false
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+hiders:
+  hideEnchantments: true
+  hideUnbreakable: false
+  hideAttributes: true
+  hidePotionEffects: false
+  hideUsage: false
+  hideDestroys: false
+  hidePlacedOn: false
+enchantments:
+  enchantment0:
+    enchantment: feather_falling
+    level: 6
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions: {}
+variables: {}
+activators: {}
+displayConditions:
+  playerConditions:
+    ifIsOnTheBlock:
+      blocks: []
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false
+attributes:
+  attribute1:
+    attribute: GENERIC_MAX_HEALTH
+    operation: ADD_NUMBER
+    amount: 2.0
+    slot: OFF_HAND
+    uuid: b0807a4d-02a4-4f6c-bbef-e2d1095f38f9
+  attribute0:
+    attribute: GENERIC_ATTACK_SPEED
+    operation: ADD_NUMBER
+    amount: 0.25
+    slot: OFF_HAND
+    uuid: a598e49e-0aaf-494f-8e0b-405b67a4b607
+  attribute2:
+    attribute: GENERIC_ATTACK_DAMAGE
+    operation: ADD_NUMBER
+    amount: -2.0
+    slot: OFF_HAND
+    uuid: 3bbd2932-6a20-45c1-9555-15f30e6d43e4
+config_5_98: true

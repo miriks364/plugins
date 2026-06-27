@@ -1,0 +1,14 @@
+config:
+  version: 11
+  type: cases
+DonateCase:
+  Cases:
+    '1':
+      type: item
+      location:
+        x: 0.0
+        y: 52.0
+        z: -5.0
+        pitch: 6.0
+        yaw: 6.0
+        world: spawn

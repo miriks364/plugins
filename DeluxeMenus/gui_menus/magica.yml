@@ -1,0 +1,28 @@
+menu_title: '&cМаг'
+open_command: magica
+size: 36
+items:
+  '13':
+    material: ENCHANTED_BOOK
+    slot: 13
+    display_name: '&aЗачарования'
+    lore:
+      - '&7Посмотреть список зачарований'
+    left_click_commands:
+      - "[player] enchanter"
+  '20':
+    material: ANVIL
+    slot: 20 # 12M
+    display_name: '&bОбменник'
+    lore:
+      - '&7Обменяй свои книги на особый предмет'
+    left_click_commands:
+       - "[player] tinkerer"
+  '24':
+    material: BREWING_STAND
+    slot: 24
+    display_name: '&bАлхимик'
+    lore:
+      - '&7Обьедени здесь книги, что бы получить более высокий уровень'
+    left_click_commands:
+      - "[player] alchem"

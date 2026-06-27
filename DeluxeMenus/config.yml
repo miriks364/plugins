@@ -1,0 +1,34 @@
+# DeluxeMenus 1.14.0-Release main configuration file
+# 
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/clips-plugins/deluxemenus
+
+debug: false
+check_updates: true
+gui_menus:
+  shop1:
+    file: shop1.yml
+  shop2:
+    file: shop2.yml
+  shop3:
+    file: shop3.yml
+  magica:
+    file: magica.yml
+  rtp:
+    file: rtp.yml
+  info:
+    file: info.yml
+  donate:
+    file: donate.yml
+  menu:
+    file: menu.yml
+  groups:
+    file: groups.yml
+  bp_titles:
+    file: bp_titles.yml
+  warps:
+    file: warps.yml
+  title:
+    file: title.yml
+  shop:
+    file: shop.yml

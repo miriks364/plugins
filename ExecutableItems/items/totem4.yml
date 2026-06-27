@@ -1,0 +1,74 @@
+name: §e§l[✧] Талисман Лекаря
+lore:
+- §9
+- '§7Когда во второстепенной руке:'
+- §9+10 Максимальное здоровье
+- §c-3 Броня
+- §c-2 Урон
+material: TOTEM_OF_UNDYING
+glow: false
+disableStack: false
+keepItemOnDeath: false
+canBeUsedOnlyByTheOwner: false
+cancelEventIfNotOwner: false
+onlyOwnerBlackListedActivators: []
+storeItemInfo: false
+unbreakable: false
+usage: 0
+usageLimit: -1
+cancelEventIfNoPerm: false
+disabledWorlds: []
+recognitions: []
+config_5: true
+config_update: false
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+hiders:
+  hideEnchantments: true
+  hideUnbreakable: false
+  hideAttributes: true
+  hidePotionEffects: false
+  hideUsage: false
+  hideDestroys: false
+  hidePlacedOn: false
+enchantments:
+  enchantment0:
+    enchantment: feather_falling
+    level: 6
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions: {}
+variables: {}
+activators: {}
+displayConditions:
+  playerConditions:
+    ifIsOnTheBlock:
+      blocks: []
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false
+attributes:
+  attribute1:
+    attribute: GENERIC_MAX_HEALTH
+    operation: ADD_NUMBER
+    amount: 10.0
+    slot: OFF_HAND
+    uuid: ebc6f410-36f8-457b-a85f-48187624dd92
+  attribute0:
+    attribute: GENERIC_ARMOR
+    operation: ADD_NUMBER
+    amount: -3.0
+    slot: OFF_HAND
+    uuid: 2f08b72f-4e93-4bc1-b763-c04c763f9c43
+  attribute2:
+    attribute: GENERIC_ATTACK_DAMAGE
+    operation: ADD_NUMBER
+    amount: -2.0
+    slot: OFF_HAND
+    uuid: 09e5ef20-7bf3-4a3b-8f57-d738c4984da4
+config_5_98: true

@@ -1,0 +1,24 @@
+# 
+#  ExampleDestination:
+#    world: it will be the world name
+#    pos:
+#      X:
+#      Y:
+#      Z:
+
+мир-края:
+  world: world_the_end
+  pos:
+    X: 0.0
+    Y: 64.0
+    Z: 25.0
+    pitch: 0.030526431
+    yaw: 179.88443
+мир-спавна:
+  world: spawn
+  pos:
+    X: 59.0
+    Y: 54.0
+    Z: 37.0
+    pitch: 0.0
+    yaw: 180.0

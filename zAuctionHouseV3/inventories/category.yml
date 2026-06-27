@@ -1,0 +1,136 @@
+name: "&7%zauctionhouse_category% &8(&f%page%&8/&f%maxPage%&8)"
+size: 54
+type: CATEGORY
+items:
+  slots:
+    type: NONE_SLOT
+    isPermanent: true
+    item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: "&e"
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 18
+      - 27
+      - 17
+      - 26
+      - 35
+      - 36
+      - 44
+  expireItems:
+    type: INVENTORY
+    slot: 45
+    isPermanent: true
+    inventory: "expire"
+    item:
+      material: CHEST
+      name: "&fПросроченные предметы"
+      lore:
+        - "&f» &7Вы имеете &b%zauctionhouse_expired_item% &7просроченных предметов"
+  buyItem:
+    type: INVENTORY
+    slot: 46
+    isPermanent: true
+    inventory: "buying"
+    item:
+      material: ENDER_CHEST
+      name: "&fКупленные товары"
+      lore:
+        - "&f» &7Вы имеете &b%zauctionhouse_buying_item% &7купленных предметов"           
+  next:
+    type: NEXT
+    isPermanent: true
+    slot: 50
+    item:
+      material: ARROW
+      name: "&fСледующая страница"      
+  previous:
+    type: PREVIOUS
+    isPermanent: true
+    slot: 48
+    item:
+      material: ARROW
+      name: "&fПредыдущая страница"
+  informations:
+    type: CHANGE_SORT
+    slot: 49
+    isPermanent: true
+    item:
+      material: NETHER_STAR
+      name: "&fИнформация" # 27t
+      lore:
+        - "&7&m-------------------------------------"
+        - "&f&l» &7Добро пожаловать в аукцион"
+        - "&f&l» &7это рынок, на котором все игроки"
+        - "&f&l» &7может продавать или покупать товары."
+        - ""
+        - "&f&l» &7Чтобы иметь возможность продавать товары"
+        - "&f&l» &7вы должны сделать следующее"
+        - ""
+        - "&f&l» &a/ah sell &7<&aцена&7> &8[&7<&fколичество&7>&8]"
+        - ""
+        - "&f&l» &7У вас лимит на продаже предметов&7: &b%zauctionhouse_counts%"
+        - "&f&l» &7Вид сортировки&7: &b%zauctionhouse_sorting%"
+        - "&f&l» &7Нажмите, чтобы &bсменить &7вид сортировки"
+        - "&7&m-------------------------------------"
+               
+  playerItems:
+    type: INVENTORY
+    inventory: "items"
+    isPermanent: true
+    slot: 52
+    item:
+      material: SUNFLOWER
+      name: "&fВаши предметы"
+      lore:
+        - "&f» &7Вы имеете &b%zauctionhouse_currents_item% &7предметов"        
+  
+  categories:
+    type: INVENTORY
+    inventory: "categories"
+    slot: 53
+    isPermanent: true
+    item:
+      material: CHEST_MINECART
+      name: "&fКатегории"
+  items:
+    type: AUCTION_ITEM
+    isPermanent: true
+    slots:
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 19
+      - 20
+      - 21
+      - 22
+      - 23
+      - 24
+      - 25
+      - 28
+      - 29
+      - 30
+      - 31
+      - 32
+      - 33
+      - 34
+      - 37
+      - 38
+      - 39
+      - 40
+      - 41
+      - 42
+      - 43

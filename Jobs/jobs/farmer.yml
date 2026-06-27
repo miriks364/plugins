@@ -1,0 +1,730 @@
+Farmer Job:
+  fullname: Фермер
+  shortname: Фм
+  FullDescription:
+  - "{#D6E3CC}В этой работе вам нужно"
+  - "{#D6E3CC}выполнять сельскохозяйственные работы,"
+  - "{#D6E3CC}чтобы получать деньги."
+  ChatColour: YELLOW
+  BossBarColour: PURPLE
+  chat-display: none
+  max-level: 100
+  vip-max-level: 150
+  leveling-progression-equation: 98*(joblevel)+(joblevel*joblevel*2)
+  income-progression-equation: baseincome+(baseincome*(joblevel-2)*0.05)-((baseincome+(baseincome*(joblevel-2)*0.05))
+    * ((numjobs-1)*0.02))
+  points-progression-equation: basepoints
+  experience-progression-equation: baseexperience+(baseexperience*(joblevel-2)*0.05)-((baseexperience+(joblevel-2)*0.05)
+    * ((numjobs-1)*0.2))
+  rejoinCooldown: 43200
+  maxDailyQuests: 0
+  Quests: []
+  Gui:
+    Item: GOLDEN_HOE
+  Break:
+    materials:
+      - ACACIA_LEAVES;0.01;0.01;0.02
+      - BIRCH_LEAVES;0.01;0.005;0.02
+      - DARK_OAK_LEAVES;0.01;0.005;0.02
+      - JUNGLE_LEAVES;0.01;0.005;0.02
+      - OAK_LEAVES;0.01;0.005;0.02
+      - SPRUCE_LEAVES;0.01;0.005;0.02
+      - ACACIA_SAPLING;0.01;0.005;0.01
+      - BIRCH_SAPLING;0.01;0.005;0.01
+      - DARK_OAK_SAPLING;0.01;0.005;0.01
+      - JUNGLE_SAPLING;0.01;0.005;0.01
+      - OAK_SAPLING;0.01;0.01;0.02
+      - SPRUCE_SAPLING;0.01;0.005;0.01
+      - BAMBOO_SAPLING;0.01;0.005;0.01
+      - BRAIN_CORAL;0.04;0.04;0.05
+      - BRAIN_CORAL_FAN;0.03;0.03;0.05
+      - BUBBLE_CORAL;0.04;0.04;0.05
+      - BUBBLE_CORAL_FAN;0.03;0.03;0.05
+      - FIRE_CORAL;0.04;0.04;0.05
+      - FIRE_CORAL_FAN;0.03;0.03;0.05
+      - HORN_CORAL;0.04;0.04;0.05
+      - HORN_CORAL_FAN;0.03;0.03;0.05
+      - TUBE_CORAL;0.04;0.04;0.05
+      - TUBE_CORAL_FAN;0.03;0.03;0.05
+      - ALLIUM;0.02;0.01;0.02
+      - AZURE_BLUET;0.02;0.01;0.02
+      - BEETROOTS;0.01;0.01;0.01
+      - BLUE_ORCHID;0.02;0.01;0.02
+      - BROWN_MUSHROOM;0.02;0.02;0.03
+      - CARROTS;0.02;0.02;0.03
+      - COCOA;0.01;0.02;0.02
+      - CORNFLOWER;0.1;0.2;0.3
+      - CRIMSON_FUNGUS;0.02;0.02;0.03
+      - DANDELION;0.02;0.01;0.02
+      - FERN;0.001;0.001;0.005
+      - GRASS;0.001;0.001;0.005
+      - LARGE_FERN;0.001;0.001;0.005
+      - LILAC;0.01;0.01;0.01
+      - LILY_OF_THE_VALLEY;0.1;0.2;0.2
+      - LILY_PAD;0.02;0.02;0.02
+      - OXEYE_DAISY;0.02;0.03;0.03
+      - PEONY;0.03;0.01;0.05
+      - POTATOES;0.01;0.01;0.02
+      - POPPY;0.02;0.01;0.02
+      - RED_MUSHROOM;0.02;0.02;0.03
+      - ROSE_BUSH;0.03;0.01;0.05
+      - SEA_PICKLE;0.01;0.01;0.02
+      - SEAGRASS;0.01;0.01;0.02
+      - SUNFLOWER;0.2;0.3;0.2
+      - TALL_GRASS;0.001;0.001;0.005
+      - TALL_SEAGRASS;0.01;0.01;0.02
+      - WARPED_FUNGUS;0.03;0.03;0.04
+      - WITHER_ROSE;0.2;0.03;0.3
+      - ORANGE_TULIP;0.02;0.01;0.02
+      - PINK_TULIP;0.02;0.01;0.02
+      - RED_TULIP;0.02;0.01;0.02
+      - WHEAT;0.02;0.005;0.02
+      - WHITE_TULIP;0.02;0.01;0.02
+      - CACTUS;0.03;0.01;0.02
+      - WARPED_ROOTS;0.03;0.03;0.04
+      - CRIMSON_ROOTS;0.02;0.02;0.03
+      - VINE;0.01;0.01;0.02
+      - TWISTING_VINES;0.1;0.1;0.2
+      - WEEPING_VINES;0.1;0.1;0.2
+      - NETHER_SPROUTS;0.01;0.005;0.002
+      - NETHER_WART;0.04;0.03;0.02
+      - KELP;0.02;0.01;0.02
+      - KELP_PLANT;0.02;0.01;0.02
+      - SUGAR_CANE;0.01;0.01;0.02
+      - BAMBOO;0.01;0.005;0.005
+      - CHORUS_PLANT;0.1;0.2;0.2
+      - CHORUS_FLOWER;0.1;0.2;0.2
+      - DEAD_BUSH;0.01;0.002;0.003
+      - SWEET_BERRY_BUSH;0.1;0.2;0.2
+      - MELON;0.02;0.02;0.03
+      - PUMPKIN;0.02;0.02;0.03
+  Place:
+    materials:
+      - DEAD_BRAIN_CORAL;0.01;0.01;0.02
+      - DEAD_BRAIN_CORAL_FAN;0.01;0.02;0.02
+      - DEAD_BUBBLE_CORAL;0.01;0.01;0.02
+      - DEAD_BUBBLE_CORAL_FAN;0.01;0.02;0.02
+      - DEAD_FIRE_CORAL;0.01;0.01;0.02
+      - DEAD_FIRE_CORAL_FAN;0.01;0.02;0.02
+      - DEAD_HORN_CORAL;0.01;0.01;0.02
+      - DEAD_HORN_CORAL_FAN;0.01;0.02;0.02
+      - DEAD_TUBE_CORAL;0.01;0.01;0.02
+      - DEAD_TUBE_CORAL_FAN;0.01;0.02;0.02
+  commands:
+    LEVELUP:
+      command:
+      - minecraft:playsound minecraft:job.level_up player [player] ~ ~ ~ 100
+      - minecraft:execute at [player] run summon firework_rocket ~ ~1 ~ {LifeTime:16,FireworksItem:{id:firework_rocket,Count:1,tag:{Fireworks:{Explosions:[{Type:0,Flicker:1,Colors:[I;15435844],FadeColors:[I;14602026]}],Flight:1}}}
+      levelFrom: 2
+      levelUntil: 100
+    '2':
+      command:
+      - eco give [player] 10
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"1 ➜ ","color":"dark_gray"},{"text":"2","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 2
+      levelUntil: 2
+    '3':
+      command:
+      - eco give [player] 10
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"2 ➜ ","color":"dark_gray"},{"text":"3","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 3
+      levelUntil: 3
+    '4':
+      command:
+      - eco give [player] 15
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"3 ➜ ","color":"dark_gray"},{"text":"4","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 4
+      levelUntil: 4
+    '5':
+      command:
+      - eco give [player] 20
+      - minecraft:xp add [player] 10 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"4 ➜ ","color":"dark_gray"},{"text":"5","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 5
+      levelUntil: 5
+    '6':
+      command:
+      - eco give [player] 20
+      - minecraft:xp add [player] 15 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"5 ➜ ","color":"dark_gray"},{"text":"6","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 6
+      levelUntil: 6
+    '7':
+      command:
+      - eco give [player] 25
+      - minecraft:xp add [player] 20 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"6 ➜ ","color":"dark_gray"},{"text":"7","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 7
+      levelUntil: 7
+    '8':
+      command:
+      - eco give [player] 30
+      - minecraft:xp add [player] 20 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"7 ➜ ","color":"dark_gray"},{"text":"8","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 8
+      levelUntil: 8
+    '9':
+      command:
+      - eco give [player] 30
+      - minecraft:xp add [player] 20 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"8 ➜ ","color":"dark_gray"},{"text":"9","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 9
+      levelUntil: 9
+    '10':
+      command:
+      - eco give [player] 100
+      - minecraft:xp add [player] 1 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"9 ➜ ","color":"dark_gray"},{"text":"10","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 10
+      levelUntil: 10
+    '11':
+      command:
+      - eco give [player] 35
+      - minecraft:xp add [player] 20 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"10 ➜ ","color":"dark_gray"},{"text":"11","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 11
+      levelUntil: 11
+    '12':
+      command:
+      - eco give [player] 40
+      - minecraft:xp add [player] 20 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"11 ➜ ","color":"dark_gray"},{"text":"12","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 12
+      levelUntil: 12
+    '13':
+      command:
+      - eco give [player] 40
+      - minecraft:xp add [player] 25 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"12 ➜ ","color":"dark_gray"},{"text":"13","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 13
+      levelUntil: 13
+    '14':
+      command:
+      - eco give [player] 45
+      - minecraft:xp add [player] 25 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"13 ➜ ","color":"dark_gray"},{"text":"14","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 14
+      levelUntil: 14
+    '15':
+      command:
+      - eco give [player] 50
+      - minecraft:xp add [player] 30 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"14 ➜ ","color":"dark_gray"},{"text":"15","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 15
+      levelUntil: 15
+    '16':
+      command:
+      - eco give [player] 55
+      - minecraft:xp add [player] 30 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"15 ➜ ","color":"dark_gray"},{"text":"16","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 16
+      levelUntil: 16
+    '17':
+      command:
+      - eco give [player] 60
+      - minecraft:xp add [player] 30 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"16 ➜ ","color":"dark_gray"},{"text":"17","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 17
+      levelUntil: 17
+    '18':
+      command:
+      - eco give [player] 60
+      - minecraft:xp add [player] 35 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"17 ➜ ","color":"dark_gray"},{"text":"18","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 18
+      levelUntil: 18
+    '19':
+      command:
+      - eco give [player] 65
+      - minecraft:xp add [player] 40 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"18 ➜ ","color":"dark_gray"},{"text":"19","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 19
+      levelUntil: 19
+    '20':
+      command:
+      - eco give [player] 200
+      - minecraft:xp add [player] 2 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"19 ➜ ","color":"dark_gray"},{"text":"20","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 20
+      levelUntil: 20
+    '21':
+      command:
+      - eco give [player] 70
+      - minecraft:xp add [player] 40 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"20 ➜ ","color":"dark_gray"},{"text":"21","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 21
+      levelUntil: 21
+    '22':
+      command:
+      - eco give [player] 70
+      - minecraft:xp add [player] 45 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"21 ➜ ","color":"dark_gray"},{"text":"22","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 22
+      levelUntil: 22
+    '23':
+      command:
+      - eco give [player] 80
+      - minecraft:xp add [player] 45 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"22 ➜ ","color":"dark_gray"},{"text":"23","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 23
+      levelUntil: 23
+    '24':
+      command:
+      - eco give [player] 85
+      - minecraft:xp add [player] 50 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"23 ➜ ","color":"dark_gray"},{"text":"24","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 24
+      levelUntil: 24
+    '25':
+      command:
+      - eco give [player] 85
+      - minecraft:xp add [player] 55 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"24 ➜ ","color":"dark_gray"},{"text":"25","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 25
+      levelUntil: 25
+    '26':
+      command:
+      - eco give [player] 90
+      - minecraft:xp add [player] 55 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"25 ➜ ","color":"dark_gray"},{"text":"26","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 26
+      levelUntil: 26
+    '27':
+      command:
+      - eco give [player] 90
+      - minecraft:xp add [player] 60 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"26 ➜ ","color":"dark_gray"},{"text":"27","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 27
+      levelUntil: 27
+    '28':
+      command:
+      - eco give [player] 100
+      - minecraft:xp add [player] 65 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"27 ➜ ","color":"dark_gray"},{"text":"28","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 28
+      levelUntil: 28
+    '29':
+      command:
+      - eco give [player] 100
+      - minecraft:xp add [player] 65 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"28 ➜ ","color":"dark_gray"},{"text":"29","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 29
+      levelUntil: 29
+    '30':
+      command:
+      - eco give [player] 300
+      - minecraft:xp add [player] 3 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"29 ➜ ","color":"dark_gray"},{"text":"30","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 30
+      levelUntil: 30
+    '31':
+      command:
+      - eco give [player] 100
+      - minecraft:xp add [player] 70 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"30 ➜ ","color":"dark_gray"},{"text":"31","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 31
+      levelUntil: 31
+    '32':
+      command:
+      - eco give [player] 110
+      - minecraft:xp add [player] 70 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"31 ➜ ","color":"dark_gray"},{"text":"32","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 32
+      levelUntil: 32
+    '33':
+      command:
+      - eco give [player] 110
+      - minecraft:xp add [player] 75 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"32 ➜ ","color":"dark_gray"},{"text":"33","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 33
+      levelUntil: 33
+    '34':
+      command:
+      - eco give [player] 120
+      - minecraft:xp add [player] 80 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"33 ➜ ","color":"dark_gray"},{"text":"34","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 34
+      levelUntil: 34
+    '35':
+      command:
+      - eco give [player] 130
+      - minecraft:xp add [player] 90 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"34 ➜ ","color":"dark_gray"},{"text":"35","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 35
+      levelUntil: 35
+    '36':
+      command:
+      - eco give [player] 140
+      - minecraft:xp add [player] 100 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"35 ➜ ","color":"dark_gray"},{"text":"36","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 36
+      levelUntil: 36
+    '37':
+      command:
+      - eco give [player] 150
+      - minecraft:xp add [player] 100 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"36 ➜ ","color":"dark_gray"},{"text":"37","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 37
+      levelUntil: 37
+    '38':
+      command:
+      - eco give [player] 160
+      - minecraft:xp add [player] 110 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"37 ➜ ","color":"dark_gray"},{"text":"38","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 38
+      levelUntil: 38
+    '39':
+      command:
+      - eco give [player] 170
+      - minecraft:xp add [player] 110 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"38 ➜ ","color":"dark_gray"},{"text":"39","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 39
+      levelUntil: 39
+    '40':
+      command:
+      - eco give [player] 400
+      - minecraft:xp add [player] 4 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"39 ➜ ","color":"dark_gray"},{"text":"40","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 40
+      levelUntil: 40
+    '41':
+      command:
+      - eco give [player] 180
+      - minecraft:xp add [player] 120 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"40 ➜ ","color":"dark_gray"},{"text":"41","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 41
+      levelUntil: 41
+    '42':
+      command:
+      - eco give [player] 180
+      - minecraft:xp add [player] 120 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"41 ➜ ","color":"dark_gray"},{"text":"42","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 42
+      levelUntil: 42
+    '43':
+      command:
+      - eco give [player] 190
+      - minecraft:xp add [player] 125 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"42 ➜ ","color":"dark_gray"},{"text":"43","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 43
+      levelUntil: 43
+    '44':
+      command:
+      - eco give [player] 200
+      - minecraft:xp add [player] 130 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"43 ➜ ","color":"dark_gray"},{"text":"44","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 44
+      levelUntil: 44
+    '45':
+      command:
+      - eco give [player] 200
+      - minecraft:xp add [player] 150 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"44 ➜ ","color":"dark_gray"},{"text":"45","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 45
+      levelUntil: 45
+    '46':
+      command:
+      - eco give [player] 210
+      - minecraft:xp add [player] 150 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"45 ➜ ","color":"dark_gray"},{"text":"46","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 46
+      levelUntil: 46
+    '47':
+      command:
+      - eco give [player] 220
+      - minecraft:xp add [player] 160 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"46 ➜ ","color":"dark_gray"},{"text":"47","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 47
+      levelUntil: 47
+    '48':
+      command:
+      - eco give [player] 230
+      - minecraft:xp add [player] 170 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"47 ➜ ","color":"dark_gray"},{"text":"48","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 48
+      levelUntil: 48
+    '49':
+      command:
+      - eco give [player] 240
+      - minecraft:xp add [player] 170 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"48 ➜ ","color":"dark_gray"},{"text":"49","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 49
+      levelUntil: 49
+    '50':
+      command:
+      - eco give [player] 500
+      - minecraft:xp add [player] 5 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"49 ➜ ","color":"dark_gray"},{"text":"50","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 50
+      levelUntil: 50
+    '51':
+      command:
+      - eco give [player] 240
+      - minecraft:xp add [player] 180 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"50 ➜ ","color":"dark_gray"},{"text":"51","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 51
+      levelUntil: 51
+    '52':
+      command:
+      - eco give [player] 250
+      - minecraft:xp add [player] 190 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"51 ➜ ","color":"dark_gray"},{"text":"52","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 52
+      levelUntil: 52
+    '53':
+      command:
+      - eco give [player] 300
+      - minecraft:xp add [player] 200 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"52 ➜ ","color":"dark_gray"},{"text":"53","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 53
+      levelUntil: 53
+    '54':
+      command:
+      - eco give [player] 300
+      - minecraft:xp add [player] 210 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"53 ➜ ","color":"dark_gray"},{"text":"54","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 54
+      levelUntil: 54
+    '55':
+      command:
+      - eco give [player] 320
+      - minecraft:xp add [player] 230 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"54 ➜ ","color":"dark_gray"},{"text":"55","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 55
+      levelUntil: 55
+    '56':
+      command:
+      - eco give [player] 340
+      - minecraft:xp add [player] 250 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"55 ➜ ","color":"dark_gray"},{"text":"56","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 56
+      levelUntil: 56
+    '57':
+      command:
+      - eco give [player] 360
+      - minecraft:xp add [player] 270 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"56 ➜ ","color":"dark_gray"},{"text":"57","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 57
+      levelUntil: 57
+    '58':
+      command:
+      - eco give [player] 380
+      - minecraft:xp add [player] 290 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"57 ➜ ","color":"dark_gray"},{"text":"58","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 58
+      levelUntil: 58
+    '59':
+      command:
+      - eco give [player] 400
+      - minecraft:xp add [player] 300 points
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"58 ➜ ","color":"dark_gray"},{"text":"59","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 59
+      levelUntil: 59
+    '60':
+      command:
+      - eco give [player] 600
+      - minecraft:xp add [player] 6 levels
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"59 ➜ ","color":"dark_gray"},{"text":"60","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 60
+      levelUntil: 60
+    '61':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"60 ➜ ","color":"dark_gray"},{"text":"61","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 61
+      levelUntil: 61
+    '62':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"61 ➜ ","color":"dark_gray"},{"text":"62","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 62
+      levelUntil: 62
+    '63':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"62 ➜ ","color":"dark_gray"},{"text":"63","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 63
+      levelUntil: 63
+    '64':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"63 ➜ ","color":"dark_gray"},{"text":"64","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 64
+      levelUntil: 64
+    '65':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"64 ➜ ","color":"dark_gray"},{"text":"65","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 65
+      levelUntil: 65
+    '66':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"65 ➜ ","color":"dark_gray"},{"text":"66","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 66
+      levelUntil: 66
+    '67':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"66 ➜ ","color":"dark_gray"},{"text":"67","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 67
+      levelUntil: 67
+    '68':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"67 ➜ ","color":"dark_gray"},{"text":"68","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 68
+      levelUntil: 68
+    '69':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"68 ➜ ","color":"dark_gray"},{"text":"69","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 69
+      levelUntil: 69
+    '70':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"69 ➜ ","color":"dark_gray"},{"text":"70","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 70
+      levelUntil: 70
+    '71':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"70 ➜ ","color":"dark_gray"},{"text":"71","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 71
+      levelUntil: 71
+    '72':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"71 ➜ ","color":"dark_gray"},{"text":"72","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 72
+      levelUntil: 72
+    '73':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"72 ➜ ","color":"dark_gray"},{"text":"73","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 73
+      levelUntil: 73
+    '74':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"73 ➜ ","color":"dark_gray"},{"text":"74","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 74
+      levelUntil: 74
+    '75':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"74 ➜ ","color":"dark_gray"},{"text":"75","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 75
+      levelUntil: 75
+    '76':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"75 ➜ ","color":"dark_gray"},{"text":"76","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 76
+      levelUntil: 76
+    '77':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"76 ➜ ","color":"dark_gray"},{"text":"77","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 77
+      levelUntil: 77
+    '78':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"77 ➜ ","color":"dark_gray"},{"text":"78","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 78
+      levelUntil: 78
+    '79':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"78 ➜ ","color":"dark_gray"},{"text":"79","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 79
+      levelUntil: 79
+    '80':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"79 ➜ ","color":"dark_gray"},{"text":"80","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 80
+      levelUntil: 80
+    '81':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"80 ➜ ","color":"dark_gray"},{"text":"81","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 81
+      levelUntil: 81
+    '82':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"81 ➜ ","color":"dark_gray"},{"text":"82","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 82
+      levelUntil: 82
+    '83':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"82 ➜ ","color":"dark_gray"},{"text":"83","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 83
+      levelUntil: 83
+    '84':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"83 ➜ ","color":"dark_gray"},{"text":"84","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 84
+      levelUntil: 84
+    '85':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"84 ➜ ","color":"dark_gray"},{"text":"85","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 85
+      levelUntil: 85
+    '86':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"85 ➜ ","color":"dark_gray"},{"text":"86","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 86
+      levelUntil: 86
+    '87':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"86 ➜ ","color":"dark_gray"},{"text":"87","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 87
+      levelUntil: 87
+    '88':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"87 ➜ ","color":"dark_gray"},{"text":"88","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 88
+      levelUntil: 88
+    '89':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"88 ➜ ","color":"dark_gray"},{"text":"89","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 89
+      levelUntil: 89
+    '90':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"89 ➜ ","color":"dark_gray"},{"text":"90","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 90
+      levelUntil: 90
+    '91':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"90 ➜ ","color":"dark_gray"},{"text":"91","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 91
+      levelUntil: 91
+    '92':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"91 ➜ ","color":"dark_gray"},{"text":"92","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 92
+      levelUntil: 92
+    '93':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"92 ➜ ","color":"dark_gray"},{"text":"93","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 93
+      levelUntil: 93
+    '94':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"93 ➜ ","color":"dark_gray"},{"text":"94","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 94
+      levelUntil: 94
+    '95':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"94 ➜ ","color":"dark_gray"},{"text":"95","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 95
+      levelUntil: 95
+    '96':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"95 ➜ ","color":"dark_gray"},{"text":"96","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 96
+      levelUntil: 96
+    '97':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"96 ➜ ","color":"dark_gray"},{"text":"97","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 97
+      levelUntil: 97
+    '98':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"97 ➜ ","color":"dark_gray"},{"text":"98","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 98
+      levelUntil: 98
+    '99':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"98 ➜ ","color":"dark_gray"},{"text":"99","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 99
+      levelUntil: 99
+    '100':
+      command:
+      - minecraft:tellraw [player] ["","逗","\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"Farmer ","color":"#EFCA4F"},{"text":"99 ➜ ","color":"dark_gray"},{"text":"100","color":"#EFCA4F"},"\n",{"text":"\u0020\u0020\u0020\u0020\u0020\u0020\u0020\u0020","bold":true},{"text":"ᴄʟɪᴄᴋ ᴛᴏ ᴠɪᴇᴡ ʀᴇᴡᴀʀᴅꜱ","color":"#2D8CE5","clickEvent":{"action":"run_command","value":"/jobfarmer"},"hoverEvent":{"action":"show_text","contents":["View the rewards"]}},"\n"]
+      levelFrom: 100
+      levelUntil: 100
+# 08GBuwfbxsjXuybWeGiKERaWfXUQrhVBIyHs2q1GppiNExeqcmGc2v9LbF

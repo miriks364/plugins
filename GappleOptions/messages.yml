@@ -1,0 +1,549 @@
+#########################################################################################
+#                                                                                       #
+# GappleOptions, a free resource by Norska @ https://norska.dev                         #
+#                                                                                       #
+# Wiki: https://norska.dev/docs/welcome                                                 #
+# Support: https://norska.dev/discord/                                                  #
+#                                                                                       #
+# You are editing the messages.yml file of GappleOptions.                               #
+#                                                                                       #
+#########################################################################################
+
+#########################################################################################
+#                                                                                       #
+# NOTE: PLEASE READ BEFORE CONFIGURING!                                                 #
+#                                                                                       #
+# If PlaceholderAPI is installed you can use any placeholder inside messages,           #
+# make sure to properly install any extension using /papi ecloud.                       #
+#                                                                                       #
+# Placeholders that are inside {} (e.g {0}, {1}) are inner placeholders.                #
+# To use PAPI's placeholders, use them normally, like %player_gamemode%, etc.           #
+#                                                                                       #
+# Scopes:                                                                               #
+# 1) Global -> All online players will get the message.                                 #
+# 2) User -> User that executed commands/triggered event will get the message.          #
+# 3) Limited -> Only users/systems with specific perms will get the message.            #
+#                                                                                       #
+# Note: Scopes are per message and cannot be manually altered.                          #
+#                                                                                       #
+#########################################################################################     
+
+# Note: To avoid any confusion:
+# GAPPLES -> Enchanted Golden Apples
+# CRAPPLES -> Golden Apples
+
+# Note: Whether or not to strip colors from messages shown to console.
+stripConsole: true
+messages:
+
+   # Note: Use {PREFIX} in any message to add the below prefix!
+  prefix: <GRADIENT:FFE609>&lКулдаун</GRADIENT:FF3CBD>&r
+  EVENT_GAPPLES_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fЗАЧ.Яблоки отключены!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fЗАЧ.Яблоки отключены!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fЗАЧ.Яблоки отключены.'
+         
+  EVENT_GAPPLES_CRAFTING_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fВы не можете крафтить кости!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fВы не можете крафтить ЗОЛ.ЯБЛОКИ!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fВы не можете создавать кости!'
+         
+  EVENT_GAPPLES_CONSUME:
+   # Placeholders: {0} = cooldown
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fConsumed &e&lGAPPLE&f! &7(Перезарядка: &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &e&lЗАЧ.ЯБЛОКИ&f! &7(Перезарядка: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '&e&lGAPPLED!'
+      subtitleContent: '&7(Перезарядка: &e{0}&7)'
+         
+  EVENT_GAPPLES_COOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e&lЗАЧ.ЯБЛОКО &fвсе еще на перезарядке &7(Время восстановления:
+        &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &e&lЗАЧ.ЯБЛОКИ &fперезаряжаются! &7(До перезарядки: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&e&lGAPPLES &7(Перезарядка: &e{0}&7)'
+         
+  EVENT_GAPPLES_COOLDOWN_OVER:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fКулдаун для &e&lЗАЧ.ЯБЛОК &fзакончился!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fКулдаун для &e&lЗАЧ.ЯБЛОК &fзакончился!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fТеперь вы можете снова использовать &e&lЗОЛ.ЯБЛОКИ&f!'
+         
+   ###############################           
+       
+  EVENT_CRAPPLES_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fCrapples отключены!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fЗОЛ.ЯБЛОКИ отключены!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fCrapples отключены.'
+  EVENT_CRAPPLES_CRAFTING_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fYou cannot craft crapples!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fYou cannot craft crapples!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fYou cannot craft crapples!'
+         
+  EVENT_CRAPPLES_CONSUME:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e&lCRAPPLE&f! &7(Перезарядка: &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &e&lЗОЛ.ЯБЛОКИ&f! &7(Перезарядка: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '&e&lХУЙ!'
+      subtitleContent: '&7(Перезарядка: &e{0}&7)'
+         
+  EVENT_CRAPPLES_COOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e&lCRAPPLES &fвсе еще на перезарядке &7(Время восстановления:
+        &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &e&lЗОЛ.ЯБЛОКИ &fперезаряжаются! &7(До перезарядки: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&e&lCRAPPLES &7(Перезарядка: &e{0}&7)'
+         
+  EVENT_CRAPPLES_COOLDOWN_OVER:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fВремя восстановления для &e&lЗОЛ.ЯБЛОК &fзакончилось!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fКулдаун для &e&lЗОЛ.ЯБЛОК &fзакончился!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fТеперь вы можете снова использовать &e&lЗОЛ.ЯБЛОКИ&f!'
+         
+   ###############################  
+         
+  EVENT_ENDERPEARLS_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fEnderpearls отключены!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fЭндер-жемчуг отключен!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fEnderpearls отключены.'
+         
+  EVENT_ENDERPEARLS_CONSUME:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fИспользуется &d&lENDERPEARL&f! &7(Перезарядка: &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fИспользован &d&lЭндер-жемчуг&f! &7(Перезарядка: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '&d&lENDERPEARLED!'
+      subtitleContent: '&7(Перезарядка: &e{0}&7)'
+         
+  EVENT_ENDERPEARLS_COOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &d&lENDERPEARLS &fвсе еще на перезарядке &7(Время восстановления:
+        &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &d&lЭндер-жемчуг &fперезаряжается! &7(До перезарядки:
+        &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&d&lЭндер-жемчуг &7(До перезарядки: &e{0}&7)'
+         
+  EVENT_ENDERPEARLS_COOLDOWN_OVER:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fПерезарядка для &d&lENDERPEARLS &fзавершена!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '&7[&a&l✓&7] &fВремя восстановления &d&lЭндер-жемчуга &fзакончилось!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fТеперь вы можете снова использовать &d&lЭндер-жемчуг&f!'
+  EVENT_WINDCHARGES_DISABLED:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fWindcharges are disabled!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fWindcharges are disabled!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fWindcharges are disabled.'
+  EVENT_WINDCHARGES_CONSUME:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fUsed &7&lWINDCHARGE&f! &7(Cooldown: &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fUsed &7&lWINDCHARGE&f! &7(Cooldown: &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '&7&lWINDCHARGED!'
+      subtitleContent: '&7(Cooldown: &e{0}&7)'
+  EVENT_WINDCHARGES_COOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &7&lWINDCHARGES &fare still on cooldown &7(Cooldown: &e{0}&7)'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &7&lWINDCHARGES &fare still on cooldown! &7(Cooldown:
+        &e{0}&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&7&lWINDCHARGES &7(Cooldown: &e{0}&7)'
+  EVENT_WINDCHARGES_COOLDOWN_OVER:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fCooldowns for &7&lWINDCHARGES &fare over!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '&7[&a&l✓&7] &fCooldowns for &7&lWINDCHARGES &fare over!'
+      duration: 0
+    titles:
+      enabled: true
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fYou can now use a &7&lWINDCHARGE &fagain!'
+         
+   ###############################  
+         
+  EVENT_DUALCOOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: false
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fВы можете использовать только один тип золотого яблока за
+        раз!'
+      - ''
+    actionbar:
+      enabled: true
+      content: '{PREFIX} &f» &fДвойное время восстановления включено! &7(&e{0} осталось&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fДвойное время восстановления включено! &7(&e{0} осталось&7)'
+
+   ############################### 
+
+  COMMAND_RESET_SUCCESS:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fReset &e{1} &fcooldown для &e{0}&f!'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &fReset &e{1} &fcooldown для &e{0}&f!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fСбросить &e{1} &fcooldown для &e{0}&f!'
+         
+  COMMAND_RESET_SUCCESS_PLAYER:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e{0} &fсбросьте время восстановления &e{1} &f!'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &e{0} &fсбросьте время восстановления &e{1} &f!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&e{0} &fсбросьте время восстановления &e{1} &f!'
+         
+  COMMAND_RESET_ERROR_NOT_ONLINE:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e{0} &f не в сети!'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &e{0} &f не в сети!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&e{0} &f не в сети!'
+         
+  COMMAND_RESET_ERROR_NOT_VALID:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - ' {PREFIX} &f» &fНе удалось сбросить время восстановления, так как предмет
+        аргумента неверен!'
+      - ''
+      - '  &eДетали:'
+      - '  &6• &eВаш аргумент: &f{0}'
+      - '  &6• &eОжидаемый аргумент: &fCrapple, Gapple, Enderpearl'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» Аргумент &fItem не подтвержден!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fItem Аргумент неверен!'
+         
+  COMMAND_RESET_ERROR_NO_COOLDOWN:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &e{0} &f не имеет времени восстановления для &e{1}&f!'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &e{0} &f не имеет времени восстановления для &e{1}&f!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&e{0} &f не имеет времени восстановления для &e{1}&f!'
+         
+   ###############################  
+      
+  COMMAND_RELOAD:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fПерезагружены файлы сборки. &7(&f{0}ms&7)'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &fПерезагружены файлы сборки. &7(&f{0}ms&7)'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fПерезагружена настройка!'
+         
+  COMMAND_NOPERMISSION:
+   # Placeholders: None
+   # Scope: User
+    chatMessage:
+      enabled: true
+      centered: false
+      content:
+      - ''
+      - '{PREFIX} &f» &fУ вас нет прав на выполнение этой команды!'
+      - ''
+    actionbar:
+      enabled: false
+      content: '{PREFIX} &f» &fУ вас нет прав на выполнение этой команды!'
+      duration: 0
+    titles:
+      enabled: false
+      titleContent: '{PREFIX}'
+      subtitleContent: '&fУ вас нет разрешения!'

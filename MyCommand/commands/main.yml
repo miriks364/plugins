@@ -1,0 +1,67 @@
+login_alias:
+  command: /l
+  type: ALIAS
+  alias: /login
+  permission-required: false
+  register: true
+stop_alias:
+  command: /end
+  type: ALIAS
+  alias: /stop
+  permission-required: false
+  register: false
+death:
+  command: /death
+  type: ALIAS
+  alias: /dc show
+  permission-required: false
+  register: true
+setwarp:
+  command: /setwarp
+  type: ALIAS
+  alias: /warp set
+  permission-required: false
+  register: true
+delwarp:
+  command: /delwarp
+  type: ALIAS
+  alias: /warp remove
+  permission-required: false
+  register: true
+enchants_alias:
+  command: /enchants
+  type: ALIAS
+  alias: /enchants
+  permission-required: false
+  register: true
+gm_alias:
+  command: /gm
+  type: RUN_COMMAND
+  runcmd:
+  - "/gamemode $multiargs"
+  register: true
+  permission-required: true
+  permission-node: gm.use
+  tab_completer:
+  - survival
+  - creative
+  - adventure
+grant:
+  command: /grant
+  type: RUN_CONSOLE
+  runcmd:
+  - /lp user $arg1 parent add lite 
+  - /lp user $player permission set grant.use false 
+  error-message: '&cВы указали неверный ник'
+  permission-node: grant.use
+  permission-error: '&cКупите донат PHOENIX чтобы использовать данную команду!'
+  permission-required: true
+ext:
+  command: /essentials:ext
+  type: ALIAS
+  alias: /ext
+  permission-required: true
+  permission-node: ext.use
+  permission-error: '&cКупите донат LITE чтобы использовать данную команду!'
+  register: true
+# 21TnhpsjkowShMoErnvHREnbsjHPeZIEVZUW2W1rchvZRZrqpvTp2c9Iof

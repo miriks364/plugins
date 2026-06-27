@@ -1,0 +1,154 @@
+menu-title: '&0&m|=       &r Боевой пропуск &0&m       =|'
+menu-rows: 5
+menu:
+  '4':
+    item:
+      material: end_crystal
+      name: '&e&m|=    &r &fБоевой Пропуск &e&m    =|'
+      lore:
+        - ''
+        - '&8 &n▕&r&f Тип пропуска: &f%pass_type% '
+        - '&8 ▕&r&f Неделя: &a%week% '
+        - ''
+        - '&8 &n▕&r&f Статистика: '
+        - '&8 ▕&r&f Ваш уровень: &e%tier% '
+        - ''
+        - '  &fОпыта до след. уровня:'
+        - '             &8[&e%points%&8/&e%required_points%&8]'
+        - '&e&m|=                              =|'
+  '20':
+    item:
+      material: clock
+      name: '&e&m|=    &r &fЕжедневные задания &e&m    =|'
+      lore:
+        - ''
+        - '  &fДо обновления: &e%daily_time_left% '
+        - ''
+        - '    &7Нажмите, чтобы открыть '
+        - '   &7меню ежедневных заданий '
+        - ''
+        - '&e&m|=                                     =|'
+    actions:
+      - '[menu] {daily-quests}'
+      - '[sound] {BLOCK_END_PORTAL_FRAME_FILL:1:1}'
+  '22':
+    item:
+      material: enchanted_golden_apple
+      name: '&6&m|=          &r &fНаграды &6&m           =|'
+      lore:
+        - ''
+        - '   &7Нажмите, чтобы открыть'
+        - '  &7список доступных наград '
+        - ''
+        - '&6&m|=                                  =|'
+    actions:
+      - '[menu] {rewards}'
+      - '[sound] {BLOCK_END_PORTAL_FRAME_FILL:1:1}'
+  '24':
+    item:
+      material: heart_of_the_sea
+      name: '&9&m|=           &r &fКвесты &9&m             =|'
+      lore:
+        - ''
+        - '   &7Нажмите, чтобы открыть'
+        - '  &7список доступных квестов '
+        - ''
+        - '&9&m|=                                   =|'
+    actions:
+      - '[menu] {quest-overview}'
+      - '[sound] {BLOCK_END_PORTAL_FRAME_FILL:1:1}'
+  '39':
+    item:
+      material: book
+      name: '&8&m|=     &r &fО Боевом Пропуске &8&m     =|'
+      lore:
+        - ''
+        - '  &7Повышайте уровень боевого '
+        - '  &7пропуска выполняя задания '
+        - ''
+        - '   &6Элитный пропуск &7доступен '
+        - '     &7для покупки на сайте. '
+        - ''
+        - '    &fНажмите, для получения '
+        - '     &fссылки на &eдонат сайт'
+        - ''
+        - '&8&m|=                                    =|'
+    actions:
+      - '[menu] {close}'
+      - '[sound] {BLOCK_END_PORTAL_FRAME_FILL:1:1}'
+      - '[message] {ссылочка}'
+  '41':
+    item:
+      material: nether_star
+      name: '&f&m|=     &r &fМагазин за коины &f&m     =|'
+      lore:
+        - ''
+        - '   &7Нажмите, чтобы открыть'
+        - '       &7Магазин за коины  '
+        - ''
+        - '&f&m|=                                   =|'
+    actions:
+      - '[command] {coin_shop}'
+  filler:
+    slots: fill
+    item:
+      material: air
+  0:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  1:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  9:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+  35:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  44:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  43:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  7:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  8:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  17:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  27:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  36:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  37:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'

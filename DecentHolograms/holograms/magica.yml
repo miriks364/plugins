@@ -1,0 +1,23 @@
+location: spawn:-8.500:53.000:10.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: "Здесь вы можете узнать"
+    height: 0.3
+  - content: "информацию о &dзачарованиях"
+    height: 0.3
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  actions: {}

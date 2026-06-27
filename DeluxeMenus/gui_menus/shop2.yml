@@ -1,0 +1,701 @@
+menu_title: 'Мазагин'
+open_command: shop2
+size: 54
+items:
+  glass:
+    material: ORANGE_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36
+      - 37
+      - 43
+      - 44
+      - 45
+      - 46
+      - 47
+      - 48
+      - 49
+      - 50
+      - 51
+      - 52
+      - 53
+    display_name: ""
+
+  "1":
+    material: RAIL
+    slot: 10
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 160"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 160
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 160'
+    - '[console] essentials:give %player_name% RAIL 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 10240
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 10240'
+    - '[console] essentials:give %player_name% RAIL 64'
+  "2":
+    material: POWERED_RAIL
+    slot: 11
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 240"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 240
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 240'
+    - '[console] essentials:give %player_name% POWERED_RAIL 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 15360
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 15360'
+    - '[console] essentials:give %player_name% POWERED_RAIL 64'
+  "3":
+    material: DETECTOR_RAIL
+    slot: 12
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 240"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 240
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 240'
+    - '[console] essentials:give %player_name% DECETOR_RAIL 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 15360
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 15360'
+    - '[console] essentials:give %player_name% DETECTOR_RAIL 64'
+  "4":
+    material: MINECART
+    slot: 13
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - "&l&7Цена: 250"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 250
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 250'
+    - '[console] essentials:give %player_name% MINECART 1'
+  "5":
+    material: CHEST_MINECART
+    slot: 14
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - "&l&7Цена: 300"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 300
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 300'
+    - '[console] essentials:give %player_name% CHEST_MINECART 1'
+  "6":
+    material: HOPPER_MINECART
+    slot: 15
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - "&l&7Цена: 500"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 500
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 500'
+    - '[console] essentials:give %player_name% HOPPER_MINECART 1'
+  "7":
+    material: TNT_MINECART
+    slot: 16
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - "&l&7Цена: 750"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 750
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 750'
+    - '[console] essentials:give %player_name% TNT_MINECART 1'
+  "8":
+    material: TNT
+    slot: 19
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 500"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 500
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 500'
+    - '[console] essentials:give %player_name% TNT 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 32000
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 32000'
+    - '[console] essentials:give %player_name% TNT 64'
+  "9":
+    material: PISTON
+    slot: 20
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% PISTON 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% PISTON 64'
+  "10":
+    material: STICKY_PISTON
+    slot: 21
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 400"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 400
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 400'
+    - '[console] essentials:give %player_name% STICKY_PISTON 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 25600
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 25600'
+    - '[console] essentials:give %player_name% STICKY_PISTON 64'
+  "11":
+    material: DISPENSER
+    slot: 22
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% DISPENSER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% DISPENSER 64'
+  "12":
+    material: DROPPER
+    slot: 23
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% DROPPER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% DROPPER 64'
+  "13":
+    material: NOTE_BLOCK
+    slot: 24
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 020"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% NOTE_BLOCK 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% NOTE_BLOCK 64'
+  "14":
+    material: REDSTONE_LAMP
+    slot: 25
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% REDSTONE_LAMP 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% REDSTONE_LAMP 64'
+  "15":
+    material: OBSERVER
+    slot: 28
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 400"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 400
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 400'
+    - '[console] essentials:give %player_name% OBSERVER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 25600
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 25600'
+    - '[console] essentials:give %player_name% OBSERVER 64'
+  "16":
+    material: TARGET
+    slot: 29
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% TARGET 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% TARGET 64'
+  "17":
+    material: REDSTONE_BLOCK
+    slot: 30
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 900"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 900
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 0'
+    - '[console] essentials:give %player_name% REDSTONE_BLOCK 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 57600
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 57600'
+    - '[console] essentials:give %player_name% REDSTONE_BLOCK 64'
+  "18":
+    material: REPEATER
+    slot: 31
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 200"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 200
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 200'
+    - '[console] essentials:give %player_name% REPEATER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 12800
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 12800'
+    - '[console] essentials:give %player_name% REPEATER 64'
+  "19":
+    material: COMPARATOR
+    slot: 32
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 300"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 300
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 300'
+    - '[console] essentials:give %player_name% COMPARATOR 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 19200
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 19200'
+    - '[console] essentials:give %player_name% COMPARATOR 64'
+  "20":
+    material: REDSTONE_TORCH
+    slot: 33
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 100"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 100
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 100'
+    - '[console] essentials:give %player_name% REDSTONE_TORCH 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 6400
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 6400'
+    - '[console] essentials:give %player_name% REDSTONE_TORCH 64'
+  "21":
+    material: REDSTONE
+    slot: 34
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 100"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 100
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 100'
+    - '[console] essentials:give %player_name% REDSTONE 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 6400
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 5400'
+    - '[console] essentials:give %player_name% REDSTONE 64'    
+  "22":
+    material: IRON_TRAPDOOR
+    slot: 38
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 800"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 800
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 800'
+    - '[console] essentials:give %player_name% IRON_TRAPDOOR 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 51200
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 51200'
+    - '[console] essentials:give %player_name% IRON_TRAPDOOR 64'   
+  "23":
+    material: DAYLIGHT_DETECTOR
+    slot: 39
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 300"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 300
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 300'
+    - '[console] essentials:give %player_name% DAYLIGHT_DETECTOR 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 19200
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 19200'
+    - '[console] essentials:give %player_name% DAYLIGHT_DETECTOR 64'  
+  "24":
+    material: HOPPER
+    slot: 40
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 1100"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 1100
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 1100'
+    - '[console] essentials:give %player_name% HOPPER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 70400
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 70400'
+    - '[console] essentials:give %player_name% HOPPER 64'  
+  "25":
+    material: LEVER
+    slot: 41
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 50"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 50
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 50'
+    - '[console] essentials:give %player_name% LEVER 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 3200
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 3200'
+    - '[console] essentials:give %player_name% LEVER 64'  
+  "26":
+    material: TRIPWIRE_HOOK
+    slot: 42
+    lore:
+      - '&6&lЛКМ&r - &2Купить &fx1 '
+      - '&6&lЛКМ + ШИФТ&r - &2Купить &fx64 '
+      - "&l&7Цена: 150"
+    left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 150
+      deny_commands:
+      - '[message] &cНа вашем счете недостаточно денег!'
+    left_click_commands:
+    - '[console] eco take %player_name% 150'
+    - '[console] essentials:give %player_name% TRIPWIRE_HOOK 1'
+    shift_left_click_requirement:
+      requirements:
+        has_money:
+          type: has money
+          amount: 9600
+      deny_commands:
+      - '[message] &cНа Вашем счету недостаточно денег!'
+    shift_left_click_commands:
+    - '[console] eco take %player_name% 9600'
+    - '[console] essentials:give %player_name% TRIPWIRE_HOOK 64'  
+
+
+
+
+
+# 18QJegpNhftgenlVonsQOMkDpFEsbmFsSrRx2X1AzCsLOFoimYQR2v9ElF

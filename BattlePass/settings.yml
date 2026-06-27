@@ -1,0 +1,132 @@
+# BattlePass
+# Made by GC, Hyfe, Zak
+# 
+# Version: 4.2.8
+# Release date: 02/02/2024
+# 
+# Do not change this version unless instructed to.
+config-version: 1
+storage-options:
+  bungee-fix: false
+  auto-save-interval: 180
+  storage-method: JSON
+  address: localhost
+  prefix: battlePass-
+  database: battlePass
+  username: battlepassuser
+  password: verySafe
+  pool-settings:
+    maximum-pool-size: 10
+    minimum-idle: 10
+    maximum-lifetime: 1800000
+    connection-timeout: 5000
+    pool-name: hikari
+  connection-properties:
+    useSSL: true
+  bungee-fix-delay: 30
+  live-save:
+    enable: true
+    waiting-time: 10000
+    max-waiting-time: 60000
+  threads: 10
+  use-hikari: true
+join-message-delay: 60
+enable-ban-permission: false
+whitelisted-worlds: []
+blacklisted-worlds:
+- duels
+daily-quests-enabled: true
+daily-quests-use-bungee: false
+permanent-daily-quest-ids: []
+quest-completed-actions:
+- '[subtitle]{&a•&f Ты выполнил задание &6%quest_name%&f}'
+current-season:
+  time-zone: Europe/Moscow
+  start-date: 01/03/2026
+  start-time: '12:00'
+  notification-method: action bar
+  auto-receive-rewards: false
+  daily-quest-reset-time: '12:00'
+  daily-quest-amount: 10
+  quest-glow-on-completion: true
+  completionCustomModelData: 0
+  notify-at-percentages:
+  - 50
+  - 75
+  - 100
+  unlocks:
+    require-previous-completion: false
+    lock-previous-weeks: false
+  completionMaterial: ''
+  auto-generate-weekly-quests:
+    enable: false
+    allow-duplicated: true
+    weeks: 4
+    free-quests-per-week: 4
+    premium-quests-per-week: 4
+season-finished:
+  stop-daily-quests: false
+  stop-other-quests: false
+  stop-event-quests: false
+enable-play-time: true
+reward-excess-points:
+  method: none
+  currency-per-point:
+    free: 50
+    premium: 100
+fixes:
+  use-improved-tier-points: true
+  filler-close-menu: true
+brewing-protection: true
+force-skyblock-generator-support: false
+boss-bar:
+  enabled: true
+  persistent: false
+  hide-after: 5
+  use-notify-percentages: true
+  disabled-quest-types:
+  - fly
+  - glide
+  - sneak
+  - walk
+  - sprint
+  - move
+  color: BLUE
+  style: SOLID
+weekly-quest-item-amounts: true
+daily-quest-difficulty:
+  enabled: false
+  sort-by-difficulty: true
+  order:
+  - easy
+  - medium
+  - hard
+  strategy:
+    easy: 6
+    medium: 3
+    hard: 1
+new-season:
+  reset-pass: false
+  update-start-date: false
+  update-start-time: false
+break-protection: true
+boosters-strategy: SUM_DIFFERENT
+menu-show-id: true
+menu-auto-add-booster-lore: true
+quest-select:
+  enable: false
+  default-limit: 1
+  limit-permission: battlepass.quest.limit.<num>
+  max-limit: 10
+  auto-add-status: true
+  selected-quest-format: '&7» &6%name%'
+leaderboards:
+  enable: true
+  cache-refresh-minutes: 10
+  not-found-name: Error
+last-config-update: 5.0.8
+permission-boosters:
+  extra25:
+    percent: 25.0
+    affects: all
+    type: PROGRESS

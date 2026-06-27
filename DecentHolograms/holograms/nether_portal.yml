@@ -1,0 +1,12 @@
+location: spawn:59.0:55.794:38.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&eПопади в мир &d&lада&r&e!'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 95.189.77.223
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1781337012672
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781428496826
+  login: 1781428302778
+money: '233.2088691877056244'
+last-account-name: dhhdsds
+lastlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: -4.23609265107747
+  y: 51.0
+  z: -11.341411166840288
+  yaw: 44.040435791015625
+  pitch: -0.17484156787395477
+logoutlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: 0.688517183117099
+  y: 51.5
+  z: -22.26028595871925
+  yaw: 176.29962158203125
+  pitch: 18.385927200317383

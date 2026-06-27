@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 95.189.77.223
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1781523790114
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781607515513
+  login: 1781607457927
+money: '83749128.1595038764404152'
+last-account-name: Shaypix
+lastlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: -0.11438172467442935
+  y: 51.0
+  z: 1.699999988079071
+  yaw: 338.6396179199219
+  pitch: 0.4252200126647949
+logoutlocation:
+  world: 50a8b4d9-ba34-46b3-841b-0302f0011cf2
+  world-name: test
+  x: 23.9587788578522
+  y: 8.539176136598643
+  z: 174.33116630074386
+  yaw: -8.8502197265625
+  pitch: 3.3000056743621826

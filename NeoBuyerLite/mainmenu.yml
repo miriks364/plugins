@@ -1,0 +1,213 @@
+title: '§x§2§2§A§D§E§FСкупщик'
+size: 45
+
+items:
+  diamond: #ВАЖНО! Тут в названии, писать название самого предмета ТАК-ЖЕ, как в material, только маленькими буквами
+    material: DIAMOND
+    name: '&fАлмазная руда'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 5000.0
+    price-x64: 320000.0
+    points-for-sell: 13
+    slots:
+      - 20
+
+  gold_ingot:
+    material: GOLD_INGOT
+    name: '&fЗолотой слиток'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 110.0
+    price-x64: 7040.0
+    points-for-sell: 10
+    slots:
+      - 21
+
+  emerald:
+    material: EMERALD
+    name: '&fИзумруд'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 3000.0
+    price-x64: 192000.0
+    points-for-sell: 15
+    slots:
+      - 22
+  iron_ingot:
+    material: IRON_INGOT
+    name: '&fЖелезный слиток'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 90.0
+    price-x64: 5760.0
+    points-for-sell: 7
+    slots:
+      - 23
+  lapis_lazuli:
+    material: LAPIS_LAZULI
+    name: '&fЛазурит'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 70.0
+    price-x64: 4480.0
+    points-for-sell: 7
+    slots:
+      - 24
+  sugar_cane:
+    material: SUGAR_CANE
+    name: '&fТростник'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 60.0
+    price-x64: 3840.0
+    points-for-sell: 4
+    slots:
+      - 12
+  gunpowder:
+    material: GUNPOWDER
+    name: '&fПорох'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 80.0
+    price-x64: 5120.0
+    points-for-sell: 8
+    slots:
+      - 13
+  bone:
+    material: BONE
+    name: '&fКость'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 60.0
+    price-x64: 3840.0
+    points-for-sell: 6
+    slots:
+      - 14
+  carrot:
+    material: CARROT
+    name: '&fМорковь'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 40.0
+    price-x64: 2560.0
+    points-for-sell: 2
+    slots:
+      - 30
+  melon:
+    material: MELON
+    name: '&fАрбуз'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 135.0
+    price-x64: 8640.0
+    points-for-sell: 3
+    slots:
+      - 31
+  pumpkin:
+    material: PUMPKIN
+    name: '&fТыква'
+    lore:
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх1: §x§5§F§B§C§E§9$%price-x1% &7(ЛКМ)'
+      - ' §x§5§F§B§C§E§9▶ &fЦена за §x§2§2§A§D§E§Fх64: §x§5§F§B§C§E§9$%price-x64% &7(ПКМ)'
+      - ''
+      - ' §x§5§F§B§C§E§9▶ &fПродать §x§2§2§A§D§E§Fвсё &7(СКМ)'
+      - ''
+    price-x1: 140.0
+    price-x64: 8960.0
+    points-for-sell: 3
+    slots:
+      - 32
+  # Для того чтобы при нажатии на предмет ничего не происходило
+  # Не ставьте в название предмета значение из material
+  # Если проще, то просто поставьте в название что-то наподобие d
+  barrier:
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    name: '&f'
+    lore:
+      - ''
+    price-x1: 0.0
+    price-x64: 0.0
+    slots:
+      - 0
+      - 1
+      - 9
+      - 44
+      - 7
+      - 8
+      - 17
+      - 36
+      - 35
+      - 43
+      - 27
+      - 37
+  info: #BASE64-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZhNTg4OTI2NzI0OWY3ZmEwZDNhZmNjODk3Yjk1OGJmNGNlYTQ0NGNmNTE5YjJkZDE1MzMyZDZiMWQyYmU0YiJ9fX0=
+    material: BOOK
+    name: '&f'
+    lore:
+      - ' &fПрокачка скупщика §x§2§2§A§D§E§F(ЛКМ) '
+      - ''
+    open-command: neobuyerlite info
+    slots:
+      - 4
+  sell-all: #BASE64-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGRjODk4ZTlhNGFhYTMxZmI2YzJiMTgzNzE4NmZlNzkzMzE1ZWUwZmJkNWI3MmE4MGJhZDg1MjQ4OTg0ZWMzNiJ9fX0=
+    material: PAPER
+    name: '&f'
+    lore:
+      - ' &fПродать всё §x§2§2§A§D§E§F(ЛКМ) '
+      - ''
+    custom-flags:
+      - sell-all
+    slots:
+      - 40

@@ -1,0 +1,16 @@
+# How should CombatLogX prevent players from entering non-pvp areas?
+# Valid Modes:
+#  DISABLED - Ignore players.
+#  KNOCKBACK_PLAYER - Add some opposite velocity to the player. They will be pushed backwards.
+#  CANCEL_EVENT - Cancel the move event for the player.
+#  VULNERABLE - Allow the player to enter the area, but disable the pvp protection from the region plugin.
+#  KILL_PLAYER - Set the health of the player to zero.
+#  TELEPORT_TO_ENEMY - Teleport the player to their current enemy, or cancel the event if there are no enemies.
+# Default: "KNOCKBACK_PLAYER" # 7w
+no-entry-mode: KNOCKBACK_PLAYER
+knockback-strength: 1.5
+message-cooldown: 30
+prevent-teleport: true
+ignored-teleport-cause-list:
+- PLUGIN
+- UNKNOWN

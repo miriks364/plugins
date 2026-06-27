@@ -1,0 +1,13 @@
+machines:
+  '1':
+    location:
+      world: spawn
+      x: 0
+      y: 52
+      z: -5
+    rotation: SOUTH
+    blockHeight: 0.5100000000000003
+    permanentBlockHeight: 1.5
+    idleEffect:
+      type: NONE
+      particle: FLAME

@@ -1,0 +1,23 @@
+location: spawn:-22.500:55.850:-7.500
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '#afafafМ#b2b2b2а#b4b4b4л#b7b7b7е#bababaн#bdbdbdь#bfbfbfк#c2c2c2и#c5c5c5й
+      #c7c7c7п#cacacaр#cdcdcdи#d0d0d0в#d2d2d2а#d5d5d5т'
+    height: 0.3
+  - content: '&fДля &aполучения&f привата нужно'
+    height: 0.3
+  - content: '&aвскопать &fэту руду с &aшёлковым'
+    height: 0.3
+  - content: '&aкосанием &fи поставить её'
+    height: 0.3
+  - content: '&fВладалец: #afafaf%player_name%'
+    height: 0.3
+  - content: 'Радиус: &b16'
+    height: 0.3
+  actions: {}

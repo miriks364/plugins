@@ -1,0 +1,98 @@
+items:
+  750RUB:
+    group: 1000rub
+    chance: 7.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&6750Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] p give %player% 750'
+    alternative-actions: []
+  50RUB:
+    group: 50rub
+    chance: 40.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&650Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] p give %player% 50'
+    alternative-actions: []
+  1000RUB:
+    group: 1000rub
+    chance: 5.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&61000Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[broadcast] #FB9C08╔'
+    - '[broadcast] #FB9C08╠ &fИгрок §x§F§B§9§C§0§8%player%&f получил &61000Ⓟ'
+    - '[broadcast] #FB9C08╠ &fИз §x§F§B§9§C§0§8рублевого&f кейса &7(/warp case)'
+    - '[broadcast] #FB9C08╚'
+    - '[command] p give %player% 1000'
+    alternative-actions: []
+  500RUB:
+    group: 500rub
+    chance: 8.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&6500Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] p give %player% 500'
+    alternative-actions: []
+  150RUB:
+    group: 150rub
+    chance: 30.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&6150Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] p give %player% 150'
+    alternative-actions: []
+  300RUB:
+    group: 300rub
+    chance: 10.0
+    index: 1
+    material:
+      id: EMERALD
+      display-name: '&6300Ⓟ &fрублей'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] p give %player% 300'
+    alternative-actions: []
+config:
+  version: 1
+  type: CASE_ITEMS

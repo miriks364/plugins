@@ -1,0 +1,90 @@
+
+menu_title: '&0Рандомная телепортация'
+open_command: rtp
+size: 53
+items: 
+  'rtp':
+    material: ender_pearl
+    slot: 21
+    display_name: '&6Рандомная телепортация'
+    lore:
+    - ''
+    - '&e● &eНажмите, чтобы телепортироваться'
+    left_click_commands:
+    - '[player] betterrtp'
+    - '[close]'
+    right_click_commands:
+    - '[player] betterrtp'
+    - '[close]'
+  'rtpnear':
+    material: ender_eye
+    slot: 23
+    priority: 1
+    display_name: '&6Рандомная телепортация к игрокам'
+    lore:
+    - ''
+    - '&fДоступно от привилегии &x&3&b&3&b&b&3&lT&x&2&c&5&4&c&5&lI&x&1&e&6&d&d&6&lT&x&0&f&8&6&e&8&lA&x&0&0&9&f&f&9&lN&r'
+    - '&fТелепортирует вблизи 100-та блоков от игрока'
+    - ''
+    - '&e● &eНажмите, чтобы телепортироваться'
+    left_click_commands:
+    - '[player] irandomteleport:rtp near'
+    - '[close]'
+    right_click_commands:
+    - '[player] irandomteleport:rtp near'
+    - '[close]'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    data: 1
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] menu'
+    right_click_commands:
+    - '[openguimenu] menu'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 49
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'
+
+# 01ZgnHygqCcvnwuTxNbUXGtwyFNokEOxBUAy2n1ciObzXPxpvPZE2V9yug

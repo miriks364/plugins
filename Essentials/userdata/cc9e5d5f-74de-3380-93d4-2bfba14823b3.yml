@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 92.36.46.25
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781607347264
+  login: 1781607336461
+money: '200'
+last-account-name: mirik
+lastlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: 0.0
+  y: 65.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: 0.5
+  y: 52.0
+  z: -33.5
+  yaw: -278.90966796875
+  pitch: 32.67522430419922

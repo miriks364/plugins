@@ -1,0 +1,1397 @@
+ '1':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Эндер-сундук &r&ax1 '
+    - '&8  &n▕&r&f Золотое яблоко &r&ax2 '
+    - '&8  &n▕&r&f &e15.000 &fМонет '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'cmi give %player% ender_chest 1 '
+    - 'cmi give %player% golden_apple 2 '
+    - 'cmi money give %player% 15000 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.1 true'
+ '2':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax1 '
+    - '&8  &n▕&r&f Тотемы бессмертия &r&ax1 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 1 '
+    - 'cmi give %player% totem_of_undying 1 '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.2 true'
+ '3':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Золотое яблоко &r&ax10 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f Кейс с титулами &r&ax1 '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'cmi give %player% golden_apple 10 '
+    - 'cmi money give %player% 20000 -s '
+    - 'acubelets:case give %player% tituls 1 '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.3 true' #Уровни 2 (Уровни 4-6)
+ '4':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с титулами &r&ax1 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Донат§x§8§5§9§9§6§5【§x§A§D§F§F§2§F§lᴋ§x§B§D§F§D§2§F§lʀ§x§C§E§F§A§2§F§lᴀ§x§D§E§F§8§2§F§lᴋ§x§E§F§F§5§2§F§lᴇ§x§F§F§F§3§2§F§lɴ§x§8§5§9§9§6§5】§r§f7 дней '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% tituls 1 '
+    - 'acubelets:case give %player% money 1 '
+    - 'lp user %player% parent addtemp phoenix 7d '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.4 true'
+ '5':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax1 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'acubelets:case give %player% points 1 '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.5 true'
+ '6':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f Эндер-жемчуг &r&ax16 '
+    - '&8  &n▕&r&f &c10 &fКоинов '
+    - '&8  ▕&r&f &e40.000 &fМонет '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi give %player% ender_pearl 16 '
+    - 'geco give %player% 10 '
+    - 'cmi money give %player% 40000 -s '
+    - 'lp user %player% permission set battlepass.level.6 true' #Уровни 3 (Уровни 7-9)
+ '7':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &c10 &fКоинов '
+    - '&8  ▕&r&f &a20 &fРублей '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'p give %player% 20 -s '
+    - 'lp user %player% permission set battlepass.level.7 true'
+ '8':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Яйцо призыва овцы &r&ax1 '
+    - '&8  &n▕&r&f Кейс с предметами &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% sheep_spawn_egg 1 '
+    - 'acubelets:case give %player% items 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.8 true'
+ '9':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.9 true' #Уровни 4 (Уровни 10-12)
+ '10':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Спавнер &r&ax2 '
+    - '&8  &n▕&r&f Яйцо призыва скелета &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% spawner 2 '
+    - 'cmi give %player% skeleton_spawn_egg 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.10 true'
+ '11':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Мега трапка &r&ax1 '
+    - '&8  &n▕&r&f Зач. золотое яблоко &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'trap give %player% mega_trap 1 '
+    - 'cmi give %player% enchanted_golden_apple 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.11 true'
+ '12':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.12 true' #Уровни 5 (Уровни 13-15)
+ '13':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Донат§x§8§5§9§9§6§5【§x§A§D§F§F§2§F§lᴋ§x§B§D§F§D§2§F§lʀ§x§C§E§F§A§2§F§lᴀ§x§D§E§F§8§2§F§lᴋ§x§E§F§F§5§2§F§lᴇ§x§F§F§F§3§2§F§lɴ§x§8§5§9§9§6§5】§r§fна 7 дней '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'lp user %player% parent addtemp phoenix 7d '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.13 true'
+ '14':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с рублями &r&ax3 '
+    - '&8  &n▕&r&f Яйцо призыва крипера &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% points 3 '
+    - 'cmi give %player% creeper_spawn_egg 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.14 true'
+ '15':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Трапка &r&ax1 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'trap give %player% trap 1 '
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.15 true' #Уровни 6 (Уровни 16-18)
+ '16':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Трапка &r&ax3 '
+    - '&8  &n▕&r&f Команда &a/fly &f7 дней '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'trap give %player% trap 3 '
+    - 'lp user %player% permission settemp cmi.command.fly true 7d '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.16 true'
+ '17':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Эндер-сундук &r&ax1 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% ender_chest 1 '
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.17 true'
+ '18':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax3 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 3 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.18 true' #Уровни 7 (Уровни 19-21)
+ '19':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Тотем бессмертия &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% totem_of_undying 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.19 true'
+ '20':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax3 '
+    - '&8  &n▕&r&f §x§D§1§7§5§3§2§lБ§x§D§9§8§2§3§2§lу§x§E§0§8§F§3§2§lс§x§E§8§9§C§3§2§lт §x§F§7§B§6§3§1§lс§x§F§F§C§3§3§1§lа§x§F§F§C§3§3§1§lй§x§F§F§C§3§3§1§lт§x§F§F§C§3§3§1§lа§x§F§F§C§3§3§1§lм§x§F§F§C§3§3§1§lы &r&ax3 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 3 '
+    - 'si give bust_saytami 3 %player% true'
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.20 true'
+ '21':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кит§x§4§2§6§B§5§9【§x§0§0§F§F§7§F§lʜ§x§0§0§F§2§9§F§lʏ§x§0§0§E§4§B§F§lᴅ§x§0§0§D§7§D§F§lʀ§x§0§0§C§9§F§F§lᴀ§x§4§2§6§B§5§9】§r§f'
+    - '&8  &n▕&r&f Зач. золотое яблоко &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi kit hydra %player% '
+    - 'cmi give %player% enchanted_golden_apple 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.21 true' #Уровни 8 (Уровни 22-24)
+ '22':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с титулами &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% tituls 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 50 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.22 true'
+ '23':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Элитры &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% elytra 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 40 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.23 true'
+ '24':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax2 '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 2 '
+    - 'cmi money give %player% 60000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.24 true' #Уровни 9 (Уровни 25-27)
+ '25':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с рублями &r&ax1 '
+    - '&8  &n▕&r&f Спавнер &r&ax2 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% points 1 '
+    - 'cmi give %player% spawner 2 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.25 true'
+ '26':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.26 true'
+ '27':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кит§x§4§D§7§3§8§2【§x§0§0§B§F§F§F§lᴘ§x§0§0§B§1§F§F§lʜ§x§0§0§A§3§F§F§lᴀ§x§0§0§9§6§F§F§lɴ§x§0§0§8§8§F§F§lᴛ§x§0§0§7§A§F§F§lᴏ§x§0§0§6§C§F§F§lᴍ§x§4§D§7§3§8§2】§r§f'
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi kit phantom %player% '
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.27 true' #Уровни 10 (Уровни 28-30)
+ '28':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Яйцо призыва зомби &r&ax2 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi give %player% zombie_spawn_egg 2 '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.28 true'
+ '29':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Донат кейс &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% donate 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.29 true'
+ '30':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с титулами &r&ax4 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f §x§B§4§5§6§9§1§lШ§x§B§4§5§6§8§5§lё§x§B§4§5§6§7§9§lп§x§B§4§5§6§6§E§lо§x§B§4§5§6§6§2§lт §x§B§4§5§6§5§6§lв§x§B§4§5§6§5§6§lе§x§B§4§5§6§5§6§lд§x§B§4§5§6§5§6§lь§x§B§4§5§6§5§6§lм &r&ax1 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% tituls 4 '
+    - 'cmi money give %player% 40000 -s '
+    - 'si give shepot_vedm 1 %player% true'
+    - 'p give %player% 40 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.30 true' #Уровни 11 (Уровни 31-33)
+ '31':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax1 '
+    - '&8  &n▕&r&f §x§F§6§C§F§1§5§lБ§x§F§2§D§5§2§0§lе§x§E§E§D§B§2§B§lс§x§E§A§E§1§3§6§lк§x§E§5§E§7§4§0§lо§x§E§1§E§D§4§B§lн§x§D§D§F§3§5§6§lе§x§D§8§F§9§6§0§lч§x§D§4§F§F§6§B§lн§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lе §x§D§4§F§F§6§B§lт§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lп§x§D§4§F§F§6§B§lл§x§D§4§F§F§6§B§lи§x§D§4§F§F§6§B§lв§x§D§4§F§F§6§B§lо &r&ax1 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 1 '
+    - 'furnace givecoal %player% 1 '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.31 true'
+ '32':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§C§8§B§0§F§F§lФ§x§C§3§B§7§F§F§lа§x§B§E§B§E§F§F§lр§x§B§A§C§6§F§F§lм §x§B§0§D§4§F§F§lм§x§A§B§D§B§F§F§lе§x§A§6§E§3§F§F§lч '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'si give farm_mech 1 %player% true'
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 30 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.32 true'
+ '33':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax1 '
+    - '&8  &n▕&r&f §x§F§6§C§F§1§5§lБ§x§F§2§D§5§2§0§lе§x§E§E§D§B§2§B§lс§x§E§A§E§1§3§6§lк§x§E§5§E§7§4§0§lо§x§E§1§E§D§4§B§lн§x§D§D§F§3§5§6§lе§x§D§8§F§9§6§0§lч§x§D§4§F§F§6§B§lн§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lе §x§D§4§F§F§6§B§lт§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lп§x§D§4§F§F§6§B§lл§x§D§4§F§F§6§B§lи§x§D§4§F§F§6§B§lв§x§D§4§F§F§6§B§lо &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 1 '
+    - 'furnace givecoal %player% 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.33 true' #Уровни 12 (Уровни 34-36)
+ '34':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f Яйцо призыва всполоха &r&ax3 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi give %player% blaze_spawn_egg 3 '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.34 true'
+ '35':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.35 true'
+ '36':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Команда &a/fly &f14 дней '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'lp user %player% permission settemp cmi.command.fly true 14d '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.36 true' #Уровни 13 (Уровни 37-39)
+ '37':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Яйцо призыва овцы &r&ax3 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% sheep_spawn_egg 3 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.37 true'
+ '38':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с рублями &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% points 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.38 true'
+ '39':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кит§x§7§D§4§1§6§2【§x§F§F§1§4§9§3§lᴍ§x§F§9§1§4§A§5§lᴏ§x§F§2§1§4§B§7§lɴ§x§E§C§1§4§C§9§lᴀ§x§E§5§1§4§D§B§lʀ§x§D§F§1§4§E§D§lᴄ§x§D§8§1§4§F§F§lʜ§x§7§D§4§1§6§2】§r§f'
+    - '&8  &n▕&r&f §x§D§1§3§2§3§2§lЗ§x§D§1§3§2§4§2§lе§x§D§1§3§2§5§2§lл§x§D§1§3§2§6§3§lь§x§D§1§3§2§7§3§lе §x§D§1§3§2§8§3§lв§x§D§1§3§2§8§3§lо§x§D§1§3§2§8§3§lи§x§D§1§3§2§8§3§lн§x§D§1§3§2§8§3§lа &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'cmi kit monarch %player% '
+    - 'si give zelye_voina 1 %player% true'
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.39 true' #Уровни 14 (Уровни 40-42)
+ '40':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  ▕&r&f &c5 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'cmi money give %player% 20000 -s '
+    - 'p give %player% 10 -s '
+    - 'geco give %player% 5 '
+    - 'lp user %player% permission set battlepass.level.40 true'
+ '41':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Команда &a/broadcast &f14 дней '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'lp user %player% permission settemp cmi.command.broadcast true 14d '
+    - 'cmi money give %player% 40000 -s '
+    - 'p give %player% 40 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.41 true'
+ '42':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax2 '
+    - '&8  &n▕&r&f Команда &a/fspeed &f14 дней '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 2 '
+    - 'lp user %player% permission settemp cmi.command.flyspeed true 14d '
+    - 'cmi money give %player% 60000 -s '
+    - 'p give %player% 20 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.42 true' #Уровни 15 (Уровни 43-45)
+ '43':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f Кейс с титулами &r&ax1 '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 1 '
+    - 'acubelets:case give %player% tituls 1 '
+    - 'cmi money give %player% 60000 -s '
+    - 'p give %player% 40 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.43 true'
+ '44':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 2 '
+    - 'cmi money give %player% 60000 -s '
+    - 'p give %player% 50 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.44 true'
+ '45':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Донат кейс &r&ax1 '
+    - '&8  &n▕&r&f &a70 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% donate 1 '
+    - 'p give %player% 70 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.45 true'
+#СУНДУК 16 (Уровни 46-48)
+ '46':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Золотое яблоко &r&ax16 '
+    - '&8  &n▕&r&f Элитры &r&ax1 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c40 &fКоинов '
+  commands:
+    - 'cmi give %player% golden_apple 16 '
+    - 'cmi give %player% elytra 1 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 40 '
+    - 'lp user %player% permission set battlepass.level.46 true'
+ '47':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Тотем бессмертия &r&ax2 '
+    - '&8  &n▕&r&f Кейс с предметами &r&ax4 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c20 &fКоинов '
+  commands:
+    - 'cmi give %player% totem_of_undying 2 '
+    - 'acubelets:case give %player% items 4 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 20 '
+    - 'lp user %player% permission set battlepass.level.47 true'
+ '48':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Бутылочка опыта &r&ax194 '
+    - '&8  &n▕&r&f Кейс с титулами &r&ax3 '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c20 &fКоинов '
+  commands:
+    - 'cmi give %player% experience_bottle 194 '
+    - 'acubelets:case give %player% tituls 3 '
+    - 'p give %player% 50 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 20 '
+    - 'lp user %player% permission set battlepass.level.48 true' #Уровни 17 (Уровни 49-51)
+ '49':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Команда &a/ec &f30 дней '
+    - '&8  &n▕&r&f Трапка &r&ax4 '
+    - '&8  &n▕&r&f Золотое яблоко &r&ax20 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c25 &fКоинов '
+  commands:
+    - 'lp user %player% permission settemp cmi.command.ec true 30d '
+    - 'trap give %player% trap 4 '
+    - 'cmi give %player% golden_apple 20 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 25 '
+    - 'lp user %player% permission set battlepass.level.49 true'
+ '50':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax4 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax4 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c25 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 4 '
+    - 'acubelets:case give %player% points 4 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 25 '
+    - 'lp user %player% permission set battlepass.level.50 true'
+ '51':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax2 '
+    - '&8  &n▕&r&f Команда &a/near &f14 дней '
+    - '&8  &n▕&r&f Эндер-жемчуг &r&ax16 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c20 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 2 '
+    - 'lp user %player% permission settemp cmi.command.near true 14d '
+    - 'cmi give %player% ender_pearl 16 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 20 '
+    - 'lp user %player% permission set battlepass.level.51 true' #Уровни 18 (Уровни 52-54)
+ '52':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Зач. золотое яблоко &r&ax4 '
+    - '&8  &n▕&r&f Кейс с китами &r&ax2 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% enchanted_golden_apple 4 '
+    - 'acubelets:case give %player% kits 2 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.52 true'
+ '53':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Стальной щит &r&ax1 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax2 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e30.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% shield 1 '
+    - 'acubelets:case give %player% points 2 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 30000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.53 true'
+ '54':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax5 '
+    - '&8  &n▕&r&f Кит§x§7§D§4§1§6§2【§x§F§F§1§4§9§3§lᴍ§x§F§9§1§4§A§5§lᴏ§x§F§2§1§4§B§7§lɴ§x§E§C§1§4§C§9§lᴀ§x§E§5§1§4§D§B§lʀ§x§D§F§1§4§E§D§lᴄ§x§D§8§1§4§F§F§lʜ§x§7§D§4§1§6§2】§r§f'
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 5 '
+    - 'cmi kit monarch %player% '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.54 true' #Уровни 19 (Уровни 55-57)
+ '55':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax3 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax3 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e30.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 3 '
+    - 'acubelets:case give %player% points 3 '
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 30000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.55 true'
+ '56':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Спавнер &r&ax5 '
+    - '&8  &n▕&r&f Зач. золотое яблоко &r&ax3 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% spawner 5 '
+    - 'cmi give %player% enchanted_golden_apple 3 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.56 true'
+ '57':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Донат§x§4§D§7§3§8§2【§x§0§0§B§F§F§F§lᴘ§x§0§0§B§1§F§F§lʜ§x§0§0§A§3§F§F§lᴀ§x§0§0§9§6§F§F§lɴ§x§0§0§8§8§F§F§lᴛ§x§0§0§7§A§F§F§lᴏ§x§0§0§6§C§F§F§lᴍ§x§4§D§7§3§8§2】§r§f21 день '
+    - '&8  &n▕&r&f Мега трапка &r&ax3 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'lp user %player% parent addtemp phantom 21d '
+    - 'trap give %player% mega_trap 3 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.57 true' #Уровни 20 (Уровни 58-60)
+ '58':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Команда &a/inv &f30 дней '
+    - '&8  &n▕&r&f §x§F§6§C§F§1§5§lБ§x§F§2§D§5§2§0§lе§x§E§E§D§B§2§B§lс§x§E§A§E§1§3§6§lк§x§E§5§E§7§4§0§lо§x§E§1§E§D§4§B§lн§x§D§D§F§3§5§6§lе§x§D§8§F§9§6§0§lч§x§D§4§F§F§6§B§lн§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lе §x§D§4§F§F§6§B§lт§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lп§x§D§4§F§F§6§B§lл§x§D§4§F§F§6§B§lи§x§D§4§F§F§6§B§lв§x§D§4§F§F§6§B§lо &r&ax2 '
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e30.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'lp user %player% permission settemp cmi.command.inv true 30d '
+    - 'furnace givecoal %player% 2 '
+    - 'acubelets:case give %player% kits 1 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 30000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.58 true'
+ '59':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax1 '
+    - '&8  &n▕&r&f Кит§x§6§9§4§E§4§4【§x§F§F§4§5§0§0§lᴏ§x§F§F§5§9§0§0§lᴠ§x§F§F§6§D§0§0§lᴇ§x§F§F§8§1§0§0§lʀ§x§F§F§9§5§0§0§lʟ§x§F§F§A§9§0§0§lᴏ§x§F§F§B§D§0§0§lʀ§x§F§F§D§1§0§0§lᴅ§x§6§9§4§E§4§4】§r§f'
+    - '&8  &n▕&r&f &a60 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 1 '
+    - 'cmi kit overlord %player% '
+    - 'p give %player% 60 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.59 true'
+ '60':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с рублями &r&ax3 '
+    - '&8  &n▕&r&f Яйцо призыва крипера &r&ax4 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% points 3 '
+    - 'cmi give %player% creeper_spawn_egg 4 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.60 true' #Уровни 21 (Уровни 61-63)
+ '61':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Золотое яблоко &r&ax64 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f Трапка &r&ax2 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% golden_apple 64 '
+    - 'acubelets:case give %player% money 2 '
+    - 'trap give %player% trap 2 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.61 true'
+ '62':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Команда &a/fspeed &f14 дней '
+    - '&8  &n▕&r&f Мега трапка &r&ax3 '
+    - '&8  &n▕&r&f &a80 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'lp user %player% permission settemp cmi.command.flyspeed true 14d '
+    - 'trap give %player% mega_trap 3 '
+    - 'p give %player% 80 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.62 true'
+ '63':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§F§6§B§6§B§lЛ§x§F§D§7§1§6§3§lу§x§F§C§7§8§5§B§lк §x§F§8§8§5§4§B§lТ§x§F§7§8§B§4§4§lь§x§F§5§9§2§3§C§lм§x§F§3§9§8§3§4§lа§x§F§2§9§F§2§C§lр§x§F§0§A§5§2§4§lя §a§l+ '
+    - '&8  &n▕&r&f §x§F§F§8§0§B§7§lС§x§F§6§8§B§C§3§lт§x§E§D§9§5§C§F§lр§x§E§4§A§0§D§B§lе§x§D§B§A§B§E§7§lл§x§D§2§B§5§F§3§lа §x§C§9§C§0§F§F§lв§x§C§9§C§0§F§F§lе§x§C§9§C§0§F§F§lд§x§C§9§C§0§F§F§lь§x§C§9§C§0§F§F§lм§x§C§9§C§0§F§F§lы &r&ax64 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax3 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e30.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'si give luk_tymarya+ 1 %player% true'
+    - 'cmi give %player% spectral_arrow 64 '
+    - 'acubelets:case give %player% money 3 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 30000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.63 true' #Уровни 22 (Уровни 64-66)
+ '64':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§6§7§6§8§F§4§lГ§x§6§7§7§8§F§4§lо§x§6§6§8§8§F§4§lл§x§6§6§9§9§F§5§lо§x§6§5§A§9§F§5§lв§x§6§5§B§9§F§5§lа §x§6§5§B§9§F§5§lс§x§6§5§A§9§F§5§lо§x§6§6§9§9§F§5§lн§x§6§6§8§8§F§4§lи§x§6§7§7§8§F§4§lк§x§6§7§6§8§F§4§lа &r&ax1 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax3 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% player_head:skull_item:eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmM3MzQ4YjI2MzQ4NzY2ODM4YjYxZjIyM2YxMzEzYjUxMzYzZGZjZjIyMzQ4YjI2MzQ4NzY2ODM4YjYxZjIyM2YxMzEzYjUxMzYzZGZjZiJ9fX0= 1 '
+    - 'acubelets:case give %player% money 3 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.64 true'
+ '65':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§0§B§F§F§B§2§lП§x§1§0§F§F§A§E§lу§x§1§6§F§F§A§B§lф§x§1§B§F§F§A§7§lф§x§2§0§F§F§A§3§lф§x§2§6§F§F§A§0§l, §x§3§1§F§F§9§9§lп§x§3§6§F§F§9§5§lа§x§3§C§F§F§9§2§lр§x§4§1§F§F§8§E§lи§x§4§6§F§F§8§A§lл§x§4§C§F§F§8§7§lк§x§5§1§F§F§8§3§lа§x§5§7§F§F§8§0§l? &r&ax1 '
+    - '&8  &n▕&r&f §x§F§A§D§6§0§2§lП§x§F§7§C§D§0§3§lы§x§F§5§C§5§0§4§lл§x§F§2§B§C§0§5§lь §x§E§D§A§A§0§7§lв§x§E§A§A§1§0§7§lс§x§E§8§9§8§0§8§lе§x§E§5§8§F§0§9§lл§x§E§2§8§6§0§A§lе§x§E§0§7§E§0§B§lн§x§D§D§7§5§0§C§lн§x§D§B§6§C§0§D§lо§x§D§8§6§3§0§E§lй &r&ax1 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'ei give %player% parilka 1'
+    - 'ei give %player% pily_vselennoy 1'
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.65 true'
+ '66':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax3 '
+    - '&8  &n▕&r&f §x§D§1§7§5§3§2§lБ§x§D§9§8§2§3§2§lу§x§E§0§8§F§3§2§lс§x§E§8§9§C§3§2§lт §x§F§7§B§6§3§1§lс§x§F§F§C§3§3§1§lа§x§F§F§C§3§3§1§lй§x§F§F§C§3§3§1§lт§x§F§F§C§3§3§1§lа§x§F§F§C§3§3§1§lм§x§F§F§C§3§3§1§lы &r&ax1 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 3 '
+    - 'si give bust_saytami 1 %player% true'
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.66 true' #Уровни 23 (Уровни 67-69)
+ '67':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кит§x§7§D§4§1§6§2【§x§F§F§1§4§9§3§lᴍ§x§F§9§1§4§A§5§lᴏ§x§F§2§1§4§B§7§lɴ§x§E§C§1§4§C§9§lᴀ§x§E§5§1§4§D§B§lʀ§x§D§F§1§4§E§D§lᴄ§x§D§8§1§4§F§F§lʜ§x§7§D§4§1§6§2】§r§f'
+    - '&8  &n▕&r&f §x§9§D§F§9§F§B§lВ§x§A§4§F§6§F§B§lт§x§A§B§F§3§F§A§lо§x§B§2§F§0§F§A§lр§x§B§9§E§D§F§9§lа§x§C§0§E§B§F§9§lя §x§C§E§E§5§F§8§lж§x§D§5§E§2§F§7§lи§x§D§C§D§F§F§7§lз§x§E§3§D§C§F§6§lн§x§E§A§D§9§F§6§lь &r&ax1 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi kit monarch %player% '
+    - 'ei give %player% vtoraya_jizny 1'
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.67 true'
+ '68':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с титулами &r&ax3 '
+    - '&8  &n▕&r&f Пласт &r&ax3 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% tituls 3 '
+    - 'trap give %player% plast 1 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.68 true'
+ '69':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§A§D§6§0§2§lП§x§F§7§C§D§0§3§lы§x§F§5§C§5§0§4§lл§x§F§2§B§C§0§5§lь §x§E§D§A§A§0§7§lв§x§E§A§A§1§0§7§lс§x§E§8§9§8§0§8§lе§x§E§5§8§F§0§9§lл§x§E§2§8§6§0§A§lе§x§E§0§7§E§0§B§lн§x§D§D§7§5§0§C§lн§x§D§B§6§C§0§D§lо§x§D§8§6§3§0§E§lй &r&ax1 '
+    - '&8  &n▕&r&f §x§F§3§B§7§6§C§lУ§x§E§D§B§E§6§F§lд§x§E§7§C§5§7§3§lа§x§E§0§C§C§7§7§lч§x§D§A§D§4§7§B§lл§x§D§4§D§B§7§E§lи§x§C§E§E§2§8§2§lв§x§C§E§E§2§8§2§lа§x§C§E§E§2§8§2§lя
+  §x§C§E§E§2§8§2§lп§x§C§E§E§2§8§2§lе§x§C§E§E§2§8§2§lч§x§C§E§E§2§8§2§lь &r&ax2 '
+    - '&8  &n▕&r&f §x§D§1§3§2§9§6§lП§x§C§F§3§2§9§E§lа§x§C§E§3§2§A§7§lн§x§C§C§3§2§A§F§lц§x§C§A§3§2§B§8§lи§x§C§8§3§2§C§0§lр§x§C§7§3§2§C§9§lь §x§C§5§3§2§D§1§lш§x§C§5§3§2§D§1§lа§x§C§5§3§2§D§1§lл§x§C§5§3§2§D§1§lк§x§C§5§3§2§D§1§lе§x§C§5§3§2§D§1§lр§x§C§5§3§2§D§1§lа &r&ax1 '
+    - '&8  &n▕&r&f &a60 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'ei give %player% pily_vselennoy 1'
+    - 'hsf give 2 %player% 1'
+    - 'si give panciry_shalkera 2 %player% true'
+    - 'p give %player% 60 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.69 true' #Уровни 24 (Уровни 70-72)
+ '70':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§F§6§B§6§B§lК§x§F§E§7§0§6§5§lи§x§F§C§7§6§5§E§lр§x§F§B§7§B§5§8§lк§x§F§A§8§0§5§1§lа §x§F§7§8§B§4§4§lТ§x§F§5§9§0§3§E§lь§x§F§4§9§5§3§7§lм§x§F§3§9§A§3§1§lа§x§F§1§A§0§2§A§lр§x§F§0§A§5§2§4§lя '
+    - '&8  &n▕&r&f Кейс с китами &r&ax1 '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  &n▕&r&f &e20.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'si give kirka_tymarya 1 %player% true'
+    - 'acubelets:case give %player% kits 1 '
+    - 'p give %player% 50 -s '
+    - 'cmi money give %player% 20000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.70 true'
+ '71':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Спавнер &r&ax2 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax1 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e80.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% spawner 2 '
+    - 'acubelets:case give %player% points 1 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 80000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.71 true'
+ '72':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§7§0§F§3§9§0§lА§x§7§6§E§E§9§E§lв§x§7§C§E§8§A§B§lт§x§8§2§E§2§B§8§lо§x§8§2§E§2§B§8§l-§x§8§2§E§2§B§8§lП§x§8§2§E§2§B§8§lе§x§8§2§E§2§B§8§lч§x§8§2§E§2§B§8§lь &r&ax2 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'hsf give 3 %player% 1'
+    - 'acubelets:case give %player% money 2 '
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.72 true' #Уровни 25 (Уровни 73-75)
+ '73':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§9§D§F§9§F§B§lВ§x§A§4§F§6§F§B§lт§x§A§B§F§3§F§A§lо§x§B§2§F§0§F§A§lр§x§B§9§E§D§F§9§lа§x§C§0§E§B§F§9§lя §x§C§E§E§5§F§8§lж§x§D§5§E§2§F§7§lи§x§D§C§D§F§F§7§lз§x§E§3§D§C§F§6§lн§x§E§A§D§9§F§6§lь &r&ax1 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f Кит§x§4§D§7§3§8§2【§x§0§0§B§F§F§F§lᴘ§x§0§0§B§1§F§F§lʜ§x§0§0§A§3§F§F§lᴀ§x§0§0§9§6§F§F§lɴ§x§0§0§8§8§F§F§lᴛ§x§0§0§7§A§F§F§lᴏ§x§0§0§6§C§F§F§lᴍ§x§4§D§7§3§8§2】§r§f'
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'ei give %player% vtoraya_jizny 1'
+    - 'acubelets:case give %player% money 2 '
+    - 'cmi kit phantom %player% '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.73 true'
+ '74':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Яйцо призыва зомби &r&ax2 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% zombie_spawn_egg 2 '
+    - 'acubelets:case give %player% money 2 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.74 true'
+ '75':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Элитры &r&ax1 '
+    - '&8  &n▕&r&f Донат кейс &r&ax1 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi give %player% elytra 1 '
+    - 'acubelets:case give %player% donate 1 '
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.75 true' #Уровни 26 (Уровни 76-78)
+ '76':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кит§x§7§D§4§1§6§2【§x§F§F§1§4§9§3§lᴍ§x§F§9§1§4§A§5§lᴏ§x§F§2§1§4§B§7§lɴ§x§E§C§1§4§C§9§lᴀ§x§E§5§1§4§D§B§lʀ§x§D§F§1§4§E§D§lᴄ§x§D§8§1§4§F§F§lʜ§x§7§D§4§1§6§2】§r§f'
+    - '&8  &n▕&r&f Кейс с титулами &r&ax4 '
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'cmi kit monarch %player% '
+    - 'acubelets:case give %player% tituls 4 '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.76 true'
+ '77':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§6§C§F§1§5§lБ§x§F§2§D§5§2§0§lе§x§E§E§D§B§2§B§lс§x§E§A§E§1§3§6§lк§x§E§5§E§7§4§0§lо§x§E§1§E§D§4§B§lн§x§D§D§F§3§5§6§lе§x§D§8§F§9§6§0§lч§x§D§4§F§F§6§B§lн§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lе §x§D§4§F§F§6§B§lт§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lп§x§D§4§F§F§6§B§lл§x§D§4§F§F§6§B§lи§x§D§4§F§F§6§B§lв§x§D§4§F§F§6§B§lо &r&ax1 '
+    - '&8  &n▕&r&f Кейс с предметами &r&ax14 '
+    - '&8  &n▕&r&f §x§B§4§5§6§9§1§lШ§x§B§4§5§6§8§5§lё§x§B§4§5§6§7§9§lп§x§B§4§5§6§6§E§lо§x§B§4§5§6§6§2§lт §x§B§4§5§6§5§6§lв§x§B§4§5§6§5§6§lе§x§B§4§5§6§5§6§lд§x§B§4§5§6§5§6§lь§x§B§4§5§6§5§6§lм &r&ax1 '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'furnace givecoal %player% 1 '
+    - 'acubelets:case give %player% items 14 '
+    - 'si give shepot_vedm 1 %player% true'
+    - 'p give %player% 50 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.77 true'
+ '78':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с предметами &r&ax14 '
+    - '&8  &n▕&r&f Яйцо призыва всполоха &r&ax3 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% items 14 '
+    - 'cmi give %player% blaze_spawn_egg 3 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.78 true' #Уровни 27 (Уровни 79-81)
+ '79':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§6§C§F§1§5§lБ§x§F§2§D§5§2§0§lе§x§E§E§D§B§2§B§lс§x§E§A§E§1§3§6§lк§x§E§5§E§7§4§0§lо§x§E§1§E§D§4§B§lн§x§D§D§F§3§5§6§lе§x§D§8§F§9§6§0§lч§x§D§4§F§F§6§B§lн§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lе §x§D§4§F§F§6§B§lт§x§D§4§F§F§6§B§lо§x§D§4§F§F§6§B§lп§x§D§4§F§F§6§B§lл§x§D§4§F§F§6§B§lи§x§D§4§F§F§6§B§lв§x§D§4§F§F§6§B§lо &r&ax3 '
+    - '&8  &n▕&r&f Кейс с китами &r&ax3 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'furnace givecoal %player% 3 '
+    - 'acubelets:case give %player% kits 3 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.79 true'
+ '80':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax2 '
+    - '&8  &n▕&r&f §x§D§1§3§2§3§2§lЗ§x§D§1§3§2§4§2§lе§x§D§1§3§2§5§2§lл§x§D§1§3§2§6§3§lь§x§D§1§3§2§7§3§lе §x§D§1§3§2§8§3§lв§x§D§1§3§2§8§3§lо§x§D§1§3§2§8§3§lи§x§D§1§3§2§8§3§lн§x§D§1§3§2§8§3§lа &r&ax1 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 2 '
+    - 'si give zelye_voina 1 %player% true'
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.80 true'
+ '81':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§3§1§9§3§E§7§lБ§x§3§F§8§E§E§7§lе§x§4§C§8§9§E§7§lс§x§5§A§8§4§E§7§lк§x§6§7§7§E§E§6§lо§x§7§5§7§9§E§6§lн§x§8§2§7§4§E§6§lе§x§9§0§6§F§E§5§lч§x§9§D§6§A§E§5§lн§x§9§D§6§A§E§5§lы§x§9§D§6§A§E§5§lй
+  §x§9§D§6§A§E§5§lж§x§9§D§6§A§E§5§lе§x§9§D§6§A§E§5§lм§x§9§D§6§A§E§5§lч§x§9§D§6§A§E§5§lу§x§9§D§6§A§E§5§lг &r&ax1 '
+    - '&8  &n▕&r&f Команда &a/fly &f14 дней '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'ei give %player% beskonechniy_jemchug 1'
+    - 'lp user %player% permission settemp cmi.command.fly true 14d '
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.81 true' #Уровни 28 (Уровни 82-84)
+ '82':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§F§6§B§6§B§lМ§x§F§D§7§1§6§3§lе§x§F§C§7§8§5§B§lч §x§F§8§8§5§4§B§lТ§x§F§7§8§B§4§4§lь§x§F§5§9§2§3§C§lм§x§F§3§9§8§3§4§lа§x§F§2§9§F§2§C§lр§x§F§0§A§5§2§4§lя '
+    - '&8  &n▕&r&f Кит§x§7§D§4§1§6§2【§x§F§F§1§4§9§3§lᴍ§x§F§9§1§4§A§5§lᴏ§x§F§2§1§4§B§7§lɴ§x§E§C§1§4§C§9§lᴀ§x§E§5§1§4§D§B§lʀ§x§D§F§1§4§E§D§lᴄ§x§D§8§1§4§F§F§lʜ§x§7§D§4§1§6§2】§r§f'
+    - '&8  &n▕&r&f &a40 &fРублей '
+    - '&8  &n▕&r&f &e100.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'si give mech_tymarya 1 %player% true'
+    - 'cmi kit monarch %player% '
+    - 'p give %player% 40 -s '
+    - 'cmi money give %player% 100000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.82 true'
+ '83':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с рублями &r&ax3 '
+    - '&8  &n▕&r&f Кейс с монетами &r&ax3 '
+    - '&8  &n▕&r&f &a10 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% points 3 '
+    - 'acubelets:case give %player% money 3 '
+    - 'p give %player% 10 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.83 true'
+ '84':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§8§A§E§D§F§C§lВ§x§8§8§E§4§F§D§lы§x§8§5§D§B§F§D§lп§x§8§3§D§2§F§D§lа§x§8§0§C§9§F§D§lд§x§7§E§C§0§F§D§lа§x§7§B§B§6§F§E§lю§x§7§9§A§D§F§E§lщ§x§7§6§A§4§F§E§lи§x§7§4§9§B§F§E§lй §x§6§F§8§9§F§F§lш§x§6§C§8§0§F§F§lа§x§6§A§7§7§F§F§lр &r&ax3 '
+    - '&8  &n▕&r&f §x§D§1§3§2§3§2§lЗ§x§D§1§3§2§4§2§lе§x§D§1§3§2§5§2§lл§x§D§1§3§2§6§3§lь§x§D§1§3§2§7§3§lе §x§D§1§3§2§8§3§lв§x§D§1§3§2§8§3§lо§x§D§1§3§2§8§3§lи§x§D§1§3§2§8§3§lн§x§D§1§3§2§8§3§lа &r&ax1 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'ei give %player% vipadayushiy_shar 1'
+    - 'si give zelye_voina 1 %player% true'
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.84 true' #Уровни 29 (Уровни 85-87)
+ '85':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax3 '
+    - '&8  &n▕&r&f Зач. золотое яблоко &r&ax5 '
+    - '&8  &n▕&r&f &a20 &fРублей '
+    - '&8  &n▕&r&f &e40.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 3 '
+    - 'cmi give %player% enchanted_golden_apple 5 '
+    - 'p give %player% 20 -s '
+    - 'cmi money give %player% 40000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.85 true'
+ '86':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§F§6§B§6§B§lТ§x§F§E§7§0§6§5§lо§x§F§C§7§6§5§E§lп§x§F§B§7§B§5§8§lо§x§F§A§8§0§5§1§lр §x§F§7§8§B§4§4§lТ§x§F§5§9§0§3§E§lь§x§F§4§9§5§3§7§lм§x§F§3§9§A§3§1§lа§x§F§1§A§0§2§A§lр§x§F§0§A§5§2§4§lя '
+    - '&8  &n▕&r&f §x§F§F§6§B§6§B§lЛ§x§F§D§7§1§6§3§lу§x§F§C§7§8§5§B§lк §x§F§8§8§5§4§B§lТ§x§F§7§8§B§4§4§lь§x§F§5§9§2§3§C§lм§x§F§3§9§8§3§4§lа§x§F§2§9§F§2§C§lр§x§F§0§A§5§2§4§lя §a§l+ '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'si give topor_tymarya 1 %player% true'
+    - 'si give luk_tymarya 1 %player% true'
+    - 'p give %player% 50 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.86 true'
+ '87':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f §x§F§F§A§E§D§C§lК§x§F§F§B§5§D§6§lи§x§F§F§B§B§D§0§lр§x§F§F§C§2§C§A§lк§x§F§F§C§8§C§5§lа §x§F§F§D§5§B§9§lц§x§F§F§D§C§B§3§lы§x§F§F§E§2§A§D§lг§x§F§F§E§9§A§7§lа§x§F§F§E§F§A§1§lн '
+    - '&8  &n▕&r&f Кейс с предметами &r&ax1 '
+    - '&8  &n▕&r&f &a30 &fРублей '
+    - '&8  &n▕&r&f &e60.000 &fМонет '
+    - '&8  ▕&r&f &c10 &fКоинов '
+  commands:
+    - 'si give kirka_cigan 1 %player% true'
+    - 'acubelets:case give %player% items 1 '
+    - 'p give %player% 30 -s '
+    - 'cmi money give %player% 60000 -s '
+    - 'geco give %player% 10 '
+    - 'lp user %player% permission set battlepass.level.87 true' #Уровни 30 (Уровни 88-90)
+ '88':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с китами &r&ax5 '
+    - '&8  &n▕&r&f Кейс с титулами &r&ax15 '
+    - '&8  &n▕&r&f §x§F§F§8§C§E§3§lН§x§F§9§9§2§E§3§lе§x§F§2§9§8§E§3§lр§x§E§C§9§E§E§4§lу§x§E§5§A§4§E§4§lш§x§D§F§A§A§E§4§lи§x§D§9§B§0§E§4§lм§x§D§2§B§5§E§5§lы§x§C§C§B§B§E§5§lй §x§B§F§C§7§E§5§lт§x§B§9§C§D§E§6§lа§x§B§2§D§3§E§6§lн§x§A§C§D§9§E§6§lк '
+    - '&8  &n▕&r&f &a50 &fРублей '
+    - '&8  &n▕&r&f &e80.000 &fМонет '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% kits 5 '
+    - 'acubelets:case give %player% tituls 15 '
+    - 'si give nerushimiy_tank 1 %player% true'
+    - 'p give %player% 50 -s '
+    - 'cmi money give %player% 80000 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.88 true'
+ '89':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Кейс с монетами &r&ax10 '
+    - '&8  &n▕&r&f Кейс с рублями &r&ax5 '
+    - '&8  &n▕&r&f &a60 &fРублей '
+    - '&8  &n▕&r&f &e80.000 &fМонет '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% money 10 '
+    - 'acubelets:case give %player% points 5 '
+    - 'p give %player% 60 -s '
+    - 'cmi money give %player% 80000 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.89 true'
+ '90':
+  type: command
+  name: '&f'
+  lore-addon:
+    - '&8  &n▕&r&f Донат кейс &r&ax1 '
+    - '&8  &n▕&r&f §x§3§B§A§B§F§E§lК§x§4§2§B§3§F§B§lо§x§4§9§B§B§F§8§lр§x§5§0§C§4§F§5§lо§x§5§7§C§C§F§2§lл§x§5§E§D§4§F§0§lе§x§6§5§D§C§E§D§lв§x§6§C§E§5§E§A§lс§x§7§3§E§D§E§7§lк§x§7§A§F§5§E§4§lи§x§7§A§F§5§E§4§lй §x§7§A§F§5§E§4§lк§x§7§A§F§5§E§4§lл§x§7§A§F§5§E§4§lи§x§7§A§F§5§E§4§lн§x§7§A§F§5§E§4§lо§x§7§A§F§5§E§4§lк '
+    - '&8  &n▕&r&f §x§B§4§5§6§9§1§lШ§x§B§4§5§6§8§5§lё§x§B§4§5§6§7§9§lп§x§B§4§5§6§6§E§lо§x§B§4§5§6§6§2§lт §x§B§4§5§6§5§6§lв§x§B§4§5§6§5§6§lе§x§B§4§5§6§5§6§lд§x§B§4§5§6§5§6§lь§x§B§4§5§6§5§6§lм &r&ax2 '
+    - '&8  &n▕&r&f &a80 &fРублей '
+    - '&8  &n▕&r&f &e80.000 &fМонет '
+    - '&8  ▕&r&f &c15 &fКоинов '
+  commands:
+    - 'acubelets:case give %player% donate 1 '
+    - 'si give korolevskiy_klinok 1 %player% true'
+    - 'si give shepot_vedm 2 %player% true'
+    - 'p give %player% 80 -s '
+    - 'cmi money give %player% 80000 -s '
+    - 'geco give %player% 15 '
+    - 'lp user %player% permission set battlepass.level.90 true'

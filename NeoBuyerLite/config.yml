@@ -1,0 +1,98 @@
+# Сделано NeoDev
+# Дс сервер автора - https://dsc.gg/neodevds
+
+# Основные функции
+
+# Хранение данных в плагине
+# mysql / sqlite
+
+db-type: sqlite
+
+mysql-settings:
+  host: 'localhost'
+  db-name: 'auction'
+  user: 'root'
+  password: 'root'
+  port: 3306
+
+sound_exchange: BLOCK_NOTE_BLOCK_XYLOPHONE;1.0 # Звук удачной сдачи предмета скупщику
+sound_no_items: BLOCK_NOTE_BLOCK_BASEDRUM;1.1 # Звук неудачной сдачи предмета скупщику
+sound_all_items_exchange: BLOCK_NOTE_BLOCK_PLING;1 # Звук удачной сдачи всех предметов скупщику
+sound_lvl_up: ENTITY_FIREWORK_ROCKET_LAUNCH;0.4 # Звук лвл апа
+
+
+# Прокачка скупщика.
+# ВАЖНО: Не менять названия
+
+pumping_the_buyer:
+  1-lvl:
+    points-to-receive: 2610
+    permission: neolitebuyer.firstlvl
+  2-lvl:
+    points-to-receive: 6890
+    permission: neolitebuyer.secondlvl
+  3-lvl:
+    points-to-receive: 13980
+    permission: neolitebuyer.thirdlvl
+  4-lvl:
+    points-to-receive: 21390
+    permission: neolitebuyer.fourthlvl
+  5-lvl:
+    points-to-receive: 34890
+    permission: neolitebuyer.fifthlvl
+
+# Примеры бустеров ниже, так-же можете добавить свои
+# ВАЖНО: В бустерах, ставить их в порядке убывания, сверху - самый высокий уровень бустера, снизу - самый низкий уровень бустера
+# ВАЖНО: Игроку с Опкой по умолчанию выдаётся самый наивысший бустер монет
+
+groups:
+  elite:
+    booster: 2.0
+    permission: neolitebuyer.elite
+  vip:
+    booster: 1.5
+    permission: neolitebuyer.vip
+
+  # Бустеры монет для прокачки скупщика
+  # Не удалять и не менять названия
+
+  5-lvl:
+    booster: 1.5
+    permission: neolitebuyer.fifthlvl
+  4-lvl:
+    booster: 1.4
+    permission: neolitebuyer.fourthlvl
+  3-lvl:
+    booster: 1.3
+    permission: neolitebuyer.thirdlvl
+  2-lvl:
+    booster: 1.2
+    permission: neolitebuyer.secondlvl
+  1-lvl:
+    booster: 1.1
+    permission: neolitebuyer.firstlvl
+
+# Основные Сообщения плагина
+
+messages:
+  no-permission: "§cУ вас недостаточно прав для использования данной команды"
+  no-items: "§x§5§F§B§C§E§9▶ &fУ вас §x§2§2§A§D§E§Fне хватает &fпредметов для сдачи скупщику."
+  error: "§x§5§F§B§C§E§9▶ &fОшибка: §x§2§2§A§D§E§FЭкономика не доступна&f. Обратитесь к администратору сервера."
+  unknown-command: "§x§5§F§B§C§E§9▶ §x§2§2§A§D§E§FНеизвестная команда. &fИспользуйте - §x§2§2§A§D§E§F/neobuyerlite help &fдля справки по командам плагина."
+  unknown-subcommand: "§x§5§F§B§C§E§9▶ §x§2§2§A§D§E§FНеизвестная подкоманда. &fИспользуйте: &f/neobuyerlite §x§2§2§A§D§E§Fhelp &f| §x§2§2§A§D§E§Freload"
+  config-reload: "§x§5§F§B§C§E§9▶ &fПлагин успешно §x§2§2§A§D§E§Fперезагружен."
+  no-offhand-exchange: "§x§5§F§B§C§E§9▶ &fУберите предмет из левой руки для сдачи §x§2§2§A§D§E§Fскупщику."
+  empty-inventory: "§x§5§F§B§C§E§9▶ &fВаш инвентарь §x§2§2§A§D§E§Fпуст, &fскупщику сдавать нечего"
+  infoo: "&f\n &fИнформация о прокачке §x§2§2§A§D§E§Fскупщика \n §x§5§F§B§C§E§9▶ &fВаш Уровень скупщика: §x§2§2§A§D§E§F%lvl%\n §x§5§F§B§C§E§9▶ &fВаш множитель скупщика: §x§2§2§A§D§E§Fx%factor%\n §x§5§F§B§C§E§9▶ &fПоинтов прокачки: §x§2§2§A§D§E§F%points% &fиз §x§2§2§A§D§E§F%points_next_lvl%\n&f"
+  exchange-64: "§x§5§F§B§C§E§9▶ &fВы продали скупщику §x§2§2§A§D§E§F64 предмета &fза §x§2§2§A§D§E§F%price-x64% §x§5§F§B§C§E§9монет"
+  exchange-1: "§x§5§F§B§C§E§9▶ &fВы продали скупщику §x§2§2§A§D§E§F1 предмет &fза §x§2§2§A§D§E§F%price-x1% §x§5§F§B§C§E§9монет"
+  exchange-all: "§x§5§F§B§C§E§9▶ &fВы продали скупщику §x§2§2§A§D§E§F%amount% предмета(ов) &fза §x§2§2§A§D§E§F%price-x1% §x§5§F§B§C§E§9монет"
+  exchange-all-items: "§x§5§F§B§C§E§9▶ &fВы продали скупщику §x§2§2§A§D§E§F%amount% предмета(ов) &fза §x§2§2§A§D§E§F%price-x1% §x§5§F§B§C§E§9монет"
+
+  # Сообщения при достижении новых уровней скупщика
+
+  buyer-new-lvl1: "\n§x§5§F§B§C§E§9▶ &fВы достигли §x§2§2§A§D§E§Fнового уровня скупщика \n§x§5§F§B§C§E§9▶ &fТеперь вам доступен §x§2§2§A§D§E§Fбустер x1.1\n&f"
+  buyer-new-lvl2: "\n§x§5§F§B§C§E§9▶ &fВы достигли §x§2§2§A§D§E§Fнового уровня скупщика \n§x§5§F§B§C§E§9▶ &fТеперь вам доступен §x§2§2§A§D§E§Fбустер x1.2\n&f"
+  buyer-new-lvl3: "\n§x§5§F§B§C§E§9▶ &fВы достигли §x§2§2§A§D§E§Fнового уровня скупщика \n§x§5§F§B§C§E§9▶ &fТеперь вам доступен §x§2§2§A§D§E§Fбустер x1.3\n&f"
+  buyer-new-lvl4: "\n§x§5§F§B§C§E§9▶ &fВы достигли §x§2§2§A§D§E§Fнового уровня скупщика \n§x§5§F§B§C§E§9▶ &fТеперь вам доступен §x§2§2§A§D§E§Fбустер x1.4\n&f"
+  buyer-new-lvl5: "\n§x§5§F§B§C§E§9▶ &fВы достигли §x§2§2§A§D§E§Fмаксимального уровня скупщика \n§x§5§F§B§C§E§9▶ &fТеперь вам доступен §x§2§2§A§D§E§Fбустер x1.5\n&f"

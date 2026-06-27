@@ -1,0 +1,131 @@
+name: "&8Подтверждение"
+size: 27
+type: BUY_CONFIRM
+items:
+  buy:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 0
+  buy1:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 1
+  buy2:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 2
+  buy3:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 9
+  buy4:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 10
+  buy5:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 11
+  buy6:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 18
+  buy7:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 19
+  buy8:
+    type: BUY_ITEM
+    item:
+      material: GREEN_STAINED_GLASS_PANE
+      name: "&aДА"
+    slot: 20
+  deny:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      data: 14
+      name: "&cНЕТ"
+    slot: 6
+  deny2:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 7
+  deny3:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 8
+  deny4:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 15
+  deny5:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 16
+  deny6:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 17
+  deny7:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 24
+  deny8:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 25
+  deny9:
+    type: BACK
+    item:
+      material: RED_STAINED_GLASS_PANE
+      name: "&cНЕТ"
+    slot: 26
+  slot:
+    type: NONE_SLOT
+    item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: "&e"
+    slots:
+      - 3
+      - 4
+      - 5
+      - 12
+      - 14
+      - 21
+      - 22
+      - 23 
+  show:
+    type: SHOW_ITEM
+    slot: 13
+# 10IxwVhwzUljwldvgIkBGvcZhiWetaXxKVJT2n1ArTklGGgVeeIC2P9wdA

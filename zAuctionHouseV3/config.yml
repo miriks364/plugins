@@ -1,0 +1,76 @@
+customInventories:
+
+# Отключенные миры
+disableWorlds:
+  - world_the_end
+  
+bannedItems:
+#  goldenappel:
+#    material: GOLDEN_APPLE   
+    
+bannedItemsWithMaterial:
+  - BEDROCK    
+    
+whitelistMaterials: []
+    
+bannedItemsWithNameContains:
+  - "Custom Sword"  
+  
+bannedItemsWithLoreContains:
+  - "Example line contains"    
+    
+permissions:
+  zauctionhouse_max_3: 3
+  zauctionhouse_max_6: 6
+  zauctionhouse_max_10: 10
+  zauctionhouse_max_16: 16
+  zauctionhouse_max_24: 24
+  zauctionhouse_max_32: 32
+  zauctionhouse_max_48: 48
+  zauctionhouse_max_64: 64
+  zauctionhouse_max_128: 128
+expirations: # Expiration per rank and in secondes
+  zauctionhouse_expiration_1h: 3600 
+  zauctionhouse_expiration_2h: 7200 
+  zauctionhouse_expiration_4h: 14400
+  zauctionhouse_expiration_8h: 28800
+  zauctionhouse_expiration_16h: 57600 
+  zauctionhouse_expiration_24h: 86400
+  zauctionhouse_expiration_1.5d: 129600
+  zauctionhouse_expiration_2d: 172800
+  zauctionhouse_expiration_4d: 345600
+# Группы приоритет
+priorities:
+  master:
+    priority: 1
+    limit: 2
+    permission: "zauctionhouse.priority.master"
+    text: "&x&0&0&9&5&1&c&lM&x&0&0&a&a&1&a&lA&x&0&0&b&f&1&8&lS&x&0&0&d&5&1&6&lT&x&0&0&e&a&1&4&lE&x&0&0&f&f&1&2&lR&r"
+  legend:
+    priority: 2
+    limit: 5
+    permission: "zauctionhouse.priority.legend"
+    text: "&x&f&f&0&0&f&f&lL&x&f&b&2&7&f&f&lE&x&f&7&4&f&f&f&lG&x&f&3&7&6&f&f&lE&x&e&f&9&e&f&f&lN&x&e&b&c&5&f&f&lD&r"  
+  overlord:
+    priority: 3
+    limit: 10
+    permission: "zauctionhouse.priority.overlord"
+    text: "&x&0&0&8&c&f&f&lO&x&0&0&9&b&f&f&lV&x&0&0&a&b&f&f&lE&x&0&0&b&a&f&f&lR&x&0&0&c&9&f&f&lL&x&0&0&d&8&f&f&lO&x&0&0&e&8&f&f&lR&x&0&0&f&7&f&f&lD&r"  
+  phoenix:
+    priority: 4
+    limit: 15
+    permission: "zauctionhouse.priority.phoenix"
+    text: "&x&f&f&5&4&0&0&lP&x&f&f&6&6&0&0&lH&x&f&f&7&8&0&0&lO&x&f&f&8&a&0&0&lE&x&f&f&9&b&0&0&lN&x&f&f&a&d&0&0&lI&x&f&f&b&f&0&0&lX&r"  
+# Подключение к базе данных
+sql:
+  user: "homestead"
+  password: "secret"
+  port: 3306
+  host: "192.168.10.10"
+  database: "zauctionhouse" 
+  
+citizen:
+  1:
+    name: "Аукцион"
+    inventory: "auction"  
+# 09HUvTgCyAkovRcBfpjlFVbKgfVjsyWxJzIi2O1KqyjKFBfediHH2R9YcB

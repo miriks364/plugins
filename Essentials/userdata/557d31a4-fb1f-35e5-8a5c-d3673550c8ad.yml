@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 95.191.46.159
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: true
+timestamps:
+  lastteleport: 1781274260024
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781274667382
+  login: 1781274159851
+money: '200'
+last-account-name: Aezzakmi_
+lastlocation:
+  world: 02c9dad6-3097-475d-9b76-315fda3ce046
+  world-name: world
+  x: -285.99947698920147
+  y: 92.0
+  z: -591.3142448458024
+  yaw: 111.860595703125
+  pitch: 8.566292762756348
+logoutlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: 8.837066465650587
+  y: 53.0
+  z: 31.549962518534247
+  yaw: -74.836181640625
+  pitch: 20.953527450561523

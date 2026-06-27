@@ -1,0 +1,494 @@
+# PlayerWarps by Olzie-12
+# https://www.spigotmc.org/resources/115286/
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerwarps
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+category:
+  # Should you enable a category gui meaning players will have to sort their warp into a category?
+  enabled: true
+  # If you don't want the category menu to be disabled entirely, but you don't want it to open up on prompt
+  # then you can select the default category it'll open up or set it to main if you want the main menu.
+  prompt-category: "main"
+  # What is the name of the gui? 
+  name: "category"
+  # The title of the gui (Can use color codes)
+  title: "&d&lМеню варпов"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 27
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # What is the default category for a warp to be placed into?
+  default: "other"
+  # For when a player doesn't have permission for that category.
+  no-permission:
+    # If a player does not have access to view the category, should the item be replaced?
+    enabled: true
+    item:
+      # Set the material to AIR if you dont want the item to appear.
+      name: "&cНет прав!"
+      material: "BARRIER"
+      data: 0
+      lore:
+      - "&cВы не можете посмотреть эту категорию."
+      amount: 1
+  # Do you want the plugin to automatically create sub commands for each category? for example /pw <category> to open that category gui.
+  register-category-commands: false
+
+  sponsor:
+    # Should sponsor warps be enabled?
+    enabled: true
+    # If enabled, should the sponsor warps show in the main player warp menu?
+    appear-playerwarp: false
+    # When a player cancels the sponsor with the permission "pw.admin.sponsor", should it refund the players money?
+    # This will only work if you have the economy as money and not items.
+    cancel-refund: false
+    # The item that will appear when the warp is being sponsored.
+    item:
+      # Should the icon show the customized icon by the player via /pwarp icon if its been set?
+      show-custom-icon: true
+      name: "&b[warp_display]"
+      lore:
+      - "&b[delsponsor]"
+      - " "
+      - "&bOwner: &d[owner]"
+      - "&bLocation: &d[world], [location]"
+      - "&bVisits: &d[visits]"
+      - "&bDescription: "
+      - "&d[desc]"
+      - "&bTeleport Cost: &d[cost]"
+      - " "
+      - "&bTime: &d[time]"
+#      override-item:
+#        material: DIAMOND
+#        data: 0
+
+      # The variable "[banned]" will display the message below if a player is banned
+      player-banned: "&cYou are banned from this warp [timeleft]"
+      # The variable "[banned]" will display the message below if a player is not banned
+      player-not-banned: ""
+      # The variable "[timeleft]" will display if there is time left on a ban
+      time-left: "&cuntil &4[timeleft]"
+      # The variable "[delsponsor]" will display the message below if they do have permission to delete the sponsor warp.
+      del-sponsor: "&dShift+Right&b to remove this sponsor.\n[safe]"
+      # The variable "[delsponsor]" will display the message below if they don't have permission to delete the sponsor warp.
+      del-not-sponsor: "&c[safe]"
+
+    # The item that will appear when the player is on cooldown.
+    cooldown:
+      name: "&cSponsor cooldown"
+      material: "BARRIER"
+      data: 0
+      lore:
+      - "&cYou are currently on cooldown! You have [cooldown] left."
+      amount: 1
+
+  leaderboard:
+    # Should leaderboards be enabled? This essentially will let you show the best warps over a certain amount of days, this is not a live leaderboard.
+    # If you have enabled per world setting, this leaderboard will not adapt to those warps in the world, but will just show overall warps.
+    enabled: true
+    # If enabled, should the leaderboard show in the main player warp menu?
+    appear-playerwarp: false
+    # How should the leaderboard be sorted by?
+    # Options:
+    # - HIGHEST_VISITS = The order will be from the warp most visits.
+    # - LOWEST_VISITS = The order will be from the warp less visits.
+    # - ALPHABETICAL = The order will be from alphabetical order.
+    # - OLDEST_DATE = The order will be when the warp was created the oldest.
+    # - NEWEST_DATE = The order will be when the warp was created the newest.
+    # - RATES = The order will be from the most rates.
+    # - RATES_AVERAGE = The order will be from the highest average rates.
+    # - RANDOM = The order will be random every x seconds.
+    # - FAVOURITE_COUNT = The order will be from the most favourites.
+    # - PURGED_HIGHEST_VISITS = The order will be from the warp most visits, but purged.
+    # - PURGED_LOWEST_VISITS = The order will be from the warp less visits, but purged.
+    leaderboard-sort: "RATES_AVERAGE"
+    # How often should the leaderboard update? (in days)
+    update-days: 7
+    # Where should the leaderboard items appear in the GUI??
+    # If you add new slots, the leaderboard will automatically adjust to the new slots when the leaderboard is updated.
+    leaderboard-slots:
+    - "37"
+    - "38"
+    - "39"
+    - "40"
+    - "41"
+    - "42"
+    - "43"
+    # Should locked warps be counted in the leaderboard?
+    # This setting will not apply instantly, it will apply when the leaderboard is updated.
+    count-locked: false
+    # The item that will appear when the warp is being sponsored.
+    item:
+      # Should the icon show the customized icon by the player via /pwarp icon if its been set?
+      show-custom-icon: true
+      name: "&b[warp_display] #[position]"
+      lore:
+      - "&bOwner: &d[owner]"
+      - "&bLocation: &d[world], [location]"
+      - "&bVisits: &d[visits]"
+      - "&bDescription: "
+      - "&d[desc]"
+      - "&bTeleport Cost: &d[cost]"
+
+    # This is shown when there is no entry for the leaderboard.
+    no-entry-item:
+      name: "&cNo leaderboard entry"
+      material: "BARRIER"
+      data: 0
+      lore:
+      - "&cThere are no entry for #[position]."
+      amount: 1
+
+  items:
+    1:
+      name: "&dЛюбимые варпы"
+      material: "NETHER_STAR"
+      data: 0
+      lore:
+      - "&fНажмите чтобы посмотреть список ваших любимых варпов."
+      slot: 0
+      amount: 1
+      commands:
+      - "[player] warp open favourite"
+      glowing: false
+    2:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 1
+      amount: 1
+    3:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 2
+      amount: 1
+    4:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 3
+      amount: 1
+    5:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 5
+      amount: 1
+    6:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 6
+      amount: 1
+    7:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 7
+      amount: 1
+    8:
+      name: "&dПосещеннные варпы"
+      material: "ENDER_EYE"
+      data: 0
+      lore:
+      - "&fНажмите, чтобы посмотреть список варпов, которые вы посещали."
+      slot: 8
+      amount: 1
+      commands:
+      - "[player] warp open visitedwarps"
+    9:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 9
+      amount: 1
+    10:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 17
+      amount: 1
+    11:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 18
+      amount: 1
+    12:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 19
+      amount: 1
+    13:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 20
+      amount: 1
+    14:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 21
+      amount: 1
+    15:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 22
+      amount: 1
+    16:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 23
+      amount: 1
+    17:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 24
+      amount: 1
+    18:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 25
+      amount: 1
+    19:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 26
+      amount: 1
+    # What are the items that are placed into the GUI to make it more pretty?
+      # This is the name of the item.
+      # This is the item material.
+      # This is the data item
+      # What is the lore of item?
+      # You can add lores!
+      # example of what you can do:
+      # lore:
+      #   - "&bThis is a pane."
+      # What is the stack amount?
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZmOGFmYjI3YmFmYzc3YzJiODI1OTljMmY3YjhmMWY2ODMxMGU2YWE5MDRmMDUxYjA3YWIxYzJiNmIifX19 - Skull texture
+      #owner: Glass - Skull owner
+
+  category-items:
+    all:
+      name: "&dВсе варпы"
+      material: "BOOK"
+      data: 0
+      lore:
+      - "&fНажмите, чтобы посмотреть список всех варпов."
+      slot: 4
+      amount: 1
+      glowing: false
+    fun:
+      name: "&dРазвлечения"
+      material: "MINECART"
+      data: 0
+      lore:
+      - "&fНа этих варпах можно круто провести время!"
+      slot: 11
+      amount: 1
+    shops:
+      name: "&dМагазины"
+      material: "CHEST"
+      data: 0
+      lore:
+      - "&fКто не любит шоппинг? Порадуйте себя!"
+      slot: 12
+      amount: 1
+    farms:
+      name: "&dПостройки"
+      material: "POLISHED_ANDESITE"
+      data: 0
+      lore:
+      - "&fЭта игра была создана для строительства. Полюбуйтесь работами других игроков!"
+      slot: 13
+      amount: 1
+    pvp:
+      name: "&dPVP варпы"
+      material: "DIAMOND_SWORD"
+      data: 0
+      lore:
+      - "&fЦелые арены уже ждут кровавых сражений!"
+      slot: 14
+      amount: 1
+    other:
+      name: "&dПрочие варпы"
+      material: "PAPER"
+      data: 0
+      lore:
+      - "&fНажмите, чтобы посмотреть список остальных варпов."
+      slot: 15
+      amount: 1
+    # What are the items to click on to go to a certain category?
+    # The first category that is used here will be counted as the ALL category where ALL the warps are displayed. You can change the category names if you want.
+
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      #commands:
+      #  - "[server] msg %player% you clicked this item!"
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzIzZDFjNDVmNDlkZTllOGE4YTEzZDViOWMyYTU4ZDYxZjcyNTljZDQ2OGYzM2M0NzI0Njg2Y2FlODlhOTMifX19 - Skull texture
+      #owner: All - Skull owner
+      # All teleport prices by default will be 50 in this category menu.
+      #teleport-price: 50
+
+  sponsor-items:
+    1:
+      pay-in-price: true
+      pay-item:
+        material: "DIAMOND"
+        amount: 100
+      price: 100000
+      time: 172800
+      message: "&fПожалуйста, введите название варпа для продвижения."
+      available-commands: []
+      sponsored-commands: []
+      item:
+        name: "&dСлот продвижения #1"
+        material: "NETHER_STAR"
+        data: 0
+        lore:
+        - "&fНажмите, чтобы приобрести этот слот."
+        - " "
+        - "&dЦена: &d$100,000"
+        - "&dНа: &d2 дня"
+        slot: 20
+        amount: 1
+    2:
+      pay-in-price: true
+      pay-item:
+        material: "DIAMOND"
+        amount: 50
+      price: 50000
+      time: 86400
+      message: "&fПожалуйста, введите название варпа для продвижения."
+      available-commands: []
+      sponsored-commands: []
+      item:
+        name: "&dСлот продвижения #2"
+        material: "NETHER_STAR"
+        data: 0
+        lore:
+        - "&fНажмите, чтобы приобрести этот слот."
+        - " "
+        - "&dЦена: &d$50,000"
+        - "&dНа: &d1 день"
+        slot: 21
+        amount: 1
+    3:
+      pay-in-price: true
+      pay-item:
+        material: "DIAMOND"
+        amount: 35
+      price: 35000
+      time: 43200
+      message: "&fПожалуйста, введите название варпа для продвижения."
+      available-commands: []
+      sponsored-commands: []
+      item:
+        name: "&dСлот продвижения #3"
+        material: "NETHER_STAR"
+        data: 0
+        lore:
+        - "&fНажмите, чтобы приобрести этот слот."
+        - " "
+        - "&dЦена: &d$35,000"
+        - "&dНа: &d12 часов"
+        slot: 22
+        amount: 1
+    4:
+      pay-in-price: true
+      pay-item:
+        material: "DIAMOND"
+        amount: 10
+      price: 100000
+      time: 21600
+      message: "&fПожалуйста, введите название варпа для продвижения."
+      available-commands: []
+      sponsored-commands: []
+      item:
+        name: "&dСлот продвижения #4"
+        material: "NETHER_STAR"
+        data: 0
+        lore:
+        - "&fНажмите, чтобы приобрести этот слот."
+        - " "
+        - "&dЦена: &d$25,000"
+        - "&dНа: &d6 часов"
+        slot: 23
+        amount: 1
+    5:
+      pay-in-price: true
+      pay-item:
+        material: "DIAMOND"
+        amount: 1
+      price: 10000
+      time: 3600
+      message: "&fПожалуйста, введите название варпа для продвижения."
+      available-commands: []
+      sponsored-commands: []
+      item:
+        name: "&dСлот продвижения #5"
+        material: "NETHER_STAR"
+        data: 0
+        lore:
+        - "&fНажмите, чтобы приобрести этот слот."
+        - " "
+        - "&dЦена: &d$10,000"
+        - "&dНа: &d1 час"
+        slot: 24
+        amount: 1
+      # Time in seconds
+      # If this is empty, it will allow all categories.
+      # If you want this sponsor to only be available for certain categories, you can add them here.
+        # What are the currencies that the player can pay with, if empty it will just use Vault.
+        # If you want to use the item currency, make sure you have the item in the item section below.
+        # If your plugin supports internal currencies, you can separate the internal currency using ":". For example. EcoBits:Market
+        # currencies: ["vault", "item"]
+
+      # Time in seconds
+      # If this is empty, it will allow all categories.
+      # If you want this sponsor to only be available for certain categories, you can add them here.
+        # What are the currencies that the player can pay with, if empty it will just use Vault.
+        # If you want to use the item currency, make sure you have the item in the item section below.
+        # If your plugin supports internal currencies, you can separate the internal currency using ":". For example. EcoBits:Market
+        # currencies: ["vault", "item"]
+
+      # Time in seconds
+      # If this is empty, it will allow all categories.
+      # If you want this sponsor to only be available for certain categories, you can add them here.
+        # What are the currencies that the player can pay with, if empty it will just use Vault.
+        # If you want to use the item currency, make sure you have the item in the item section below.
+        # If your plugin supports internal currencies, you can separate the internal currency using ":". For example. EcoBits:Market
+        # currencies: ["vault", "item"]
+
+      # If this is empty, it will allow all categories.
+      # If you want this sponsor to only be available for certain categories, you can add them here.
+        # What are the currencies that the player can pay with, if empty it will just use Vault.
+        # If you want to use the item currency, make sure you have the item in the item section below.
+        # If your plugin supports internal currencies, you can separate the internal currency using ":". For example. EcoBits:Market
+        # currencies: ["vault", "item"]
+
+      # Time in seconds
+      # If this is empty, it will allow all categories.
+      # If you want this sponsor to only be available for certain categories, you can add them here.
+        # What are the currencies that the player can pay with, if empty it will just use Vault.
+        # If you want to use the item currency, make sure you have the item in the item section below.
+        # If your plugin supports internal currencies, you can separate the internal currency using ":". For example. EcoBits:Market
+        # currencies: ["vault", "item"]
+

@@ -1,0 +1,22 @@
+config:
+  version: 28
+  type: config
+update-checker: false
+database:
+  type: SQLITE
+  settings:
+    host: localhost
+    port: 3306
+    database: donatecase
+    username: admin
+    password: '123456'
+language: ru_RU
+hologram-driver: DecentHolograms
+date-format: dd.MM HH:mm:ss
+addons-help: false
+use-packets: false
+caching: 20
+format-player-name: true
+converter:
+  keys: false
+  data: false

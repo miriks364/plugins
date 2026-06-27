@@ -1,0 +1,125 @@
+config:
+  version: 16
+  type: animations
+SHAPE:
+  ItemSlot: HEAD
+  SmallArmorStand: false
+  Firework: false
+  Pose:
+    Head:
+      x: 0
+      y: 5
+      z: 0
+  Particle:
+    Orange:
+      Size: 1.0
+      Rgb: 255, 165, 0
+    White:
+      Size: 1.0
+      Rgb: 255, 255, 255
+  StartPosition:
+    x: 0.6
+    y: 0.1
+    z: 0.6
+  Tail:
+    Radius: 0.1
+  Scroll:
+    Period: 2
+    Time: 20
+    Height: 0.5
+    Interval: 1
+    Yaw: 20.0
+    Volume: 0.2
+    Pitch: 1
+    Sound: UI_BUTTON_CLICK
+  End:
+    Time: 30
+RAINLY:
+  ItemSlot: HEAD
+  SmallArmorStand: true
+  Scroll:
+    Sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    Volume: 0.3
+    Pitch: 1
+    Particle: FIREWORKS_SPARK
+  End:
+    Sound: ENTITY_GENERIC_EXPLODE
+    Volume: 0.3
+    Pitch: 1
+    Particle: EXPLOSION_HUGE
+  FallingParticle: FALLING_WATER
+  CloudParticle: CLOUD
+FIREWORK:
+  ItemSlot: HEAD
+  SmallArmorStand: true
+  Power: 0
+  StartPosition:
+    x: 0.5
+    y: 1
+    z: 0.5
+  Scroll:
+    Period: 2
+    Yaw: 20.0
+  FireworkColors:
+  - RED
+  - BLUE
+  - GREEN
+  - YELLOW
+WHEEL:
+  Type: FULL
+  ItemSlot: HEAD
+  SmallArmorStand: true
+  ItemsCount: 6
+  Shuffle: true
+  CircleRadius: 1.5
+  StartPosition:
+    x: 0.5
+    y: -0.5
+    z: 0.5
+  Flame:
+    Enabled: true
+    Particle: FLAME
+  Scroll:
+    Count: 1
+    Time: 150
+    EaseAmount: 2.5
+    Sound: UI_BUTTON_CLICK
+    Volume: 0.3
+    Pitch: 1
+RANDOM:
+  SHAPE: 50
+  FIREWORK: 50
+POP:
+  Scroll:
+    Sound: ENTITY_ITEM_PICKUP
+    Volume: 0.2
+    Pitch: 1
+  Facing: NORTH
+  Rounded: true
+  Radius: 1.7
+SELECT:
+  Facing: NORTH
+  Timeout: 900
+  Radius: 1.8
+  Item: CHEST
+FUTURE_WHEEL:
+  StartPosition:
+    x: 0.5
+    y: -0.5
+    z: 0.5
+  HologramPosition:
+    x: 0.0
+    y: 1.0
+    z: 0.0
+  Spawn:
+    Interval: 20
+    ParticleCount: 3
+    Volume: 10.0
+    Pitch: 1.0
+  Scroll:
+    ParticleCount: 3
+    Volume: 10.0
+    Pitch: 1.0
+  CircleRadius: 1.0
+  ScrollingTime: 120
+  SkipTicks: 5

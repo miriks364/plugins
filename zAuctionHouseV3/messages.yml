@@ -1,0 +1,488 @@
+# 
+# 09HNvhgoytkmvKcufZjyFNbNgJVQsSWRJgIC2l1RqpjxFpfGdGHe2I9icI
+
+messages:
+  prefix:
+    type: TCHAT
+    message: '&8(&bАукцион&8) '
+  time:
+    day:
+      type: TCHAT
+      message: '%02d дней %02d часов %02d минут %02d секунд'
+    hour:
+      type: TCHAT
+      message: '%02d часов %02d минут %02d секунд'
+    minute:
+      type: TCHAT
+      message: '%02d минут %02d секунд'
+    second:
+      type: TCHAT
+      message: '%02d секунд'
+  command:
+    syntaxe:
+      error:
+        type: TCHAT
+        message: '&cВы должны выполнить команду таким образом&7: &2%command%'
+      help:
+        type: TCHAT
+        message: '&b& &f%syntaxe% &8- &7%description%'
+    'no':
+      permission:
+        type: TCHAT
+        message: '&cУ вас нет доступа!'
+      console:
+        type: TCHAT
+        message: '&cТолько игрок может использовать эту команду.'
+      arg:
+        type: TCHAT
+        message: '&cАргумент не найден!'
+    cooldown:
+      type: TCHAT
+      message: '&cВы должны подождать несколько секунд между выполнением команд.'
+    help:
+      custom:
+        type: TCHAT
+        messages:
+        - '&6& &e/zah sell <args> &7- &fКоманда продажи...'
+        - '&6& &eДругая команда'
+    reload:
+      type: TCHAT
+      message: '&aПлагин успешно перезагружен.'
+    sell:
+      argument:
+        price:
+          type: TCHAT
+          message: цена
+        amount:
+          type: TCHAT
+          message: количество
+      custom:
+        helping:
+          type: TCHAT
+          message: '&cВы должны выполнить команду таким образом&7: &f/hdv продать
+            &a<цена> &b[<количество>]'
+    open:
+      custom:
+        helping:
+          type: TCHAT
+          message: '&cВы должны выполнить команду таким образом&7: &f/ah'
+    is:
+      disable:
+        type: TCHAT
+        message: '&cКоманда отключена.'
+  description:
+    auction:
+      type: TCHAT
+      message: Открывает Аукцион
+    sub:
+      items:
+        type: TCHAT
+        message: Открывает инвентарь предметов
+      categories:
+        type: TCHAT
+        message: Открывает инвентарь категорий
+      buying:
+        type: TCHAT
+        message: Открывает инвентарь покупок
+      expire:
+        type: TCHAT
+        message: Открывает инвентарь истекших предметов
+    blacklist:
+      list:
+        type: TCHAT
+        message: Посмотреть черный список игроков.
+      add:
+        type: TCHAT
+        message: Добавить игрока в черный список
+      remove:
+        type: TCHAT
+        message: Удалить игрока из черного списка
+    version:
+      type: TCHAT
+      message: Показать версию плагина
+    open:
+      type: TCHAT
+      message: Открыть аукцион для игрока
+    purge:
+      type: TCHAT
+      message: Удалить старые транзакции
+    reload:
+      type: TCHAT
+      message: Перезагрузить плагин
+    sell:
+      type: TCHAT
+      message: Продать предмет
+      inventory:
+        type: TCHAT
+        message: Sell an inventory
+    help:
+      type: TCHAT
+      message: Посмотреть список команд.
+    config:
+      type: TCHAT
+      message: Настроить плагин в игре
+    claim:
+      type: TCHAT
+      message: Забрать свои деньги
+    addon:
+      type: TCHAT
+      message: Показать список дополнений
+    search:
+      type: TCHAT
+      message: Искать предмет
+    lang:
+      type: TCHAT
+      message: Посмотреть список переводов.
+    convert:
+      type: TCHAT
+      message: Преобразовать предметы из другого плагина в zauctionhouse
+    history:
+      type: TCHAT
+      message: Просмотреть свою историю
+    transaction:
+      type: TCHAT
+      message: Просмотреть транзакции игрока.
+  'no':
+    holding:
+      item:
+        type: TCHAT
+        message: '&cВы что, дурак? Нельзя продать воздух!'
+    money:
+      button:
+        type: ITEMSTACK
+        itemstack:
+          material: BARRIER
+          data: 0
+          amount: 1
+          durability: 0
+          name: '&cУ вас нет достаточно денег, чтобы купить это!'
+    enought:
+      money:
+        type: TCHAT
+        message: '&cУ вас нет достаточно денег, чтобы купить это!'
+      place:
+        type: TCHAT
+        message: '&cУ вас нет места в инвентаре, чтобы купить этот предмет.'
+  player:
+    lag:
+      type: TCHAT
+      message: '&cВ данный момент нельзя продать предметы. (настройки disableSaleIfPlayerIsLagging
+        или disableSaleIfServerIsLagging в config.json)'
+  plugin:
+    disable:
+      type: TCHAT
+      message: '&cАукционный дом в данный момент деактивирован.'
+    not:
+      ready:
+        type: TCHAT
+        message: '&cПлагин еще не загрузился, пожалуйста, подождите...'
+        hdb:
+          type: TCHAT
+          message: '&cThe &fHeadDataBase &cplugin is not yet active, the plugin inventories
+            have not yet loaded, please wait until HDB is working.'
+  sell:
+    cooldown:
+      type: TCHAT
+      message: '&cВы должны подождать &f%time%&c.'
+    max:
+      price:
+        type: TCHAT
+        message: '&cВы не можете поставить цену выше &f%max%&c!'
+    min:
+      price:
+        type: TCHAT
+        message: '&cВы не можете поставить цену ниже &f%min%&c!'
+    message:
+      default:
+        type: TCHAT
+        message: '&fВы выставили на продажу &ax&f%amount% &7%item% &fза &b%price%%currency%&7.'
+      inventory:
+        type: TCHAT
+        message: '&fВы выставили на продажу &ax&f%amount% &7предметов &fза &b%price%%currency%&7.'
+    creative:
+      error:
+        type: TCHAT
+        message: '&cВы не можете продать предмет в креативном режиме!'
+    item:
+      error:
+        type: TCHAT
+        message: '&cВы не можете продать этот предмет, он запрещен плагином.'
+      break:
+        type: TCHAT
+        message: '&cВы не можете продать сломанный предмет.'
+      tax:
+        default:
+          type: TCHAT
+          message: '&cВам нужно &f%tax%%currency% &cдля продажи этого предмета.'
+      whitelist:
+        type: TCHAT
+        message: '&cУ вас нет прав для добавления этого предмета.'
+    world:
+      error:
+        type: TCHAT
+        message: '&cВы не можете продавать в этом мире.'
+    items:
+      error:
+        type: TCHAT
+        message: '&cВы не можете продать более &f%max% &cпредметов. &8(&7Установили
+          ли вы &fzauctionhouse.max.<number> в конфигурационном файле?&8)'
+    inventory:
+      error:
+        type: TCHAT
+        message: '&cВы не положили ни одного предмета, продажа отменена.'
+      item:
+        type: ITEMSTACK
+        itemstack:
+          material: CHEST
+          data: 0
+          amount: 1
+          durability: 0
+          name: '&7Продажа инвентаря'
+  item:
+    purchased:
+      type: TCHAT
+      message: '&fВы купили &a%item%&f.'
+    remove:
+      admin:
+        type: TCHAT
+        message: '&fВы удалили предмет &a%item%&f.'
+      seller:
+        get:
+          type: TCHAT
+          message: '&fАдминистратор удалил &a%item%&f, вы можете забрать его из списка
+            истекших предметов.'
+        delete:
+          type: TCHAT
+          message: '&fАдминистратор удалил &a%item%&f, вы не можете вернуть этот предмет.'
+    lore:
+      default:
+        type: TCHAT
+        messages:
+        - '&8&m-+------------------------------+-'
+        - '&8[&a!&8] &7%status%'
+        - ''
+        - '  &f* &fПродавец&7: &b%seller%'
+        - '  &f* &fЦена&7: &b%price%'
+        - '  &f* &fИстекает&7: &b%time%'
+        - '&8&m-+------------------------------+-'
+      expire:
+        type: TCHAT
+        messages:
+        - '&8&m-+------------------------------+-'
+        - '&8[&a!&8] &7Нажмите, чтобы забрать предмет'
+        - ''
+        - '  &f* &fИстекает&7: &b%time%'
+        - '&8&m-+------------------------------+-'
+      buying:
+        type: TCHAT
+        messages:
+        - '&8&m-+------------------------------+-'
+        - '&8[&a!&8] &7Нажмите, чтобы забрать предмет'
+        - ''
+        - '  &f* &fИстекает&7: &b%time%'
+        - '&8&m-+------------------------------+-'
+      items:
+        type: TCHAT
+        messages:
+        - '&8&m-+------------------------------+-'
+        - '&8[&a!&8] &7Нажмите, чтобы забрать предмет'
+        - ''
+        - '  &f* &fИстекает&7: &b%time%'
+        - '&8&m-+------------------------------+-'
+      inventory:
+        type: TCHAT
+        messages:
+        - '&8&m-+------------------------------+-'
+        - '&8[&a!&8] &7%status%'
+        - ''
+        - '  &7* &fТип&7: &bИнвентарь'
+        - '  &7* &fПродавец&7: &b%seller%'
+        - '  &7* &fЦена&7: &b%price%'
+        - '  &7* &fИстекает&7: &b%time%'
+        - ''
+        - '  &f* &7&oПравый клик, чтобы купить'
+        - '  &f* &7&oЛевый клик, чтобы увидеть содержимое'
+        - '&8&m-+------------------------------+-'
+    economy:
+      full:
+        type: TCHAT
+        message: '&7У вас полный инвентарь, ваши предметы помещены в инвентарь истекших
+          предметов.'
+  buyer:
+    purchased:
+      type: TCHAT
+      message: '&a%buyer% &fкупил &7%item% &fза &b%price%%currency%&f.'
+  remove:
+    message:
+      type: TCHAT
+      message: '&7Вы убрали этот предмет с продажи!'
+  ascending:
+    price:
+      type: TCHAT
+      message: Возрастающая цена
+    date:
+      type: TCHAT
+      message: Возрастающая дата
+  decreasing:
+    date:
+      type: TCHAT
+      message: Убывающая дата
+    price:
+      type: TCHAT
+      message: Убывающая цена
+  price:
+    format:
+      item:
+        type: TCHAT
+        message: '%price%%currency%'
+  status:
+    player:
+      type: TCHAT
+      message: Нажмите, чтобы забрать этот предмет
+    buyer:
+      type: TCHAT
+      message: Нажмите, чтобы купить этот предмет
+  error:
+    buy:
+      error:
+        type: TCHAT
+        message: '&cВы не можете купить этот предмет.'
+      money:
+        type: TCHAT
+        message: '&cУ вас недостаточно денег, чтобы купить это.'
+  broadcast:
+    sell:
+      annonce:
+        type: TCHAT
+        message: '&fИгрок &b%player% &fвыставил на продажу &7%item% &fза &d%price%&o%currency%
+          &fна аукцион!'
+    buy:
+      annonce:
+        type: TCHAT
+        message: '&fИгрок &b%player% &fкупил &7%item% &fза &d%price%&o%currency% &fна
+          аукционе!'
+  world:
+    is:
+      banned:
+        type: TCHAT
+        message: '&cВы не можете использовать Аукцион здесь.'
+  inventory:
+    full:
+      type: TCHAT
+      message: '&cВаш инвентарь полон.'
+  blacklist:
+    information:
+      type: TCHAT
+      message: '&cВы в черном списке, вы не можете использовать Аукцион.'
+    list:
+      type: TCHAT
+      message: '&7Список игроков в черном списке&8: &f%players%'
+    empty:
+      type: TCHAT
+      message: '&cНет игроков в черном списке'
+    add:
+      type: TCHAT
+      message: '&7Вы добавили игрока &f%player% &7в черный список.'
+    remove:
+      type: TCHAT
+      message: '&7Вы удалили игрока &f%player% &7из черного списка.'
+  transaction:
+    empty:
+      purchase:
+        type: TCHAT
+        message: '&cВы не совершали покупок.'
+      sale:
+        type: TCHAT
+        message: '&cВы не совершали продаж.'
+      both:
+        type: TCHAT
+        message: '&cВы не совершали транзакций.'
+    message:
+      list:
+        type: TCHAT
+        messages:
+        - '&8(&bАукцион&8) &fТранзакции &7%type% &8(&a%page%&8/&a%maxPage%&8)'
+        - '%content%'
+        - '&8(&b?&8) &7&oВведите &f&o/ah history %nextPage% %type% &7&oдля перехода
+          на следующую страницу.'
+      show:
+        type: TCHAT
+        messages:
+        - '&8(&bАукцион&8) &fТранзакции &7%type% &fигрока &b%player% &8(&a%page%&8/&a%maxPage%&8)'
+        - '%content%'
+        - '&8(&b?&8) &7&oВведите &f&o/ah transaction %player% %nextPage% %type% &7&oдля
+          перехода на следующую страницу.'
+      content:
+        sale:
+          type: TCHAT
+          message: '&f%seller% продал x&a%amount% &o%item% &fигроку &b%buyer% за &7%price%%currency%
+            &8(&7%date%&8)'
+        purchase:
+          type: TCHAT
+          message: '&f%buyer% купил x&a%amount% &o%item% &fу игрока &b%seller% за
+            &7%price%%currency% &8(&7%date%&8)'
+        you:
+          type: TCHAT
+          message: Вы
+  connect:
+    claim:
+      type: TCHAT
+      message: '&aУ вас есть деньги для получения, выполните &b/ah claim &aдля получения.'
+    transactions:
+      type: TCHAT
+      message: '&aВы продали %item% предмет(ов) во время вашего отсутствия.'
+  claim:
+    money:
+      wait:
+        type: TCHAT
+        message: '&7Подождите несколько секунд...'
+      cooldown:
+        type: TCHAT
+        message: '&cВы должны подождать несколько минут перед повторным выполнением
+          этой команды.'
+      crash:
+        type: TCHAT
+        message: '&7Невозможно получить транзакции в данный момент, пожалуйста, свяжитесь
+          с администратором.'
+      error:
+        type: TCHAT
+        message: '&cУ вас нет ожидающих транзакций.'
+      success:
+        type: TCHAT
+        message: '&aВы успешно получили свои деньги.'
+  cooldown:
+    message:
+      type: ACTION
+      message: ' &cВы должны подождать &f%cooldown% &cперед выполнением этого действия.'
+  purge:
+    start:
+      type: TCHAT
+      message: '&aНачало очистки. &8(&7Подождите несколько секунд&8)'
+    end:
+      type: TCHAT
+      message: '&aОчистка транзакций завершена.'
+  click:
+    cooldown:
+      type: ACTION
+      message: '&cВы должны подождать перед выполнением этого действия.'
+  force:
+    open:
+      type: TCHAT
+      message: '&aВы открыли Аукцион для игрока &f%player%&a.'
+  priority:
+    type: TCHAT
+    message: Приоритет отсутствует
+  economy:
+    not:
+      found:
+        type: TCHAT
+        message: '&cНевозможно найти экономику с именем &f%name%&c.'
+  dupe:
+    info:
+      type: TCHAT
+      message: '&aИгрок &f%player% &aвыставил на продажу и удалил 3 предмета за менее
+        чем 60 секунд!'
+    infodiscord:
+      type: TCHAT
+      message: Игрок **%player%** выставил на продажу и удалил 3 предмета за менее
+        чем 60 секунд!

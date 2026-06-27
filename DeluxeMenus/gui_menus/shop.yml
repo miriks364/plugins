@@ -1,0 +1,812 @@
+#  A DeluxeMenus advanced configuration guide
+#=========================================================
+menu_title: '&0Магазин'
+open_command:
+  - shop
+  - ырщз
+  - шоп
+  - донатшоп
+  - donat
+  - donatshop
+  - donateshop
+size: 54
+register_command: true
+items:
+  10item:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 10
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d49 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 49'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% totem_of_undying 1'
+      - '[console] acubelets:points remove %player_name% 49'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Шлем Апокалипсиса:
+    material: NETHERITE_HELMET
+    slots:
+    - 11
+    display_name: '&4Шлем Апокалипсиса'
+    enchantments:
+    - WATER_WORKER;1
+    - PROTECTION_EXPLOSIONS;5
+    - PROTECTION_FIRE;5
+    - MENDING;1
+    - PROTECTION_PROJECTILE;5
+    - PROTECTION_ENVIRONMENTAL;5
+    - OXYGEN;3
+    - DURABILITY;5
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d499 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 499'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% netherite_helmet 1 name:&4Шлем_Апокалипсиса aqua_affinity:1 blast_protection:5 fire_protection:5 mending:1 projectile_protection:5 protection:5 respiration:3 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 499'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Bᴏздуx Уᴘᴀгᴀʜᴀ:
+    material: WHITE_DYE
+    slots:
+    - 12
+    display_name: '&x&0&0&7&2&9&FB&x&0&0&7&7&A&6ᴏ&x&0&0&7&D&A&Eз&x&0&0&8&2&B&5д&x&0&0&8&7&B&Cу&x&0&0&8&C&C&3x
+      &x&0&0&9&7&D&2У&x&0&0&9&1&C&Aᴘ&x&0&0&8&B&C&1ᴀ&x&0&0&8&5&B&9г&x&0&0&7&E&B&0ᴀ&x&0&0&7&8&A&8ʜ&x&0&0&7&2&9&Fᴀ'
+    lore:
+    - '&f'
+    - '&f &x&0&0&9&7&D&2● &fПᴘи иᴄпᴏльзᴏʙᴀʜии ʙᴏздʏxᴀ ʏᴘᴀгᴀʜᴀ'
+    - '&f &x&0&0&9&7&D&2● &fBᴀᴄ пᴏдᴋиʜᴇт ʜᴀ &x&0&0&9&7&D&210&f блᴏᴋᴏʙ ʙʙᴇᴘx'
+    - '&f'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] ei give %player_name% воздух_урагана'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Дыᴍᴏʙᴀя шᴀшᴋᴀ:
+    material: SUGAR
+    slots:
+    - 13
+    display_name: '&x&7&2&7&2&7&2Д&x&8&1&8&1&8&1ы&x&9&0&9&0&9&0ᴍ&x&A&0&A&0&A&0ᴏ&x&A&F&A&F&A&Fʙ&x&B&E&B&E&B&Eᴀ&x&C&D&C&D&C&Dя
+      &x&A&F&A&F&A&Fш&x&A&0&A&0&A&0ᴀ&x&9&0&9&0&9&0ш&x&8&1&8&1&8&1ᴋ&x&7&2&7&2&7&2ᴀ'
+    lore:
+    - '&f'
+    - '&f &d● &fПᴘи иᴄпᴏльзᴏʙᴀʜии дыᴍᴏʙᴏй шᴀшᴋи'
+    - '&f &d● &fBᴄᴇ игᴘᴏᴋи ʙ ᴘᴀдиʏᴄᴇ &x&C&D&C&D&C&D8-ᴍи&f блᴏᴋᴏʙ пᴏлʏчᴀт'
+    - '&f &d● &fЭȹȹᴇᴋт ʜᴇʙидиᴍᴏᴄти и ʙᴏᴋᴘʏг бʏдᴇт ᴄȹᴇᴘᴀ из дыᴍᴀ'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] ei give %player_name% дымовая_шашка'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  ✺ Царь-Бомба:
+    material: TNT
+    slots:
+    - 14
+    display_name: '&d✺ &x&F&A&F&F&0&0Ц&x&F&B&F&9&1&Bа&x&F&C&F&4&3&6р&x&F&D&E&E&5&1ь&x&F&E&E&9&6&C-&x&F&F&E&3&8&7Б&x&F&F&D&6&6&5о&x&F&F&C&A&4&4м&x&F&F&B&D&2&2б&x&F&F&B&0&0&0а'
+    lore:
+    - '&fИнтервал: &d8 сек.'
+    - '&fРадиуc: &d25'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d89 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 89'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] nntnts give Car_bomba 1 %player_name%'
+      - '[console] acubelets:points remove %player_name% 89'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    model_data: 1
+  ✺ Орешник:
+    material: TNT
+    slots:
+    - 15
+    display_name: '&d✺ &x&4&6&B&1&6&BО&x&6&4&C&6&5&9р&x&8&2&D&A&4&7е&x&A&0&E&F&3&5ш&x&9&9&E&7&4&1н&x&9&3&E&0&4&Cи&x&8&C&D&8&5&8к'
+    lore:
+    - '&fИнтервал: &d8 сек.'
+    - '&fРадиуc: &d25'
+    - '&fВзрывает блоки обсидиана'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] nntnts give oreshnik 1 %player_name%'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    model_data: 1
+  ✺ Подводный динамит:
+    material: TNT
+    slots:
+    - 16
+    display_name: '&d✺ &x&D&0&F&4&F&FП&x&C&9&E&9&F&8о&x&C&2&D&E&F&0д&x&B&B&D&3&E&9в&x&B&4&C&8&E&2о&x&A&C&B&D&D&Aд&x&A&5&B&2&D&3н&x&9&E&A&7&C&Bы&x&9&7&9&C&C&4й
+      &x&9&5&B&3&D&3д&x&9&3&B&E&D&Aи&x&9&2&C&A&E&2н&x&9&1&D&5&E&9а&x&9&0&E&0&F&0м&x&8&E&E&C&F&8и&x&8&D&F&7&F&Fт'
+    lore:
+    - '&fИнтервал: &d8 сек.'
+    - '&fВзрывает блоки воды'
+    - '&fРадиуc: &d10'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] nntnts give water_tnt 1 %player_name%'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    model_data: 1
+  Кирка Апокалипсиса:
+    material: NETHERITE_PICKAXE
+    slots:
+    - 19
+    display_name: '&4Кирка Апокалипсиса'
+    lore:
+    - '&7Магнитизм I'
+    - '&7Автоплавка I'
+    - '&7Опытный III'
+    - '&7Бур I'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d899 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 899'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] aegive %player_name% netherite_pickaxe 1 name:&4Кирка_Апокалипсиса magnitizm:1 trench:1 avtoplavka:1 experience:3 efficiency:10 fortune:5 mending:1 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 899'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DIG_SPEED;10
+    - LOOT_BONUS_BLOCKS;5
+    - MENDING;1
+    - DURABILITY;5
+  Нагрудник Апокалипсиса:
+    material: NETHERITE_CHESTPLATE
+    slots:
+    - 20
+    display_name: '&4Нагрудник Апокалипсиса'
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d349 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 349'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% netherite_chestplate 1 name:&4Нагрудник_Апокалипсиса blast_protection:5 fire_protection:5 mending:1 projectile_protection:5 protection:5 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 349'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - PROTECTION_EXPLOSIONS;5
+    - PROTECTION_FIRE;5
+    - MENDING;1
+    - PROTECTION_PROJECTILE;5
+    - PROTECTION_ENVIRONMENTAL;5
+    - DURABILITY;5
+  Меч Апокалипсиса:
+    material: NETHERITE_SWORD
+    slots:
+    - 21
+    display_name: '&4Меч Апокалипсиса'
+    lore:
+    - '&7Критический II'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d699 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 699'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] aegive %player_name% netherite_sword 1 name:&4Меч_Апокалипсиса critical:2 bane_of_arthropods:7 fire_aspect:2 looting:5 mending:1 sharpness:7 smite:7 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 699'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DAMAGE_ARTHROPODS;7
+    - FIRE_ASPECT;2
+    - LOOT_BONUS_MOBS;5
+    - MENDING;1
+    - DAMAGE_ALL;7
+    - DAMAGE_UNDEAD;7
+    - DURABILITY;5
+  Иллюᴍиʜᴀтᴏᴘ:
+    material: NETHER_STAR
+    slots:
+    - 22
+    display_name: '&x&F&F&C&9&C&9И&x&F&4&C&1&C&1л&x&E&A&B&8&B&8л&x&D&F&B&0&B&0ю&x&D&5&A&7&A&7ᴍ&x&C&A&9&F&9&Fи&x&D&5&A&7&A&7ʜ&x&D&F&B&0&B&0ᴀ&x&E&A&B&8&B&8т&x&F&4&C&1&C&1ᴏ&x&F&F&C&9&C&9ᴘ'
+    lore:
+    - '&f'
+    - '&f &x&C&A&9&F&9&F● &fПᴘи иᴄпᴏльзᴏʙᴀʜии иллюᴍиʜᴀтᴏᴘᴀ'
+    - '&f &x&C&A&9&F&9&F● &fBᴄᴇ игᴘᴏᴋи ʙ ᴘᴀдиʏᴄᴇ &x&C&A&9&F&9&F10&f блᴏᴋᴏʙ пᴏлʏчᴀт'
+    - '&f &x&C&A&9&F&9&F● &fЭȹȹᴇᴋт ᴄʙᴇчᴇʜия ʜᴀ &x&C&A&9&F&9&F15&f ᴄᴇᴋʏʜд'
+    - '&f'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] ei give %player_name% иллюминатор'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  23item:
+    material: FIREWORK_ROCKET
+    slots:
+    - 23
+    amount: 64
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d69 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 69'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% firework_rocket 64'
+      - '[console] acubelets:points remove %player_name% 69'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  24item:
+    material: ELYTRA
+    slots:
+    - 24
+    enchantments:
+    - MENDING;1
+    - DURABILITY;5
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d249 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 249'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% elytra 1 mending:1 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 249'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Авто-Ферма 1 уровня:
+    material: BROWN_MUSHROOM_BLOCK
+    slots:
+    - 25
+    display_name: '&eАвто-Ферма &d1 уровня'
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d1249 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 1249'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] epicfarming:efa givefarmitem %player_name% 1'
+      - '[console] acubelets:points remove %player_name% 1249'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Улучшенное зелье скорости:
+    material: POTION
+    slots:
+    - 28
+    display_name: '&bУлучшенное зелье скорости'
+    rgb: 27, 183, 255
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d49 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 49'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] txpotionupgrade give speed %player_name% 1'
+      - '[console] acubelets:points remove %player_name% 49'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Поножи Апокалипсиса:
+    material: NETHERITE_LEGGINGS
+    slots:
+    - 29
+    display_name: '&4Поножи Апокалипсиса'
+    enchantments:
+    - PROTECTION_EXPLOSIONS;5
+    - PROTECTION_FIRE;5
+    - MENDING;1
+    - PROTECTION_PROJECTILE;5
+    - PROTECTION_ENVIRONMENTAL;5
+    - DURABILITY;5
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d349 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 349'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% netherite_leggings 1 name:&4Поножи_Апокалипсиса blast_protection:5 fire_protection:5 mending:1 projectile_protection:5 protection:5 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 349'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Талисман Броненостца:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 30
+    display_name: '&c&nТалисман Броненостца'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+3 Брони'
+    - ' &d| &x&F&6&9&F&F&F+2 Силы'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d249 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 249'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give bronenostsa %player_name%'
+      - '[console] acubelets:points remove %player_name% 249'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  Талисман Жизни I:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 31
+    display_name: '&c&nТалисман Жизни I'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+3 сердца'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d89 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 89'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give jisni1 %player_name%'
+      - '[console] acubelets:points remove %player_name% 89'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  Талисман Жизни II:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 32
+    display_name: '&c&nТалисман Жизни II'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+5 сердец'
+    - ' &d| &x&F&6&9&F&F&F-2 скорости'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give jisni2 %player_name%'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  33item:
+    material: ENCHANTED_GOLDEN_APPLE
+    slots:
+    - 33
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d89 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 89'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% enchanted_golden_apple 1'
+      - '[console] acubelets:points remove %player_name% 89'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  34item:
+    material: GOLDEN_APPLE
+    slots:
+    - 34
+    amount: 16
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d89 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 89'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% golden_apple 16'
+      - '[console] acubelets:points remove %player_name% 89'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Улучшенное зелье силы:
+    material: POTION
+    slots:
+    - 37
+    display_name: '&4Улучшенное зелье силы'
+    rgb: 255, 0, 0
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d49 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 49'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] txpotionupgrade give strength %player_name% 1'
+      - '[console] acubelets:points remove %player_name% 49'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Ботинки Апокалипсиса:
+    material: NETHERITE_BOOTS
+    slots:
+    - 38
+    display_name: '&4Ботинки Апокалипсиса'
+    enchantments:
+    - PROTECTION_EXPLOSIONS;5
+    - DEPTH_STRIDER;3
+    - PROTECTION_FALL;5
+    - PROTECTION_FIRE;5
+    - MENDING;1
+    - PROTECTION_PROJECTILE;5
+    - PROTECTION_ENVIRONMENTAL;5
+    - DURABILITY;5
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d499 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 499'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% netherite_boots 1 name:&4Ботинки_Апокалипсиса blast_protection:5 depth_strider:3 feather_falling:5 fire_protection:5 mending:1 projectile_protection:5 protection:5 unbreaking:5'
+      - '[console] acubelets:points remove %player_name% 499'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  Талисман Апокалипсиса:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 39
+    display_name: '&c&nТалисман Апокалипсиса'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+3 Брони'
+    - ' &d| &x&F&6&9&F&F&F+3 Силы'
+    - ' &d| &x&F&6&9&F&F&F+2 Скорости'
+    - ' &d| &x&F&6&9&F&F&F-3 Сердца'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d399 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 399'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give apokalipsisa %player_name%'
+      - '[console] acubelets:points remove %player_name% 399'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  Талисман Силы I:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 40
+    display_name: '&c&nТалисман Силы I'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+3 силы'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d89 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 89'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give sili1 %player_name%'
+      - '[console] acubelets:points remove %player_name% 89'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  Талисман Силы II:
+    material: TOTEM_OF_UNDYING
+    slots:
+    - 41
+    display_name: '&c&nТалисман Силы II'
+    lore:
+    - ''
+    - ' &fЕсли держать в &x&6&5&3&0&6&Bвторостепенной руке '
+    - ''
+    - ' &fВы получаете:'
+    - ' &d| &x&F&6&9&F&F&F+5 силы'
+    - ' &d| &x&F&6&9&F&F&F-3 сердца'
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d129 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 129'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] talisman give sili2 %player_name%'
+      - '[console] acubelets:points remove %player_name% 129'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+    enchantments:
+    - DURABILITY;1
+    hide_enchantments: true
+    hide_attributes: true
+  42item:
+    material: CHORUS_FRUIT
+    slots:
+    - 42
+    amount: 64
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d49 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 49'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% CHORUS_FRUIT 64'
+      - '[console] acubelets:points remove %player_name% 49'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  43item:
+    material: ENDER_PEARL
+    slots:
+    - 43
+    amount: 16
+    lore:
+    - ''
+    - '&#F38513▶ ЛКМ: &fЧтобы приобрести предмет за &d49 коинов'
+    - ''
+    left_click_requirement:
+      requirements:
+        kit_check:
+          type: javascript
+          expression: '%acubelets_points% >= 49'
+          deny_commands:
+          - "[message]&4▶ &fУ вас &4недостаточно коинов &fдля покупки!"
+          - "[sound] ENTITY_WANDERING_TRADER_NO"
+    left_click_commands:
+      - '[console] essentials:give %player_name% ENDER_PEARL 16'
+      - '[console] acubelets:points remove %player_name% 49'
+      - '[sound] ENTITY_WANDERING_TRADER_YES'
+      - '[refresh]'
+  'back':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRiZDhlYzQ2MTkyYTk1NWM2YmQ2NTFhYjRkODZmOTg2N2U0ZDRiZDk5YWYyMWNhOTJlYzlkMjZmODZkYTkxIn19fQ==
+    slot: 45
+    display_name: '&fВернуться назад'
+    left_click_commands:
+      - '[openguimenu] menu'   
+  'qwe':
+    material: purple_stained_glass_pane
+    display_name: ' '  
+    slots: 
+    - 0
+    - 1
+    - 9
+    - 7
+    - 8
+    - 17
+    - 36
+    - 44
+    - 46
+    - 52
+    - 53
+    amount: 1
+    hide_attributes: true
+  'qwe1':
+    material: magenta_stained_glass_pane
+    display_name: ' '  
+    slots: 
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 18
+    - 26
+    - 27
+    - 35
+    - 47
+    - 48
+    - 49
+    - 50
+    - 51
+    amount: 1
+    hide_attributes: true

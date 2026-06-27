@@ -1,0 +1,12 @@
+locations:
+  '1':
+    world: spawn
+    x: 0
+    y: 52
+    z: -5
+    rotation: SOUTH
+    blockHeight: 0.9900000000000032
+    permanentBlockHeight: 2.1299999999999977
+    idleEffect:
+      type: NONE
+      particle: FLAME

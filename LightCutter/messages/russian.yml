@@ -1,0 +1,46 @@
+woodcutter-messages:
+  world-messages:
+    earn: "&c ⛃ &fЗачислено &a%amount% за %block%"
+  region-messages:
+    earn: "&c ⛃ &fЗачислено &a%amount%"
+    remained: "&c ⛃ &fОсталось сломать %number% раз"
+
+logs-names:
+  oak_log: "&cДуб"
+  spruce_log: "&cЕль"
+  birch_log: "&cБерёза"
+  jungle_log: "&cТропический дуб"
+  acacia_log: "&cАкация"
+  dark_log: "&cТёмный дуб"
+
+notification-messages:
+  reload-config: "&aКонфигурация успешно перезагружена"
+  modes:
+    not-survival: "&cВключите режим выживания для зачисления заработка" # установите "" для отключения уведомления
+    is-flying: "&cВыключите полёт для зачисления заработка" # установите "" для отключения уведомления
+    is-invisible: "&cВыключите невидимость для зачисления заработка" # установите "" для отключения уведомления
+  region:
+    info: "\n &fИмя: &e%name% \n &fСтоимость: &e%earn% \n &fНужно сломать: &e%break% &fблоков \n &fЗадержка: &e%cooldown%\n "
+    added: "&fРегион &e%name% &fуспешно &aдобавлен"
+    removed: "&fРегион &e%name% &fуспешно &cудален"
+    exists: "&fРегион &e%name% &fуже &cсуществует"
+    not-exists: "&fРегион &e%name% &fне &cсуществует"
+    cooldown: "&fВы не можете ломать блоки %value% секунд"
+  changed:
+    earn: "&aСтоимость у %name% изменена на %value%"
+    drop: "&aДроп дерева установлен на %value%"
+    cooldown: "&aЗадержка у региона %name% изменена на %value%"
+    particle:
+      status: "&aЭффекты %value%"
+      count: "&aКоличество эффекта изменено на %value%"
+    sound:
+      status: "&aЗвук %value%"
+      volume: "&aГромкость звука изменена на %value%"
+    animation:
+      status: "&aДля анимации установлено значение %value%"
+      type: "&aТип анимации изменено на %value%"
+    regeneration:
+      status: "&aДля регенерации установлено значение %value%"
+      time: "&aВремя регенерации изменено на %value%"
+    need-break: "&aДля региона &e%name% установлено количество %value%"
+    messages-type: "&aThe type of message output has been changed to %value%"

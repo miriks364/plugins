@@ -1,0 +1,193 @@
+quests:
+  '1':
+    type: kill-mob
+    variable: ghast
+    name: Верни мне мой 2007
+    required-progress: 32
+    points: 100
+    item:
+      material: ghast_tear
+      name: '&6&m|= &r&f Верни мне мой 2007 &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fУбей &632 гаста'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                             =|'
+  '2':
+    type: consume
+    variable: golden_apple
+    name: Мажор
+    required-progress: 64
+    points: 100
+    item:
+      material: golden_apple
+      name: '&6&m|=            &r&f Мажор &6&m            =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСъешь &664 золотых яблока'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                                 =|'
+  '3':
+    type: craft
+    variable: anvil
+    name: Тяжесть - это надежно
+    required-progress: 128
+    points: 300
+    item:
+      material: anvil
+      name: '&6&m|= &r&f Тяжесть - это надежно &6&m =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСкрафти &6128 наковальни'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a300&f опыта'
+      - ''
+      - '&6&m|=                                  =|'
+  '4':
+    type: enchant-anvil
+    variable: none
+    name: Кузнец-колдун
+    required-progress: 32
+    points: 100
+    item:
+      material: anvil
+      name: '&6&m|=     &r&f Кузнец-колдун &6&m     =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fЗачаруй предметы в'
+      - '  &fнаковальне &632 раза'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                               =|'
+  '5':
+    type: craft
+    variable: enchanting_table
+    name: Книжный червь
+    required-progress: 1
+    points: 50
+    item:
+      material: enchanting_table
+      name: '&6&m|=       &r&f Книжный червь &6&m       =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСкрафти &6стол зачарования'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+      - ''
+      - '&6&m|=                                   =|'
+  '6':
+    type: consume
+    variable: bread
+    name: Углеводный удар
+    required-progress: 64
+    points: 50
+    item:
+      material: bread
+      name: '&6&m|=   &r&f Углеводный удар &6&m   =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСъешь &664 хлеба'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a50&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '7':
+    type: harvest-crops
+    variable: none
+    name: Колхозник года
+    required-progress: 500
+    points: 100
+    item:
+      material: golden_hoe
+      name: '&6&m|=    &r&f Колхозник года &6&m    =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fСобери &6500 е. урожая'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a100&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '8':
+    type: shear
+    variable: none
+    name: Лысый из Brazzers
+    required-progress: 50
+    points: 70
+    item:
+      material: shears
+      name: '&6&m|=  &r&f Лысый из Brazzers &6&m  =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПострigi &650 овец'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a70&f опыта'
+      - ''
+      - '&6&m|=                               =|'
+  '9':
+    type: breed
+    variable: none
+    name: Сутенёр
+    required-progress: 256
+    points: 150
+    item:
+      material: wheat
+      name: '&6&m|=         &r&f Сутенёр &6&m         =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fРазведи мобов &6256 раз'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%total_progress%&7 ⁃ &a%required_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a150&f опыта'
+      - ''
+      - '&6&m|=                              =|'
+  '10':
+    type: playtime
+    variable: none
+    name: Додик
+    required-progress: 86400
+    points: 300
+    item:
+      material: clock
+      name: '&6&m|=              &r&f Додик &6&m              =|'
+      lore:
+      - ''
+      - '  &fЧтобы пройти задание'
+      - '  &fПроведи на сервере &624 часа'
+      - ''
+      - '  &e⌚ &fПрогресс&8【&e%percentage_progress%&8】'
+      - ''
+      - '  &6&l⭐&r &fНаграда: &a300&f опыта'
+      - ''
+      - '&6&m|=                                      =|'
+actions-version: 2

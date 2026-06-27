@@ -1,0 +1,192 @@
+menu_title: '&0Основное меню'
+open_command: menu
+register_command: true
+size: 53
+items:
+  'teleports':
+    material: basehead-=eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGJlNjIyNmQ2MWVjY2NkYjU3MzJiNmY3MTU2MGQ2NDAxZDJjYTBlZmY4ZTFhYWZiYmUzY2I3M2ZiNWE5ZiJ9fX0=
+    slot: 32
+    display_name: '&6Телепорты'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fТелепорты которые присутствуют на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] warps'
+    right_click_commands:
+    - '[openguimenu] warps'
+    
+  'kits':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNkM2M0NWQ3YjgzODRlOGExOTYzZTRkYTBhZTZiMmRhZWIyYTNlOTdhYzdhMjhmOWViM2QzOTU5NzI1Nzk5ZiJ9fX0=
+    slot: 30
+    display_name: '&6Наборы'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете забрать'
+    - '&fИли же просмотреть содержимое Вашего набора'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[player] kit'
+    right_click_commands:
+    - '[player] kit'
+    
+  'donate_shop':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDFkYmQ5ODM1ZmNiYzA1YzM4OGI3NmM2NjViMTdjMjYxNTQ0YjI3MjczY2YxMzVhNDM1Yzg0YzI1OTYzIn19fQ==
+    slot: 31
+    display_name: '&6 Донат магазин'
+    lore:
+    - ''
+    - '&fПриобрети уникальные привилегии и вещи'
+    - '&fЧтобы выделиться среди других игроков'
+    - ''
+    - '&c⚠ &lВНИМАНИЕ &c⚠'
+    - '&fВсе покупки не возвращаются'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] shop'
+    - '[close]'
+    right_click_commands:
+    - '[openguimenu] shop'
+    - '[close]'
+    
+  'merchants':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjYxYzQwZjhkYTQwOWVlZjQ0MzJjZTEwNjNmNTAwNTIwMTcwNzUwMzhjZjNhOWE2NTQ4NWVhNjIxYzU0OWY0MCJ9fX0=
+    slot: 24
+    display_name: '&6Торговцы'
+    lore:
+    - ''
+    - '&fТолько здесь вы сможете купить'
+    - '&fСамые крутые ресурсы которые существуют на сервере'
+    - ''
+    - '&e● &eНажми, чтобы переместиться'
+    left_click_commands:
+    - '[player] warp shop'
+    - '[close]'
+    right_click_commands:
+    - '[player] warp shop'
+    - '[close]'
+    
+  'rtp':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmE0YmRiNjYwZDkzNGIzZDhiZTU5OTM3OTBmMjZlZTgwNWRjYWE2NTMzNjY3MWNmZGJhN2Y2ZmUzNzc3NTE3OSJ9fX0=
+    slot: 23
+    display_name: '&6РТП'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете выбрать'
+    - '&fНужный Вам тип рандомной телепортации.'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] rtp'
+    right_click_commands:
+    - '[openguimenu] rtp'
+    
+  'info':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWYzM2U3YmIxMjU2YTEyYjVjODhlNzA1ZjIxMjc0ZmQ4NjE4YmJkZTkzYzBkZDNlMjJkOWRiY2YwYjNhMTJiMyJ9fX0=
+    slot: 22
+    display_name: '&6Информация'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете увидеть'
+    - '&fОтветы на самые часто задаваемые вопросы,'
+    - '&fЛибо же увидеть другую интересующую Вас информацию'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] info'
+    right_click_commands:
+    - '[openguimenu] info'
+    
+  'clans':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzA5NzQxZmNhMTA5YzRjYjBiNWVmYWEwNjM0NjE2NTAzMDUxYTE5OWUxZDQ0ZTRlMTE0OWVkZTBiZGM0OWM4YSJ9fX0=
+    slot: 21
+    display_name: '&6Кланы'
+    lore:
+    - ''
+    - '&fНажав на данную иконку Вам выведуться в чат'
+    - '&fГлавные команды которые для использования кланов'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[player] clan'
+    - '[close] '
+    right_click_commands:
+    - '[player] clan'
+    - '[close] '
+    
+  'jobs':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzkxODZiY2M2NzIwNzBmOWQ1N2MxZjJlYzFlYjk4ZWFmZTM5M2U5NGRkMjFlZWE0ZWM4ODdhN2RlMjk1ZjFjMCJ9fX0=
+    slot: 20
+    hide_attributes: true
+    display_name: '&6Работы'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете увидеть'
+    - '&fВсе доступные работы на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] jobs_menu_page_1'
+    right_click_commands:
+    - '[openguimenu] jobs_menu_page_1'
+    
+  'fill_frame':
+    material: gray_stained_glass_pane
+    data: 15
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 50
+    - 48
+    - 51
+    - 45
+    - 46
+    - 52
+    - 53
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 49
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'

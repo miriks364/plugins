@@ -1,0 +1,16 @@
+location: spawn:7.5:54.5:-25.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&eДобро пожаловать на сервер &e&lMine&d&lVive
+    height: 0.3
+  - content: '&bСпасибо за игру на сервере!'
+    height: 0.3
+  - content: '&bТелеграм канал &6&l&nt.me/MineVibe_ch'
+    height: 0.3
+  actions: {}

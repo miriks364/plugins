@@ -1,0 +1,88 @@
+name: §e§l[✧] Талисман Путешественника
+lore:
+- §9
+- '§7Когда во второстепенной руке:'
+- §9+1 Урон
+- §9+1 Везение
+- §9+1 Максимальное здоровье
+- §9+1 Твёрдость брони
+- §9+1 Броня
+material: TOTEM_OF_UNDYING
+glow: false
+disableStack: false
+keepItemOnDeath: false
+canBeUsedOnlyByTheOwner: false
+cancelEventIfNotOwner: false
+onlyOwnerBlackListedActivators: []
+storeItemInfo: false
+unbreakable: false
+usage: 0
+usageLimit: -1
+cancelEventIfNoPerm: false
+disabledWorlds: []
+recognitions: []
+config_5: true
+config_update: false
+dropFeatures:
+  glowDrop: false
+  glowDropColor: WHITE
+  displayNameDrop: false
+hiders:
+  hideEnchantments: true
+  hideUnbreakable: false
+  hideAttributes: true
+  hidePotionEffects: false
+  hideUsage: false
+  hideDestroys: false
+  hidePlacedOn: false
+enchantments:
+  enchantment0:
+    enchantment: feather_falling
+    level: 6
+giveFirstJoinFeatures:
+  giveFirstJoin: false
+  giveFirstJoinAmount: 1
+  giveFirstJoinSlot: 0
+restrictions: {}
+variables: {}
+activators: {}
+displayConditions:
+  playerConditions:
+    ifIsOnTheBlock:
+      blocks: []
+  worldConditions: {}
+  itemConditions: {}
+  placeholdersConditions: {}
+  enableFeature: false
+attributes:
+  attribute4:
+    attribute: GENERIC_LUCK
+    operation: ADD_NUMBER
+    amount: 1.0
+    slot: OFF_HAND
+    uuid: 170e689b-e6af-4513-b2ae-2a244d4a9e9b
+  attribute1:
+    attribute: GENERIC_ARMOR_TOUGHNESS
+    operation: ADD_NUMBER
+    amount: 1.0
+    slot: OFF_HAND
+    uuid: a2f286d6-fe0d-4627-8c38-07b8c3b4a594
+  attribute0:
+    attribute: GENERIC_ATTACK_DAMAGE
+    operation: ADD_NUMBER
+    amount: 2.0
+    slot: OFF_HAND
+    uuid: ebc6f410-36f8-457b-a85f-48187624dd92
+  attribute3:
+    attribute: GENERIC_MAX_HEALTH
+    operation: ADD_NUMBER
+    amount: 1.0
+    slot: OFF_HAND
+    uuid: ca4155bb-3a36-4625-9563-da48a755917a
+  attribute2:
+    attribute: GENERIC_ARMOR
+    operation: ADD_NUMBER
+    amount: 1.0
+    slot: OFF_HAND
+    uuid: f8e5c532-6fab-464b-8f2c-6248a02f0801
+config_5_98: true

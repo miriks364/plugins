@@ -1,0 +1,44 @@
+Sounds:
+  Delay: entity_tnt_primed
+  Enabled: true
+  ProtocolLibSound: false
+  Success: ENTITY_PLAYER_LEVELUP
+Titles:
+  Enabled: true
+  NoDelay:
+    Title: '&6Телепортация...'
+    Subtitle: '&8пожалуйтса подождите'
+    SendMessage: true
+  Teleport:
+    Title: '&6Вы телепортированы!'
+    Subtitle: '&fx=%x% y=%y% z=%z%'
+    SendMessage: false
+  Delay:
+    Title: ''
+    Subtitle: '&fТелепортация через %time% секунд...'
+    SendMessage: true
+  Cancelled:
+    Title: '&cВы двинулись...'
+    Subtitle: '&cТелепортация отменена!'
+    SendMessage: true
+  Loading:
+    Title: ''
+    Subtitle: '&7загрузка чанков... пожалуйста подождите'
+    SendMessage: true
+  Failed:
+    Title: ''
+    Subtitle: '&cОшибка! Нет доступных мест для телепортации'
+    SendMessage: true
+Particles:
+  Enabled: true
+  Type:
+  - EXPLOSION_NORMAL
+  - CRIT
+  Shape: EXPLODE
+Invincible:
+  Enabled: true
+  Seconds: 5
+Potions:
+  Enabled: true
+  Types:
+  - Invisibility:60:1

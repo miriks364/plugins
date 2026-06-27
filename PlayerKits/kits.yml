@@ -1,0 +1,1841 @@
+# 
+# 14MKaflddBpBaRhRkFoiKDgollAQxJBeOKNa2D1uvzosKAkfiIMs2I9ZhN
+
+Kits:
+  start:
+    Items:
+      '1':
+        id: WOODEN_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DURABILITY;1
+        unbreakable: 'false'
+      '2':
+        id: WOODEN_AXE
+        amount: '1'
+        durability: '0'
+      '3':
+        id: SHIELD
+        amount: '1'
+        durability: '0'
+      '4':
+        id: APPLE
+        amount: '12'
+        durability: '0'
+      '5':
+        id: BREAD
+        amount: '8'
+        durability: '0'
+      '6':
+        id: FURNACE
+        amount: '1'
+        durability: '0'
+      '7':
+        id: ENDER_CHEST
+        amount: '1'
+        durability: '0'
+      '8':
+        id: CHEST
+        amount: '1'
+        durability: '0'
+      '9':
+        id: STONE_BRICKS
+        amount: '32'
+        durability: '0'
+      '10':
+        id: GLASS
+        amount: '16'
+        durability: '0'
+      '11':
+        id: OAK_LOG
+        amount: '4'
+        durability: '0'
+      '12':
+        id: BIRCH_SIGN
+        amount: '6'
+        durability: '0'
+      '13':
+        id: WHEAT_SEEDS
+        amount: '6'
+        durability: '0'
+      '14':
+        color: 8439583
+        id: LEATHER_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        - DURABILITY;1
+        unbreakable: 'false'
+      '15':
+        color: 8439583
+        id: LEATHER_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        - DURABILITY;1
+        unbreakable: 'false'
+      '16':
+        color: 8439583
+        id: LEATHER_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;1
+        - DURABILITY;1
+        unbreakable: 'false'
+      '17':
+        color: 8439583
+        id: LEATHER_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DURABILITY;1
+        unbreakable: 'false'
+    slot: 18
+    display_item: WOODEN_SWORD
+    display_name: '&aНабор &6&lSTART'
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a1 &fчас'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 3600
+    permission: playerkits.kit.start
+    noPermissionsItem:
+      display_item: BARRIER
+      display_name: '&aНабор &6&lSTART'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+    auto_armor: true
+    first_join: true
+  lite:
+    Items:
+      '1':
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - DAMAGE_ALL;3
+        unbreakable: 'false'
+      '2':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_DAMAGE;2
+        - DURABILITY;1
+        unbreakable: 'false'
+      '3':
+        id: COOKED_BEEF
+        amount: '32'
+        durability: '0'
+      '4':
+        id: GOLDEN_APPLE
+        amount: '8'
+        durability: '0'
+      '5':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+      '6':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+      '7':
+        id: IRON_HOE
+        amount: '1'
+        durability: '0'
+      '8':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '9':
+        id: ENDER_CHEST
+        amount: '4'
+        durability: '0'
+      '10':
+        id: IRON_INGOT
+        amount: '32'
+        durability: '0'
+      '11':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '12':
+        id: OAK_LOG
+        amount: '64'
+        durability: '0'
+      '13':
+        id: SPRUCE_LOG
+        amount: '64'
+        durability: '0'
+      '14':
+        id: BIRCH_LOG
+        amount: '64'
+        durability: '0'
+      '15':
+        id: GLASS
+        amount: '64'
+        durability: '0'
+      '16':
+        id: GLASS
+        amount: '64'
+        durability: '0'
+      '17':
+        id: STONE_BRICKS
+        amount: '64'
+        durability: '0'
+      '18':
+        id: STONE_BRICKS
+        amount: '64'
+        durability: '0'
+      '19':
+        id: IRON_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '20':
+        id: IRON_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '21':
+        id: IRON_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '22':
+        id: IRON_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '23':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 19
+    display_item: IRON_CHESTPLATE
+    display_name: '&aНабор &x&f&f&f&f&0&0&lLITE&f'
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a6 &fчасов'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 21600
+    permission: playerkits.kit.lite
+    noPermissionsItem:
+      display_item: IRON_CHESTPLATE
+      display_name: '&aНабор &x&f&f&f&f&0&0&lLITE&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: false
+    display_item_glowing: false
+    auto_armor: true
+  warrior:
+    Items:
+      '1':
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - DAMAGE_ALL;4
+        - SWEEPING_EDGE;1
+        - DURABILITY;1
+        unbreakable: 'false'
+      '2':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - ARROW_DAMAGE;3
+        - DURABILITY;2
+        unbreakable: 'false'
+      '3':
+        id: GOLDEN_APPLE
+        amount: '6'
+        durability: '0'
+      '4':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '5':
+        id: IRON_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '6':
+        id: IRON_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '7':
+        id: IRON_HOE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        - DURABILITY;2
+        unbreakable: 'false'
+      '8':
+        id: COOKED_COD
+        amount: '32'
+        durability: '0'
+      '9':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '10':
+        id: ARROW
+        amount: '32'
+        durability: '0'
+      '11':
+        id: ENDER_CHEST
+        amount: '8'
+        durability: '0'
+      '12':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '13':
+        id: TNT
+        amount: '32'
+        durability: '0'
+      '14':
+        id: IRON_INGOT
+        amount: '64'
+        durability: '0'
+      '15':
+        id: DIAMOND
+        amount: '8'
+        durability: '0'
+      '16':
+        id: GOLD_INGOT
+        amount: '16'
+        durability: '0'
+      '17':
+        id: OAK_LOG
+        amount: '64'
+        durability: '0'
+      '18':
+        id: BIRCH_LOG
+        amount: '64'
+        durability: '0'
+      '19':
+        id: REDSTONE_BLOCK
+        amount: '6'
+        durability: '0'
+      '20':
+        id: IRON_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DEPTH_STRIDER;3
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '21':
+        id: IRON_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '22':
+        id: IRON_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '23':
+        id: IRON_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '24':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 20
+    display_item: ENCHANTED_GOLDEN_APPLE
+    display_name: '&aНабор &x&f&f&0&0&0&0&lWARRIOR&f'
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a1 &fдень'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 86400
+    permission: playerkits.kit.warrior
+    auto_armor: true
+    noPermissionsItem:
+      display_item: ENCHANTED_GOLDEN_APPLE
+      display_name: '&aНабор &x&f&f&0&0&0&0&lWARRIOR&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: false
+  elite:
+    Items:
+      '1':
+        id: DIAMOND_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - FIRE_ASPECT;2
+        - DAMAGE_ALL;5
+        - SWEEPING_EDGE;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '2':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - MENDING;1
+        - ARROW_DAMAGE;4
+        - DURABILITY;3
+        unbreakable: 'false'
+      '3':
+        id: GOLDEN_APPLE
+        amount: '16'
+        durability: '0'
+      '4':
+        id: DIAMOND_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '5':
+        id: DIAMOND_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;4
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '6':
+        id: DIAMOND_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;4
+        - SILK_TOUCH;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '7':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '4'
+        durability: '0'
+      '8':
+        id: COOKED_COD
+        amount: '32'
+        durability: '0'
+      '9':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '10':
+        id: END_CRYSTAL
+        amount: '4'
+        durability: '0'
+      '11':
+        id: DIAMOND
+        amount: '32'
+        durability: '0'
+      '12':
+        id: EMERALD
+        amount: '16'
+        durability: '0'
+      '13':
+        id: GOLD_INGOT
+        amount: '32'
+        durability: '0'
+      '14':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '15':
+        id: OBSIDIAN
+        amount: '16'
+        durability: '0'
+      '16':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '17':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '18':
+        id: TNT
+        amount: '16'
+        durability: '0'
+      '19':
+        id: SEA_PICKLE
+        amount: '12'
+        durability: '0'
+      '20':
+        id: CHORUS_FRUIT
+        amount: '32'
+        durability: '0'
+      '21':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '22':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '23':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '24':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_FALL;2
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '25':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '26':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - THORNS;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '27':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;2
+        - OXYGEN;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '28':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 21
+    display_item: DIAMOND_SWORD
+    display_name: '&aНабор &x&0&0&f&f&0&0&lELITE&f'
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a2 &fдня'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 172800
+    permission: playerkits.kit.elite
+    auto_armor: true
+    noPermissionsItem:
+      display_item: DIAMOND_SWORD
+      display_name: '&aНабор &x&0&0&f&f&0&0&lELITE&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: true
+    display_item_glowing: true
+  titan:
+    Items:
+      '1':
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - FIRE_ASPECT;2
+        - MENDING;1
+        - DAMAGE_ALL;5
+        - SWEEPING_EDGE;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '2':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - MENDING;1
+        - ARROW_DAMAGE;5
+        - DURABILITY;3
+        unbreakable: 'false'
+      '3':
+        id: GOLDEN_APPLE
+        amount: '32'
+        durability: '0'
+      '4':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;3
+        - LOYALTY;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '5':
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;3
+        - LOOT_BONUS_BLOCKS;2
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '6':
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;4
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '7':
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;4
+        - SILK_TOUCH;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '8':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '9':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '10':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '11':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '12':
+        id: EMERALD
+        amount: '16'
+        durability: '0'
+      '13':
+        id: END_CRYSTAL
+        amount: '16'
+        durability: '0'
+      '14':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '15':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '16':
+        id: COOKED_COD
+        amount: '64'
+        durability: '0'
+      '17':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '8'
+        durability: '0'
+      '18':
+        id: GOLD_INGOT
+        amount: '32'
+        durability: '0'
+      '19':
+        id: DIAMOND
+        amount: '32'
+        durability: '0'
+      '20':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+      '21':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '22':
+        id: DIAMOND_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - PROTECTION_ENVIRONMENTAL;4
+        - DURABILITY;3
+        unbreakable: 'false'
+      '23':
+        id: DIAMOND_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - DURABILITY;3
+        unbreakable: 'false'
+      '24':
+        id: DIAMOND_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '25':
+        id: DIAMOND_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '26':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 22
+    display_item: BOW
+    display_name: '&aНабор &x&0&0&0&0&b&7&lT&x&0&0&0&0&c&9&lI&x&0&0&0&0&d&b&lT&x&0&0&0&0&e&d&lA&x&0&0&0&0&f&f&lN&f'
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a4 &fдня'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 345600
+    permission: playerkits.kit.titan
+    auto_armor: true
+    noPermissionsItem:
+      display_item: BOW
+      display_name: '&aНабор &x&0&0&0&0&b&7&lT&x&0&0&0&0&c&9&lI&x&0&0&0&0&d&b&lT&x&0&0&0&0&e&d&lA&x&0&0&0&0&f&f&lN&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: true
+    display_item_glowing: true
+  master:
+    Items:
+      '1':
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - FIRE_ASPECT;2
+        - MENDING;1
+        - DAMAGE_ALL;5
+        - SWEEPING_EDGE;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '2':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '12'
+        durability: '0'
+      '3':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - MENDING;1
+        - ARROW_DAMAGE;5
+        - DURABILITY;3
+        unbreakable: 'false'
+      '4':
+        id: COOKED_BEEF
+        amount: '64'
+        durability: '0'
+      '5':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;3
+        - LOYALTY;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '6':
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;2
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '7':
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '8':
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - SILK_TOUCH;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '9':
+        id: CHORUS_FRUIT
+        amount: '32'
+        durability: '0'
+      '10':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '11':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '12':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '13':
+        potion-type: SPEED
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: SPLASH_POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '14':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '15':
+        id: END_CRYSTAL
+        amount: '24'
+        durability: '0'
+      '16':
+        id: DIAMOND
+        amount: '64'
+        durability: '0'
+      '17':
+        id: GOLD_INGOT
+        amount: '16'
+        durability: '0'
+      '18':
+        id: GOLD_INGOT
+        amount: '16'
+        durability: '0'
+      '19':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '20':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '21':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '22':
+        id: GOLDEN_APPLE
+        amount: '32'
+        durability: '0'
+      '23':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '24':
+        id: OBSIDIAN
+        amount: '48'
+        durability: '0'
+      '25':
+        id: CHORUS_FRUIT
+        amount: '32'
+        durability: '0'
+      '26':
+        id: EMERALD
+        amount: '16'
+        durability: '0'
+      '27':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '28':
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - PROTECTION_ENVIRONMENTAL;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '29':
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '30':
+        id: NETHERITE_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_ENVIRONMENTAL;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '31':
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_ENVIRONMENTAL;3
+        - OXYGEN;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '32':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 23
+    display_item: TRIDENT
+    display_name: '&aНабор &x&0&0&9&5&1&c&lM&x&0&0&a&a&1&a&lA&x&0&0&b&f&1&8&lS&x&0&0&d&5&1&6&lT&x&0&0&e&a&1&4&lE&x&0&0&f&f&1&2&lR&f'
+    auto_armor: true
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a4 &fдня'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 345600
+    permission: playerkits.kit.master
+    noPermissionsItem:
+      display_item: TRIDENT
+      display_name: '&aНабор &x&0&0&9&5&1&c&lM&x&0&0&a&a&1&a&lA&x&0&0&b&f&1&8&lS&x&0&0&d&5&1&6&lT&x&0&0&e&a&1&4&lE&x&0&0&f&f&1&2&lR&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: true
+    display_item_glowing: true
+  legend:
+    Items:
+      '1':
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - FIRE_ASPECT;2
+        - KNOCKBACK;2
+        - LOOT_BONUS_MOBS;3
+        - MENDING;1
+        - DAMAGE_ALL;5
+        - SWEEPING_EDGE;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '2':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;5
+        - LOYALTY;2
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '3':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - MENDING;1
+        - ARROW_DAMAGE;5
+        - ARROW_KNOCKBACK;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '4':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '12'
+        durability: '0'
+      '5':
+        id: GOLDEN_APPLE
+        amount: '24'
+        durability: '0'
+      '6':
+        potion-type: SPEED
+        potion-upgraded: 'false'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '7':
+        potion-type: STRENGTH
+        potion-upgraded: 'false'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '8':
+        potion-type: REGEN
+        potion-upgraded: 'false'
+        potion-extended: 'true'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '9':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '10':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '11':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '12':
+        id: EMERALD
+        amount: '32'
+        durability: '0'
+      '13':
+        id: GOLD_INGOT
+        amount: '32'
+        durability: '0'
+      '14':
+        id: END_CRYSTAL
+        amount: '48'
+        durability: '0'
+      '15':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '16':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '17':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '18':
+        id: DIAMOND
+        amount: '32'
+        durability: '0'
+      '19':
+        id: NETHERITE_INGOT
+        amount: '1'
+        durability: '0'
+      '20':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+      '21':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '22':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '23':
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '24':
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '25':
+        id: NETHERITE_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '26':
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '27':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 24
+    display_item: END_CRYSTAL
+    display_name: '&aНабор &x&f&f&0&0&f&f&lL&x&f&b&2&7&f&f&lE&x&f&7&4&f&f&f&lG&x&f&3&7&6&f&f&lE&x&e&f&9&e&f&f&lN&x&e&b&c&5&f&f&lD&f'
+    auto_armor: true
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a7 &fдней'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 604800
+    permission: playerkits.kit.legend
+    noPermissionsItem:
+      display_item: END_CRYSTAL
+      display_name: '&aНабор &x&f&f&0&0&f&f&lL&x&f&b&2&7&f&f&lE&x&f&7&4&f&f&f&lG&x&f&3&7&6&f&f&lE&x&e&f&9&e&f&f&lN&x&e&b&c&5&f&f&lD&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+  overlord:
+    Items:
+      '1':
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DAMAGE_ARTHROPODS;5
+        - FIRE_ASPECT;2
+        - KNOCKBACK;2
+        - LOOT_BONUS_MOBS;3
+        - MENDING;1
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;5
+        - SWEEPING_EDGE;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '2':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - ARROW_INFINITE;1
+        - MENDING;1
+        - ARROW_DAMAGE;5
+        - ARROW_KNOCKBACK;2
+        - DURABILITY;3
+        unbreakable: 'false'
+      '3':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;5
+        - LOYALTY;3
+        - MENDING;1
+        - RIPTIDE;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '4':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;5
+        - LOYALTY;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '5':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '24'
+        durability: '0'
+      '6':
+        id: GOLDEN_APPLE
+        amount: '64'
+        durability: '0'
+      '7':
+        potion-type: REGEN
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '8':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '9':
+        id: END_CRYSTAL
+        amount: '48'
+        durability: '0'
+      '10':
+        id: BEACON
+        amount: '1'
+        durability: '0'
+      '11':
+        id: NETHERITE_INGOT
+        amount: '2'
+        durability: '0'
+      '12':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+      '13':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '14':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '15':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '16':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+      '17':
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '19':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '20':
+        id: EMERALD
+        amount: '64'
+        durability: '0'
+      '21':
+        id: GOLD_INGOT
+        amount: '64'
+        durability: '0'
+      '22':
+        id: DIAMOND
+        amount: '64'
+        durability: '0'
+      '23':
+        potion-type: SPEED
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '24':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '25':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+      '26':
+        id: FISHING_ROD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - LUCK;3
+        - LURE;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '27':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+      '28':
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '29':
+        id: NETHERITE_HOE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '30':
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - SILK_TOUCH;1
+        - DURABILITY;3
+        unbreakable: 'false'
+      '31':
+        potion-type: INVISIBILITY
+        potion-upgraded: 'false'
+        potion-extended: 'true'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '32':
+        potion-type: STRENGTH
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '33':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+      '34':
+        potion-type: FIRE_RESISTANCE
+        potion-upgraded: 'false'
+        potion-extended: 'true'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+      '35':
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '36':
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '37':
+        id: NETHERITE_CHESTPLATE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '38':
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+      '39':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+    slot: 25
+    display_item: NETHERITE_SWORD
+    display_name: '&aНабор &x&0&0&8&c&f&f&lO&x&0&0&9&b&f&f&lV&x&0&0&a&b&f&f&lE&x&0&0&b&a&f&f&lR&x&0&0&c&9&f&f&lL&x&0&0&d&8&f&f&lO&x&0&0&e&8&f&f&lR&x&0&0&f&7&f&f&lD&f'
+    auto_armor: true
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a7 &fдней'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 604800
+    permission: playerkits.kit.overlord
+    noPermissionsItem:
+      display_item: NETHERITE_SWORD
+      display_name: '&aНабор &x&0&0&8&c&f&f&lO&x&0&0&9&b&f&f&lV&x&0&0&a&b&f&f&lE&x&0&0&b&a&f&f&lR&x&0&0&c&9&f&f&lL&x&0&0&d&8&f&f&lO&x&0&0&e&8&f&f&lR&x&0&0&f&7&f&f&lD&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: true
+    display_item_glowing: true
+  phoenix:
+    slot: 26
+    display_item: ELYTRA
+    display_item_glowing: true
+    display_name: '&aНабор &x&f&f&5&4&0&0&lP&x&f&f&6&6&0&0&lH&x&f&f&7&8&0&0&lO&x&f&f&8&a&0&0&lE&x&f&f&9&b&0&0&lN&x&f&f&a&d&0&0&lI&x&f&f&b&f&0&0&lX&f'
+    auto_armor: true
+    display_lore:
+    - '&m                                         '
+    - '&fПерезарядка: &a12 &fдней'
+    - '&a[ЛКМ] &f- Получить набор'
+    - '&e[ПКМ] &f- Посмотреть содержимое'
+    - '&m                                         '
+    cooldown: 1036800
+    permission: playerkits.kit.phoenix
+    noPermissionsItem:
+      display_item: ELYTRA
+      display_name: '&aНабор &x&f&f&5&4&0&0&lP&x&f&f&6&6&0&0&lH&x&f&f&7&8&0&0&lO&x&f&f&8&a&0&0&lE&x&f&f&9&b&0&0&lN&x&f&f&a&d&0&0&lI&x&f&f&b&f&0&0&lX&f'
+      display_lore:
+      - '&cВы не можете получить этот набор!'
+      - '&cНажмите &e[ПКМ] &cчтобы просмотреть'
+      - '&cсодержимое набора'
+      display_item_glowing: true
+    Items:
+      '1':
+        id: NETHERITE_SWORD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DAMAGE_ARTHROPODS;5
+        - FIRE_ASPECT;2
+        - KNOCKBACK;2
+        - LOOT_BONUS_MOBS;3
+        - MENDING;1
+        - DAMAGE_ALL;5
+        - DAMAGE_UNDEAD;5
+        - SWEEPING_EDGE;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 0
+      '2':
+        id: ENCHANTED_GOLDEN_APPLE
+        amount: '24'
+        durability: '0'
+        preview_slot: 1
+      '3':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;5
+        - LOYALTY;3
+        - MENDING;1
+        - RIPTIDE;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 2
+      '4':
+        id: TRIDENT
+        amount: '1'
+        durability: '0'
+        enchants:
+        - CHANNELING;1
+        - IMPALING;5
+        - LOYALTY;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 3
+      '5':
+        id: BOW
+        amount: '1'
+        durability: '0'
+        enchants:
+        - ARROW_FIRE;1
+        - ARROW_INFINITE;1
+        - MENDING;1
+        - ARROW_DAMAGE;5
+        - ARROW_KNOCKBACK;2
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 4
+      '6':
+        id: NETHERITE_PICKAXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 5
+      '7':
+        id: NETHERITE_AXE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 6
+      '8':
+        id: NETHERITE_HOE
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 7
+      '9':
+        id: NETHERITE_SHOVEL
+        amount: '1'
+        durability: '0'
+        enchants:
+        - DIG_SPEED;5
+        - LOOT_BONUS_BLOCKS;3
+        - MENDING;1
+        - SILK_TOUCH;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 8
+      '10':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 9
+      '11':
+        firework-effects: []
+        firework-power: '0'
+        id: FIREWORK_ROCKET
+        amount: '64'
+        durability: '0'
+        preview_slot: 10
+      '12':
+        potion-type: STRENGTH
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 11
+      '13':
+        potion-type: STRENGTH
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 12
+      '14':
+        id: CHORUS_FRUIT
+        amount: '64'
+        durability: '0'
+        preview_slot: 13
+      '15':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 14
+      '16':
+        id: BEACON
+        amount: '2'
+        durability: '0'
+        preview_slot: 15
+      '17':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 16
+      '18':
+        id: GOLD_INGOT
+        amount: '64'
+        durability: '0'
+        preview_slot: 17
+      '19':
+        id: DIAMOND
+        amount: '64'
+        durability: '0'
+        preview_slot: 18
+      '20':
+        potion-type: INVISIBILITY
+        potion-upgraded: 'false'
+        potion-extended: 'true'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 19
+      '21':
+        potion-type: SPEED
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 20
+      '22':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+        preview_slot: 21
+      '23':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 22
+      '24':
+        id: NETHERITE_INGOT
+        amount: '4'
+        durability: '0'
+        preview_slot: 23
+      '25':
+        id: OBSIDIAN
+        amount: '64'
+        durability: '0'
+        preview_slot: 24
+      '26':
+        id: END_CRYSTAL
+        amount: '64'
+        durability: '0'
+        preview_slot: 25
+      '27':
+        id: ENDER_PEARL
+        amount: '16'
+        durability: '0'
+        preview_slot: 26
+      '28':
+        id: GOLDEN_APPLE
+        amount: '64'
+        durability: '0'
+        preview_slot: 27
+      '29':
+        potion-type: REGEN
+        potion-upgraded: 'true'
+        potion-extended: 'false'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 28
+      '30':
+        potion-type: FIRE_RESISTANCE
+        potion-upgraded: 'false'
+        potion-extended: 'true'
+        id: POTION
+        amount: '1'
+        durability: '0'
+        unbreakable: 'false'
+        preview_slot: 29
+      '31':
+        id: ARROW
+        amount: '64'
+        durability: '0'
+        preview_slot: 30
+      '32':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 31
+      '33':
+        id: EMERALD
+        amount: '64'
+        durability: '0'
+        preview_slot: 32
+      '34':
+        id: ELYTRA
+        amount: '1'
+        durability: '0'
+        enchants:
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 33
+      '35':
+        id: FISHING_ROD
+        amount: '1'
+        durability: '0'
+        enchants:
+        - LUCK;3
+        - LURE;3
+        - MENDING;1
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 34
+      '36':
+        id: NETHERITE_BOOTS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - DEPTH_STRIDER;3
+        - PROTECTION_FALL;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 35
+      '37':
+        id: NETHERITE_LEGGINGS
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 36
+      '38':
+        amount: '1'
+        durability: '0'
+        enchants:
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        id: NETHERITE_CHESTPLATE
+        preview_slot: 37
+      '39':
+        id: NETHERITE_HELMET
+        amount: '1'
+        durability: '0'
+        enchants:
+        - WATER_WORKER;1
+        - PROTECTION_EXPLOSIONS;4
+        - PROTECTION_FIRE;4
+        - MENDING;1
+        - PROTECTION_ENVIRONMENTAL;4
+        - OXYGEN;3
+        - THORNS;3
+        - DURABILITY;3
+        unbreakable: 'false'
+        preview_slot: 38
+      '40':
+        id: TOTEM_OF_UNDYING
+        amount: '1'
+        durability: '0'
+        preview_slot: 39

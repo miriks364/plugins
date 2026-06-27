@@ -1,0 +1,585 @@
+# Here you can choose to be able to convert from other plugins that PlayerWarps supports.
+# MAKE SURE TO DISABLE THESE AFTER THE CONVERSION!
+converters:
+  welcomewarpsigns:
+    # if this is enabled, this will convert data from Welcome Warp Signs (https://www.spigotmc.org/resources/12256/) to PlayerWarps.
+    # Please restart the server for this conversion to happen.
+    enabled: false
+  pwarp:
+    # if this is enabled, this will convert data from PWarp (https://www.spigotmc.org/resources/64542/) to PlayerWarps.
+    # Please restart the server for this conversion to happen.
+    enabled: false
+  playerwarps:
+    # if this is enabled, this will convert data from PLAYERWARPS (https://www.spigotmc.org/resources/79089/) to PlayerWarps.
+    # Due to some conflicts, you will need make sure the PLAYERWARPS folder (plugins/PlayerWarps) is named "PlayerWarp"
+    # You will also need to change the name of the plugin, if you have winrar, open the jar up open the plugin.yml and change
+    # the name to "PlayerWarp" without the speech marks.
+    # Please restart the server for this conversion to happen.
+    enabled: false
+
+# Here you can choose to be able to hook into expansions that supports PlayerWarps and configure them to your liking.
+expansions:
+  essentials:
+    # Do you want to enable essentials expansion?
+    # This expansion sets their last location before they teleport to a warp.
+    # You need Essentials installed for this to work!
+    enabled: true
+  huskhomes:
+    # Do you want to enable huskhomes expansion?
+    # This expansion sets their last location before they teleport to a warp.
+    # You need HuskHomes installed for this to work!
+    enabled: false
+
+  # This is used for sending notifications to your discord server using webhooks.
+  # You can read https://docs.olziedev.com/projects/playerwarps/features#discord-alerts on how to set it up.
+  warpdiscord:
+    # Do you want to enable warp discord?
+    enabled: false
+    webhook:
+      # The url of your Webhook from the discord channel of your choice.
+      url: ""
+      # The username of the embed that appears in the message.
+      username: "Warp Notifications"
+      # The avatar URL of the embed.
+      avatar: "https://cdn.olziedev.com/playerwarps/images/PlayerWarpsIcon.png"
+      # Normal content in a message, leave blank if you just want the embed.
+      content: ""
+
+      # The item thumbnail that appears in embeds.
+      thumbnail:
+        enabled: true
+        # Here you can put custom thumbnail links the plugin will use if a plugin has a specific custom model data.
+        custom-thumbnails:
+          # If my item has a custom model data of 101, this image will show up instead.
+          101: "https://cdn.olziedev.com/playerwarps/images/PlayerWarpsIcon.png"
+
+    # If you're using offline mode you can always use [name] to grab the players name instead.
+    author-url: "https://www.mc-heads.net/head/[uuid]/100/.png"
+
+    embeds:
+      set:
+        enabled: true
+        author: "[owner] created a warp called [warp_display]"
+        color: "#4287f5"
+        title: "Warp Information"
+        footer: "Warp ID: [id]"
+        fields:
+          Owner:
+            name: "Owner"
+            value: "[owner]"
+            inline: true
+          blank:
+            name: ""
+            value: ""
+            inline: true
+          Name:
+            name: "Name"
+            value: "[warp_display]"
+            inline: true
+          Date:
+            name: "Creation Date"
+            value: "[date]"
+            inline: true
+          blank1:
+            name: ""
+            value: ""
+            inline: true
+          Location:
+            name: "Location"
+            value: "[world], [location]"
+            inline: true
+      tp:
+        enabled: true
+        author: "[teleporter] has visited [warp_display]"
+        color: "#c90076"
+        title: "Warp Information"
+        footer: "Warp ID: [id]"
+        fields:
+          Owner:
+            name: "Owner"
+            value: "[owner]"
+            inline: true
+          blank:
+            name: ""
+            value: ""
+            inline: true
+          Location:
+            name: "Location"
+            value: "[world], [location]"
+            inline: true
+          Date:
+            name: "Creation Date"
+            value: "[date]"
+            inline: true
+          blank1:
+            name: ""
+            value: ""
+            inline: true
+          Description:
+            name: "Description"
+            value: "[desc]"
+            inline: true
+
+      remove:
+        enabled: true
+        author: "[warp_display] has been removed!"
+        color: "#bf2a2a"
+        title: "Warp Information"
+        footer: "Warp ID: [id]"
+        fields:
+          Owner:
+            name: "Owner"
+            value: "[owner]"
+            inline: true
+          blank:
+            name: ""
+            value: ""
+            inline: true
+          Location:
+            name: "Location"
+            value: "[world], [location]"
+            inline: true
+          Date:
+            name: "Creation Date"
+            value: "[date]"
+            inline: true
+          blank1:
+            name: ""
+            value: ""
+            inline: true
+          Description:
+            name: "Description"
+            value: "[desc]"
+            inline: true
+
+# Here you can choose to be able to hook into addons that restricts player warp creation/web-based maps and configure them to your liking.
+addons:
+  # Do you want the addon checker to check for all addons to be in land, or to just allow any land if they're in it?
+  check-all-land: true
+  plotsquared:
+    # Do you want to enable plotsquared support?
+    # You need plotsquared installed for this to work!
+    enabled: false
+    # Should the warp be created when a plot is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the plot is deleted?
+    delete: true
+    # Should they only be able to set warps in plots? If disabled, they can set warps in their plot or wilderness.
+    only-land: true
+    lang:
+      not-in-plot: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a plot!"
+      dont-own-plot: "%prefix% &cSorry you can't set a warp here, because you dont own this plot!"
+
+  worldguard:
+    # Do you want to enable worldguard support? (This will only work if you have a recent version of worldguard)
+    # You need worldguard installed for this to work!
+    # The plugin will automatically create a worldguard flag "set-pwarp".
+    # If this is your first time enabling this, you will need to restart your server for the flag to be created.
+    enabled: false
+    # If this flag is set, it allows players to set warps. If a region hasn't set this flag already, what is the default value?
+    # If this value is false, then a player cannot set warps in the region. This includes __global__ regions! So make sure to enable it for that region (Also remember that the __global__ region is per world)
+    # If this value is true, then a player can set a warp in the region if its not set.
+    # If the value is force, then a player has to set warps in a region - When the value is force, IT WILL IGNORE THE REGION FLAG and will only let players set warps in regions.
+    default: true
+    # Should the warp get deleted once the region is deleted?
+    # Due to limitations of WorldGuard, this setting will only work if you have ProtectionStones OR AdvancedRegionMarket enabled on your server.
+    delete: false
+    lang:
+      not-in-region: "%prefix% &cSorry you can't set a warp here, &cMake sure you're not in a region!"
+      in-region: "%prefix% &cSorry you can't set a warp here in this region!"
+
+  askyblock:
+    # Do you want to enable askyblock support?
+    # You need askyblock installed for this to work!
+    enabled: false
+    # Should the warp be created when an island is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the island is deleted?
+    delete: true
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+
+  bentobox:
+    # Do you want to enable bentobox support?
+    # You need bentobox installed for this to work!
+    enabled: false
+    # Should the warp be created when an island is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the island is deleted?
+    delete: true
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+
+  griefprevention:
+    # Do you want to enable griefprevention support?
+    # You need griefprevention installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the claim is deleted?
+    delete: true
+    # Should they only be able to set warps in claim? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    # These are the allowed worlds for griefprevention where players will be able to set warps no matter what.
+    allowed-worlds: []
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  griefdefender:
+    # Do you want to enable griefdefender support?
+    # You need griefdefender installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the claim is deleted?
+    delete: true
+    # Should they only be able to set warps in claim? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  fabledskyblock:
+    # Do you want to enable fabledskyblock support?
+    # You need fabledskyblock installed for this to work!
+    enabled: false
+    # Should the warp be created when an island is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the island is deleted?
+    delete: true
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+
+  iridiumskyblock:
+    # Do you want to enable iridiumskyblock support?
+    # You need iridiumskyblock installed for this to work!
+    enabled: false
+    # Should the warp be created when an island is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the island is deleted?
+    delete: true
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+
+  lands:
+    # Do you want to enable lands support?
+    # You need lands installed for this to work!
+    enabled: false
+    # Should the warp be created when a land is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player% or %land%
+    warp-name-creation: "%player%"
+    # Should the warp be created when a land spawn is set? (Only works if create is disabled)
+    spawn-create: false
+    # Should the warp get deleted once the land is deleted?
+    delete: true
+    # Should the warp get deleted once the land spawn is deleted? (Only works if spawn-create is enabled)
+    spawn-delete: false
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    # Force PlayerWarps to allow warps to bypass land restrictions
+    force: false
+    lang:
+      not-in-land: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a land"
+      dont-own-land: "%prefix% &cSorry you can't set a warp here, because you don't own this land."
+
+  landlord:
+    # Do you want to enable landlord support?
+    # You need landlord installed for this to work!
+    enabled: false
+    # Should the warp be created when a land is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the land is deleted?
+    delete: true
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-land: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a land"
+      dont-own-land: "%prefix% &cSorry you can't set a warp here, because you don't own this land."
+
+  kindomsx:
+    # Do you want to enable kingdomsx support?
+    # You need kingdomsx installed for this to work!
+    enabled: false
+    # Should the warp be created when a land is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the land is deleted?
+    delete: true
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-land: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a land"
+      dont-own-land: "%prefix% &cSorry you can't set a warp here, because you don't own this land."
+
+  residence:
+    # Do you want to enable residence support?
+    # You need Residence installed for this to work!
+    enabled: false
+    # Should the warp be created when a land is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the land is deleted?
+    delete: true
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-land: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a land"
+      dont-own-land: "%prefix% &cSorry you can't set a warp here, because you don't own this land."
+      not-allowed-to-tp: "%prefix% &cSorry you can't teleport to this warp, &cYou don't have permission to teleport there."
+
+  ultimateclaims:
+    # Do you want to enable ultimateclaims support?
+    # You need ultimateclaims installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the claim is deleted?
+    delete: true
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a claim"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+      
+  claimchunk:
+    # Do you want to enable claimchunk support?
+    # You need claimchunk installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a claim"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  xclaim:
+    # Do you want to enable xclaim support?
+    # You need xclaim installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a claim"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  crashclaims:
+    # Do you want to enable crashclaims support?
+    # You need crashclaims installed for this to work!
+    enabled: false
+    # Should they only be able to set warps in lands? If disabled, they can set warps in their land or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a claim"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  simpleskyblock:
+    # Do you want to enable simpleskyblock support?
+    # You need simpleskyblock installed for this to work!
+    enabled: false
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+
+  superiorskyblock:
+    # Do you want to enable superiorskyblock support?
+    # You need superiorskyblock installed for this to work!
+    enabled: false
+    # Should the warp be created when a claim is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the faction is deleted?
+    delete: true
+    # Should they only be able to set warps in islands? If disabled, they can set warps on their island or wilderness.
+    only-land: true
+    lang:
+      not-in-island: "%prefix% &cSorry you can't set a warp here, &cYou aren't on a island!"
+      dont-own-island: "%prefix% &cSorry you can't set a warp here, because you don't own this island."
+      island-banned: "%prefix% &cSorry you can't teleport here, because you're banned from this island!"
+      island-locked: "%prefix% &cSorry you can't teleport here, because this island is locked!"
+
+  factions:
+    # Do you want to enable factions support?
+    # You need factions installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the faction is deleted?
+    delete: true
+    # Should they only be able to set warps in claims? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  saberfactions:
+    # Do you want to enable saberfactions support?
+    # You need saberfactions installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the faction is deleted?
+    delete: true
+    # Should they only be able to set warps in claims? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  factionsx:
+    # Do you want to enable factionsx support?
+    # You need factionsx installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the faction is deleted?
+    delete: true
+    # Should they only be able to set warps in claims? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  factionsuuid:
+    # Do you want to enable factionsuuid support?
+    # You need factionsuuid installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the faction is deleted?
+    delete: true
+    # Should they only be able to set warps in claims? If disabled, they can set warps in their claim or wilderness.
+    only-land: true
+    lang:
+      not-in-claim: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a claim!"
+      dont-own-claim: "%prefix% &cSorry you can't set a warp here, because you don't own this claim."
+
+  towny:
+    # Do you want to enable towny support?
+    # You need towny installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the town is deleted?
+    delete: true
+    # Should they only be able to set warps in towns? If disabled, they can set warps in their town or wilderness.
+    only-land: true
+    # Should the plugin cancel the warp teleportation if the warp they're teleporting to is enemey land?
+    cancel-enemy-teleport: false
+    lang:
+      not-in-town: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a town!"
+      dont-own-town: "%prefix% &cSorry you can't set a warp here, because you don't own this town."
+      town-teleport-enemy: "%prefix% &cSorry you can't teleport to this warp as its in enemy land."
+
+  civs:
+    # Do you want to enable civs support?
+    # You need towny installed for this to work!
+    enabled: false
+    # Should the warp get deleted once the town is deleted?
+    delete: true
+    # Should they only be able to set warps in towns? If disabled, they can set warps in their town or wilderness.
+    only-land: true
+    lang:
+      not-in-town: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a town!"
+      dont-own-town: "%prefix% &cSorry you can't set a warp here, because you don't own this town."
+
+  husktowns:
+    # Do you want to enable husktowns support?
+    # You need husktowns installed for this to work!
+    enabled: false
+    # Should the warp be created when a town is created?
+    create: false
+    # What should the warp name be called when its created? Only as of right now you can use %player%
+    warp-name-creation: "%player%"
+    # Should the warp get deleted once the town is deleted?
+    delete: true
+    # Should they only be able to set warps in towns? If disabled, they can set warps in their town or wilderness.
+    only-land: true
+    # What is the required level for a town to set a warp?
+    required-level: 0
+    lang:
+      not-in-town: "%prefix% &cSorry you can't set a warp here, &cYou aren't in a town!"
+      dont-own-town: "%prefix% &cSorry you can't set a warp here, because you don't own this town."
+      not-required-level: "%prefix% &cSorry your town doesn't meet the level requirements"
+
+  dynmap:
+    # Do you want to enable dynmap support?
+    # You need dynmap installed for this to work!
+    enabled: false
+    # What is the marker icon?
+    marker-icon: "star"
+    # What is the layer name?
+    layer-name: "PlayerWarps"
+    # What is the description of the marker?
+    description:
+    - "Owner: [owner]"
+    - "Visits: [visits]"
+    - "Description: [desc]"
+    - "Time Created: [date]"
+    - "Category: [category]"
+    - "Rates: [rates]"
+    - "Rates Average: [rates_average] ([rates_stars])"
+
+  bluemap:
+    # Do you want to enable bluemap support?
+    # You need bluemap installed for this to work!
+    enabled: false
+    # What is the layer name?
+    layer-name: "PlayerWarps"
+
+  pl3xmap:
+    # Do you want to enable pl3xmap/squaremap support?
+    # You need pl3xmap/squaremap installed for this to work!
+    enabled: false
+    # What is the layer name?
+    layer-name: "PlayerWarps"
+    # What is the tooltip for the marker?
+    description:
+    - "[warp_display]"
+    - " "
+    - "Owner: [owner]"
+    - "Visits: [visits]"
+    - "Description: [desc]"
+    - "Time Created: [date]"
+    - "Category: [category]"
+    - "Rates: [rates]"
+    - "Rates Average: [rates_average] ([rates_stars])"
+    # What is the icon size?
+    icon-size: 16
+    # What is the anchor x?
+    icon-x: 8
+    # What is the anchor z?
+    icon-z: 16
+    # What is the icon image/link?
+    icon-link: "https://cdn.olziedev.com/playerwarps/images/warp_icon.png"
+    # Should the layer be hidden by default?
+    default-hidden: false
+
+# 05DMrIcfuCgWrGyjbrfKBGxgcGRSosStFBEP2M1PmUfpBUbfzUDV2q9nyg

@@ -1,0 +1,7 @@
+worlds:
+  spawn:
+    spawnpoint: spawn:0.5:52.0:-33.5:-359.90964:6.2752194
+    y-void: 0.0
+    enabled: true
+    keep-inventory: true
+    nether: false

@@ -1,0 +1,323 @@
+# PlayerWarps by Olzie-12
+# https://www.spigotmc.org/resources/66692/
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerwarps
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+managewarp:
+  # Should you enable manage warp gui meaning players will be able to manage their own warps?
+  enabled: true
+  # What is the name of the gui? 
+  name: "managewarp"
+  # The title of the gui (Can use color codes)
+  title: "&f&lУправление - "
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 54
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+
+  clickable-items:
+    menu:
+      name: "&dВернуться в меню"
+      material: "BOOK"
+      data: 0
+      lore:
+      - "&fНажмите, чтобы вернуться в меню."
+      slot: 49
+      amount: 1
+      glowing: false
+
+  items:
+    1:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 0
+      amount: 1
+      glowing: false
+    2:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 1
+      amount: 1
+    3:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 2
+      amount: 1
+    4:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 3
+      amount: 1
+    5:
+      name: "&dТелепортироваться"
+      material: "ENDER_EYE"
+      data: 0
+      slot: 4
+      amount: 1
+      lore:
+      - "&fНажмите чтобы телепортироваться на варп"
+      commands:
+      - "[player] warp %warp%"
+      back: false
+    6:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 5
+      amount: 1
+    7:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 6
+      amount: 1
+    8:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 7
+      amount: 1
+    9:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 8
+      amount: 1
+    10:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 9
+      amount: 1
+    11:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 17
+      amount: 1
+    12:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 18
+      amount: 1
+    13:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 26
+      amount: 1
+    14:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 27
+      amount: 1
+    15:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 35
+      amount: 1
+    16:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 36
+      amount: 1
+    17:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 44
+      amount: 1
+    18:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 45
+      amount: 1
+    19:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 46
+      amount: 1
+    20:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 47
+      amount: 1
+    21:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 48
+      amount: 1
+    22:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 50
+      amount: 1
+    23:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 51
+      amount: 1
+    24:
+      name: " "
+      material: "LIGHT_BLUE_STAINED_GLASS_PANE"
+      data: 3
+      slot: 52
+      amount: 1
+    25:
+      name: " "
+      material: "MAGENTA_STAINED_GLASS_PANE"
+      data: 2
+      slot: 53
+      amount: 1
+    26:
+      name: "&dОписание"
+      material: "WRITABLE_BOOK"
+      data: 0
+      slot: 10
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы сменить описание варпа"
+      commands:
+      - "[chat_wait] &fВведите описание в чат.:[player] !color warp desc set %warp% %value%\n[player] warp open mywarps -view %viewer%"
+      - "[close]"
+      back: false
+    27:
+      name: "&dЗакрыть/Открыть"
+      material: "OAK_DOOR"
+      data: 0
+      slot: 16
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы открыть или закрыть варп"
+      commands:
+      - "[player] warp lock %warp%"
+      back: false
+    28:
+      name: "&dКатегория"
+      material: "CHEST"
+      data: 0
+      slot: 20
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы сменить категорию варпа"
+      commands:
+      - "[chat_wait] &fВведите название категории в чат.:[player] !color warp category %warp% %value%\n[player] warp open mywarps -view %viewer%"
+      - "[close]"
+      back: false
+    29:
+      name: "&dЗаблокировать"
+      material: "NETHER_STAR"
+      data: 0
+      slot: 22
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы заблокировать игрока на варпе "
+      commands:
+      - "[chat_wait] &fВведите имя игрока в чат.:[player] !color warp ban set %warp% %value%\n[player] warp open mywarps -view %viewer%"
+      - "[close]"
+      back: false
+    30:
+      name: "&dИконка"
+      material: "ITEM_FRAME"
+      data: 0
+      slot: 24
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы сменить иконку варпа"
+      commands:
+      - "[player] warp icon set %warp%"
+      back: false
+    31:
+      name: "&dПереименовать"
+      material: "NAME_TAG"
+      data: 0
+      slot: 37
+      amount: 1
+      lore:
+      - "&dНажмите, чтобы переименовать варп"
+      commands:
+      - "[chat_wait] &fВведите новое имя варпа в чат.:[player] !color warp rename %warp% %value%\n[player] warp open mywarps -view %viewer%"
+      - "[close]"
+      back: false
+    32:
+      name: "&dУдалить"
+      material: "BARRIER"
+      data: 0
+      slot: 40
+      amount: 1
+      lore:
+      - "&fНажмите, чтобы &cудалить&f варп &c&l(НЕОБРАТИМО)"
+      commands:
+      - "[player] warp remove %warp%"
+      back: false
+    33:
+      name: "&dСменить владельца"
+      material: "PLAYER_HEAD"
+      data: 3
+      slot: 43
+      amount: 1
+      owner: "[owner]"
+      lore:
+      - "&dНажмите, чтобы передать владение варпом"
+      commands:
+      - "[chat_wait] &fВведите име игрока.:[player] !color warp setowner %warp% %value%\n[player] warp open mywarps -view %viewer%"
+      - "[close]"
+      back: false
+    # What are the items that are placed into the GUI to make it more pretty?
+      # This is the name of the item.
+      # This is the item material.
+      # This is the data item
+      # You can add lores!
+      # example of what you can do:
+      # lore:
+      #   - "&bThis is a pane."
+      # What is the stack amount?
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # commands:
+      #   - "[server] msg %player% you clicked this item!"
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZmOGFmYjI3YmFmYzc3YzJiODI1OTljMmY3YjhmMWY2ODMxMGU2YWE5MDRmMDUxYjA3YWIxYzJiNmIifX19 - Skull texture
+      #owner: Glass - Skull owner
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+
+# 08GlutfjxfjQucbIeqiMEaaLfaUZreVPIwHX2z1WpCiFEXeHclGp2B9dbo

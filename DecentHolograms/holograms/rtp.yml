@@ -1,0 +1,14 @@
+location: spawn:0.512:54.500:-38.544
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&c&lR&a&lT&3&lP'
+    height: 0.3
+  - content: '&eПопади в случайную точку на мире'
+    height: 0.3
+  actions: {}

@@ -1,0 +1,138 @@
+# Registration
+registration:
+    disabled: '&7[&e&lHOSTING&d&lMINECRAFT&7] &c&lРегистрация отключена.'
+    name_taken: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fИгрок с таким именем уже зарегистрирован.'
+    register_request: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПожалуйста, зарегистрируйся: &7&l/register &f&l[&7&lпароль&f&l] &f&l[&7&lпароль&f&l]'
+    command_usage: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПожалуйста, зарегистрируйся: &7&l/register &f&l[&7&lпароль&f&l] &f&l[&7&lпароль&f&l]'
+    reg_only: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПожалуйста, зарегистрируйся: &7&l/register &f&l[&7&lпароль&f&l] &f&l[&7&lпароль&f&l]'
+    success: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы успешно зарегистрировались!'
+    kicked_admin_registered: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fАдминистратор зарегистрировал вас. Авторизируйтесь снова.'
+# Password errors on registration
+password:
+    match_error: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПароли не совпадают.'
+    name_in_password: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fНельзя использовать своё имя в качестве пароля.'
+    unsafe_password: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fТакой пароль небезопасен.'
+    forbidden_characters: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПароль содержит запрещённые символы. Разрешённые: %valid_chars'
+    wrong_length: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПароль слишком длинный/короткий.'
+# Login
+login:
+    command_usage: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПожалуйста, авторизуйся: &a&l/login &f&l[&a&lпароль&f&l]'
+    wrong_password: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы ввели неправильный пароль!'
+    success: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы успешно авторизовались!'
+    login_request: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fАвторизация: /login <Пароль>'
+    timeout_error: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВремя авторизации истекло.'
+# Errors
+error:
+    denied_command: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fНеобходимо авторизоваться для использования этой команды!'
+    denied_chat: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fНеобходимо авторизоваться, чтобы писать в чат!'
+    unregistered_user: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fИгрок с таким именем не зарегистрирован.'
+    not_logged_in: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы ещё не авторизовались!'
+    no_permission: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fНедостаточно прав.'
+    unexpected_error: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПроизошла ошибка. Свяжитесь с администратором.'
+    max_registration: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПревышено максимальное количество регистраций на сервере! (%reg_count/%max_acc %reg_names)'
+    logged_in: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы уже авторизированы!'
+    kick_for_vip: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fДонат-игрок зашёл на переполненный сервер.'
+    kick_unresolved_hostname: '&cПроизошла ошибка: неразрешенное имя узла игрока!'
+    tempban_max_logins: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы временно заблокированы из-за большого количества неудачных попыток авторизоваться.'
+# AntiBot
+antibot:
+    kick_antibot: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fСработала защита против ботов! Необходимо подождать перед следующим входом на сервер.'
+    auto_enabled: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fAntiBot-режим включился из-за большого количества входов!'
+    auto_disabled: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fAntiBot-режим отключился спустя %m мин.'
+# Unregister
+unregister:
+    success: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fУчётная запись успешно удалена!'
+    command_usage: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fУдалить аккаунт: &c&l/unregister &f&l[&c&lникнейм&f&l]'
+# Other messages
+misc:
+    account_not_activated: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВаша уч. запись ещё не активирована. Проверьте электронную почту!'
+    password_changed: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПароль успешно изменён!'
+    logout: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы успешно вышли.'
+    reload: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fКонфигурация и база данных перезагружены.'
+    usage_change_password: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fСмена пароля: &c&l/changepassword &f&l[&c&lпароль&f&l] &f&l[&c&lпароль&f&l]'
+    accounts_owned_self: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fУ вас &c&l%count &fуч. записи(ей):'
+    accounts_owned_other: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fУ игрока &3&l%name &c&l%count &fуч. записи(ей):'
+# Session messages
+session:
+    valid_session: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы автоматически авторизовались!'
+    invalid_session: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fСессия некорректна. Дождитесь, пока она закончится.'
+# Error messages when joining
+on_join_validation:
+    same_ip_online: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fИгрок с данным IP-адресом уже играет на сервере!'
+    same_nick_online: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fИгрок с данным именем уже играет на сервере!'
+    name_length: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВаше имя слишком длинное/короткое.'
+    characters_in_name: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fПароль содержит запрещённые символы. Разрешённые:&c&l %valid_chars'
+    kick_full_server: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fСервер полон. Попробуйте зайти позже!'
+    country_banned: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВход с IP-адресов вашей страны запрещён на этом сервере.'
+    not_owner_error: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы не являетесь владельцем данной уч. записи. Выберите себе другое имя!'
+    invalid_name_case: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fНеверное имя! Зайдите под именем &c&l%valid&f, а не &c&l%invalid.'
+    quick_command: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы вводили команды слишком часто! Пожалуйста заходите снова и вводите команды помедленнее.'
+# Email # 2x
+email:
+    add_email_request: '&7[&e&lHOSTING&d&lMINECRAFT&7] &3Добавьте электронную почту: /email add <эл. почта> <повтор эл. почты>'
+    usage_email_add: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cИспользование: /email add <эл. почта> <повтор эл. почты>'
+    usage_email_change: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cИспользование: /email change <эл. почта> <новая эл. почта>'
+    new_email_invalid: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cНедействительная новая электронная почта!'
+    old_email_invalid: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cНедействительная старая электронная почта!'
+    invalid: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cНедействительный адрес электронной почты!'
+    added: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Электронная почта успешно добавлена!'
+    add_not_allowed: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cДобавление электронной почты не было разрешено.'
+    request_confirmation: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cПодтвердите свою электронную почту!'
+    changed: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Адрес электронной почты изменён!'
+    change_not_allowed: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cИзменение электронной почты не было разрешено.'
+    email_show: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Текущий адрес электронной почты — &f%email'
+    no_email_for_account: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2К вашей уч. записи не привязана электронная почта.'
+    already_used: '&7[&e&lHOSTING&d&lMINECRAFT&7] &4Эта электронная почта уже используется.'
+    incomplete_settings: '&7[&e&lHOSTING&d&lMINECRAFT&7] Ошибка: не все необходимые параметры установлены для отправки электронной почты. Свяжитесь с администратором.'
+    send_failure: '&7[&e&lHOSTING&d&lMINECRAFT&7] Письмо не может быть отправлено. Свяжитесь в администратором.'
+    change_password_expired: '&7[&e&lHOSTING&d&lMINECRAFT&7] Больше нельзя сменить свой пароль, используя эту команду.'
+    email_cooldown_error: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cПисьмо было отправлено недавно. Подождите %time, прежде чем отправить новое.'
+# Password recovery by email
+recovery:
+    forgot_password_hint: '&7[&e&lHOSTING&d&lMINECRAFT&7] &dЗабыли пароль? Используйте «/email recovery <эл. почта>».'
+    command_usage: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cИспользование: /email recovery <эл. почта>'
+    email_sent: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Письмо с инструкциями для восстановления было отправлено на вашу электронную почту!'
+    code:
+        code_sent: 'Код восстановления для сброса пароля был отправлен на электронную почт.'
+        incorrect: 'Неверный код восстановления! Попыток осталось: %count.'
+        tries_exceeded: 'Вы слишком много раз неверно ввели код восстановления. Используйте «/email recovery [эл. почта]», чтобы получить новый код.'
+        correct: 'Код восстановления введён верно!'
+        change_password: 'Используйте «/email setpassword <новый пароль>», чтобы сменить свой пароль.'
+# Captcha
+captcha:
+    usage_captcha: '&7[&e&lHOSTING&d&lMINECRAFT&7] Необходимо ввести текст с каптчи. Используйте «/captcha %captcha_code»'
+    wrong_captcha: '&7[&e&lHOSTING&d&lMINECRAFT&7] Неверно! Используйте «/captcha %captcha_code».'
+    valid_captcha: '&7[&e&lHOSTING&d&lMINECRAFT&7] Вы успешно решили каптчу!'
+    captcha_for_registration: '&7[&e&lHOSTING&d&lMINECRAFT&7] Перед регистрацией введите: «/captcha %captcha_code»'
+    register_captcha_valid: '&7[&e&lHOSTING&d&lMINECRAFT&7] &fВы успешно решили каптчу! Теперь вы можете зарегистрироваться: &7&l/reg &f&l[&7&lпароль&f&l]'
+# Verification code
+verification:
+    code_required: '&7[&e&lHOSTING&d&lMINECRAFT&7] &3Эта команда чувствительна и требует подтверждения электронной почты! Проверьте свою почту и следуйте инструкциям в письме.'
+    command_usage: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cИспользование: /verification <код>'
+    incorrect_code: '&7[&e&lHOSTING&d&lMINECRAFT&7] &cНеверный код, используйте «/verification <код>», подставив код из полученного письма.'
+    success: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Ваша личность подтверждена! Теперь можно выполнять все чувствительные команды в текущем сеансе!'
+    already_verified: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Вы уже можете выполнять все чувствительные команды в текущем сеансе!'
+    code_expired: '&7[&e&lHOSTING&d&lMINECRAFT&7] &3Срок действия кода истёк! Выполните чувствительную команду, чтобы получить новый код!'
+    email_needed: '&7[&e&lHOSTING&d&lMINECRAFT&7] &3Чтобы подтвердить вашу личность, необходимо привязать электронную почту к учётной записи!!'
+# Time units
+time:
+    second: 'с.'
+    seconds: 'с.'
+    minute: 'мин.'
+    minutes: 'мин.'
+    hour: 'ч.'
+    hours: 'ч.'
+    day: 'дн.'
+    days: 'дн.'
+# Two-factor authentication
+two_factor:
+    code_created: '&7[&e&lHOSTING&d&lMINECRAFT&7] &2Ваш секретный код — %code. Просканируйте его здесь: %url'
+    confirmation_required: 'Пожалуйста, подтвердите ваш код с помощью /2fa confirm <код>'
+    code_required: 'Пожалуйста, введите ваш код двухфакторной аутентификации используя команду /2fa code <код>'
+    already_enabled: 'Двухфакторная аутентификация уже активирована для вашего аккаунта!'
+    enable_error_no_code: 'Код двухфакторной аутентификации не был сгенерирован или истек. Пожалуйста, введите /2fa add'
+    enable_success: 'Двухфакторная аутентификация для вашего аккаунта успешно подключена'
+    enable_error_wrong_code: 'Срок действия кода истек или код неверный. Введите /2fa add'
+    not_enabled_error: 'Двухфакторная аутентификация не включена для вашего аккаунта. Введите /2fa add'
+    removed_success: 'Двухфакторная аутентификация успешно удалена с вашего аккаунта!'
+    invalid_code: 'Неверный код!'

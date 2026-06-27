@@ -1,0 +1,83 @@
+# Это файл языка по умолчанию для BlueSlimeCore.
+# Язык по умолчанию - "en_us", также известный как английский (Соединенные Штаты).
+# Контекст для переводчиков будет добавлен как комментарии YAML над строкой.
+
+# Цветовая схема для сообщений: белый, зеленый и красный.
+# Обратная связь о выполнении успешной команды всегда должна быть зеленой.
+# Сообщения об ошибках всегда должны быть красными.
+# Переменные в сообщениях могут быть зелеными или желтыми.
+
+# Сообщения используют формат MiniMessage в нестрогом режиме.
+# Дополнительную информацию о MiniMessage можно найти здесь:
+# https://docs.adventure.kyori.net/minimessage/format.html
+
+language-test:
+  invalid-language: "<red>Целевой объект не имеет допустимого языка.</red>"
+  language-code: "<green>Код языка: <gray>{language_code}</gray></green>"
+  java-locale: "<green>Локаль Java: <gray>{java_locale}</gray></green>"
+  message: "<green>Тест сообщения</green>"
+  broadcast: "<bold><green>Тест рассылки</green></bold>"
+  action-bar: "<green>Тест Action Bar</green>"
+  sound:
+    sound: "minecraft:block.beacon.activate"
+    category: "master"
+    volume: 1.0
+    pitch: 1.0
+  title:
+    title: "<green>Тест заголовка</green>"
+    subtitle: "<green>Тест подзаголовка</green>"
+    fade-in: 20
+    stay: 20
+    fade-out: 20
+  complete: "<green>Тест языка завершен.</green>"
+
+error:
+  player-only: "<red>Эту команду может выполнить только игрок.</red>"
+  console-only: "<red>Эту команду можно выполнить только в консоли сервера.</red>"
+  invalid-held-item: "<red>Вы должны держать допустимый предмет, чтобы использовать эту команду.</red>"
+  invalid-world: "<red>Вы должны находиться в допустимом мире, чтобы выполнить эту команду.</red>"
+  world-required: "<red>Сервер должен иметь хотя бы один мир для использования этой команды.</red>"
+  no-permission: "<red>Отсутствует разрешение: <gray>{permission}</gray>.</red>"
+  invalid-target: "<red><gray>{target}</gray> не в сети или не существует.</red>"
+
+command: # 4b
+  global-gamerule:
+    unknown-gamerule: "<red>Неизвестный тип gamerule <gray>{value}</gray>.</red>"
+    list-title: "<white><bold>Значения Game Rule для <gray>{rule}</gray>:</bold></white>"
+    list-line-format: "<gray><bold>{world}:</bold></gray> <white>{value}</white>"
+    success-count: "<green>Успешно изменено правило игры <gray>{rule}</gray> на значение <gray>{value}</gray> в <gray>{count}</gray> мирах.</green>"
+    failure-count: "<red>Не удалось изменить правило игры <gray>{rule}</gray> в <gray>{count}</gray> мирах.</red>"
+
+  debug-event:
+    invalid-priority: "<red>Неизвестный тип EventPriority <gray>{value}</gray>.</red>"
+    invalid-event-class: "<red>Неизвестный или недопустимый класс события <gray>{value}</gray>.</red>"
+    reflection-error: "<red>Не удалось отладить это событие. Проверьте консоль сервера на наличие ошибок.</red>"
+    results-title: "<white>Результаты отладки для события <gray>{event}</gray> и приоритета <gray>{priority}</gray>:</white>"
+    results-none: "<red>Событие <gray>{event}</gray> не имеет ни одного прослушивателя с приоритетом <gray>{priority}</gray>.</red>"
+
+  blueslimecore:
+    help:
+      title: "<white><bold>Команды BlueSlimeCore:</bold></white>"
+      command-list:
+        - "<aqua>/bscore help</aqua><gray>: Показать список команд.</gray>"
+        - "<aqua>/bscore reload</aqua><gray>: Перезагрузить файлы конфигурации для BlueSlimeCore.</gray>"
+        - "<aqua>/bscore language-test [игрок]</aqua><gray>: Отправить тестовые сообщения на языке."
+        - "<aqua>/debug-event</aqua><gray>: Показать информацию о классах, слушающих событие (только консоль)</gray>"
+        - "<aqua>/global-gamerule</aqua><gray>: Изменить правило игры для каждого мира на сервере.</gray>"
+        - "<aqua>/item-info</aqua><gray>: Показать информацию о материале и повреждениях предмета.</gray>"
+        - "<aqua>/item-to-base64</aqua><gray>: Преобразовать предмет в двоичную строку base64.</gray>"
+        - "<aqua>/item-to-nbt</aqua><gray>: Преобразовать предмет в его формат NBT.</gray>"
+        - "<aqua>/item-to-yml</aqua><gray>: Преобразовать предмет в сериализованный формат YAML для Bukkit.</gray>"
+        - ""
+    reload-success: "<green>Файл конфигурации успешно перезагружен</green>"
+
+  item-info:
+    modern:
+      - ""
+      - "<white><bold>XMaterial:</bold></aqua> <gray>{xmaterial}</gray>"
+      - "<white><bold>Материал Bukkit:</bold></aqua> <gray>{material}</gray>"
+      - "<white><bold>Ванильный ID:</bold></aqua> <gray>{vanilla}</gray>"
+    legacy:
+      - ""
+      - "<aqua><bold>Устаревший ID:</bold></aqua> <gray>{material_id}</gray>"
+      - "<aqua><bold>Устаревшие данные:</bold></aqua> <gray>{data}</gray>"

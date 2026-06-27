@@ -1,0 +1,71 @@
+messages:
+  # Non-removable lines.
+  # If you delete the line, a default English localization will be applied.
+  only-for-players: '&cЭта команда предназначена только для игроков.'
+  chat-not-found: '&cПодходящий чат не найден. Вы не можете отправить сообщение.'
+  reload: '&aConfig успешно перезагружен!'
+  no-permission: '&cУ вас нет разрешения.'
+  spy-on: '&aВы включили режим шпиона-.'
+  spy-off: '&cВы отключили шпион-режим.'
+  cooldown: '&cПодождите {cooldown} секунд, прежде чем снова отправить сообщение в этот чат.'
+  not-enough-money: '&cВам нужно {money} денег, чтобы отправить сообщение в этом чате.'
+
+  clearchat-command:
+    usage: '&cИспользование: /{label} [all]'
+    clear-chat-for-all: '&aЧат очищен {player}.'
+    clear-chat-for-yourself: '&aЧат очищен.'
+
+  msg-command:
+    usage: '&cUsage: /{label} <игрок> <сообщение>'
+    player-not-found: '&cИгрок не найден.'
+    cannot-message-yourself: '&cВы не можете отправлять сообщения сами себе.'
+
+  reply-command:
+    usage: '&cUsage: /{label} <сообщение>'
+    target-not-found: '&cИгрок не найден.'
+
+  ignore-command:
+    usage: '&cUsage: /{label} <игрок>'
+    player-not-found: '&cИгрок не найден.'
+    ignore-list: '&eТеперь вы игнорируете: &6{players}.'
+    ignore-list-delimiter: '&8, &6'
+    add-ignore: '&cТеперь вы игнорируете игрока {player}.'
+    remove-ignore: '&aВы больше не игнорируете игрока {player}.'
+    cannot-ignore-yourself: '&cВы не можете игнорировать себя.'
+
+  swears-command:
+    usage: '&cИспользование: /{label} добавить <слово>'
+    add-word: '&aВы добавили слово {word} в белый список.'
+
+  chat-command:
+    usage: '&cИспользование: /{label} <чат>'
+    chat-not-found: '&cЧат с таким именем не найден.'
+    chat-switched: '&aВы переключились на чат "{chat}".'
+    no-chat-permission: '&cУ вас нет разрешения на этот чат.'
+
+  prefix-command:
+    usage: '&cUsage: /{label} <player> <<prefix>|clear>'
+    no-permissions-others: '&cУ вас нет прав на изменение префиксов других игроков.'
+    player-not-found: '&cИгрок не найден.'
+    length-limit-min: 'Префикс &c не может быть короче {limit} символов.'
+    length-limit-max: 'Префикс &c не может быть длиннее {limit} символов.'
+    prefix-clear: '&aВы очистили префикс {player}.'
+    prefix-set: '&aВы установили префикс &r{prefix} &aдля игрока {player}.'
+
+  suffix-command:
+    usage: '&cUsage: /{label} <player> <<suffix>|clear>'
+    no-permissions-others: '&cУ вас нет прав на изменение суффиксов других игроков.'
+    player-not-found: '&cИгрок не найден.'
+    length-limit-min: 'Суффикс &c не может быть короче {limit} символов.'
+    length-limit-max: '&cSuffix не может быть длиннее {limit} символов.'
+    prefix-clear: '&aВы очистили суффикс {player}.'
+    prefix-set: '&aВы установили суффикс &r{suffix} &aдля игрока {player}.'
+
+  # Removable lines.
+  # Delete the line to disable message.
+  advertisement-found: 'В вашем сообщении обнаружена реклама &c.'
+  no-recipients: '&cНикто вас не слышал.'
+  caps-found: 'В вашем сообщении обнаружено злоупотребление &cCaps.'
+  swear-found: '&cВ вашем сообщении обнаружена нецензурная брань.'
+
+# 08GVuTfUxsjYuhbYeYilEPabfmURreVQIbHg2Q1PpziAEVeocfGl2w9rbf

@@ -1,0 +1,108 @@
+menu_title: '&0Информация'
+open_command: info
+size: 53
+items: 
+  'vk':
+    material: diamond_chestplate
+    slot: 20
+    hide_attributes: true
+    display_name: '&6Группа Вконтакте'
+    lore:
+    - ''
+    - '&fЕсли вы хотите получать новости о нашем сервере вы можете'
+    - '&fПодписаться на нашу группу в Вк'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fВК - &6Укажите здесь свою ссылку на ВК(DeluxeMenus/gui_menus/info.yml)'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fВК - &6Укажите здесь свою ссылку на ВК(DeluxeMenus/gui_menus/info.yml)'
+    - '[message] '
+    - '[close]'
+  'faq':
+    material: book
+    slot: 22
+    hide_attributes: true
+    display_name: '&6Где можно посмотреть видео о сервере'
+    lore:
+    - ''
+    - '&fВы можете найти контент по нашему серверу на'
+    - '&fTikTok или YouTube shorts. Канал - <<Ваш канал>>'
+    - ''
+  'admins':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdkOTc3ZTI4ODlhMWY1MGJiYjIzZDQyMjI3NWFiOWRhYTNjMTUwYzg5ODMxZTc5ODRiNDliNDA5ZGIwNjcifX19
+    slot: 24
+    display_name: '&6Поддержка'
+    lore:
+    - ''
+    - '&fЕсли у вас возникла проблема вы можете'
+    - '&fНаписать нам в группу вк или сообщить'
+    - '&fо проблеме в дискорде'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДискорд сервера: нет'
+    - '[message] '
+    - '[close]'
+    right_click_commands:
+    - '[message] '
+    - '[message] &8&l| &fДискорд сервера: нет'
+    - '[message] ' # 12M
+    - '[close]'
+  'fill_frame':
+    material: light_gray_stained_glass_pane
+    display_name: '&r'
+    priority: 2
+    slots:
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 47
+    - 51
+  'close':
+    material: red_stained_glass_pane
+    display_name: '&c✖'
+    priority: 2
+    slots:
+    - 45
+    - 53
+    left_click_commands:
+    - '[close]'
+    right_click_commands:
+    - '[close]'
+  'backpage':
+    material: orange_stained_glass_pane
+    display_name: '&6&l<<'
+    priority: 2
+    slots:
+    - 46
+    - 52
+    left_click_commands:
+    - '[openguimenu] menu'
+    right_click_commands:
+    - '[openguimenu] menu'
+  'donate':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODM4MWM1MjlkNTJlMDNjZDc0YzNiZjM4YmI2YmEzZmRlMTMzN2FlOWJmNTAzMzJmYWE4ODllMGEyOGU4MDgxZiJ9fX0=
+    slot: 49
+    display_name: '&6Список привилегий'
+    lore:
+    - ''
+    - '&fВ данном меню Вы сможете просмотреть все доступные'
+    - '&fПривилегии которые есть на сервере'
+    - ''
+    - '&e● &eНажми, чтобы открыть'
+    left_click_commands:
+    - '[openguimenu] donate'
+    right_click_commands:
+    - '[openguimenu] donate'

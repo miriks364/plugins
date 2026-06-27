@@ -1,0 +1,7 @@
+id: default_menu
+title: '#FB9C08рублевого кейса'
+size: 9
+update-rate: 999
+config:
+  version: 1
+  type: CASE_MENU

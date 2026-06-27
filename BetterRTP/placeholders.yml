@@ -1,0 +1,41 @@
+betterrtp_count: Получить общее количество выполненных rtp
+betterrtp_cooldown: Получить время до перезарядки в текущем мире
+betterrtp_cooldown_<world_name>: Получить время до перезарядки в указанном мире
+betterrtp_cooldowntime: Получить оставшееся время до перезарядки в текущем мире
+betterrtp_cooldowntime_<world_name>: Получить оставшееся время до перезарядки в указанном
+  мире
+betterrtp_canrtp: Получить причину или ответ 'да', если игрок может использовать rtp
+  в текущем мире
+betterrtp_canrtp_<world_name>: Получить причину или ответ 'да', если игрок может использовать
+  rtp в указанном мире
+betterrtp_canrtpcooldown: Узнать, может ли игрок использовать rtp, основываясь только
+  на перезарядке
+betterrtp_canrtpcooldown_<world_name>: Узнать, может ли игрок использовать rtp, основываясь
+  только на перезарядке для этого мира
+betterrtp_canrtpprice: Узнать, может ли игрок использовать rtp, основываясь только
+  на его банковском счете
+betterrtp_canrtpprice_<world_name>: Узнать, может ли игрок использовать rtp, основываясь
+  только на его банковском счете для этого мира
+betterrtp_canrtphunger: Узнать, может ли игрок использовать rtp, основываясь только
+  на его уровне голода
+betterrtp_canrtphunger_<world_name>: Узнать, может ли игрок использовать rtp, основываясь
+  только на его уровне голода для этого мира
+betterrtp_price: Узнать стоимость использования rtp в текущем мире
+betterrtp_price_<world_name>: Узнать стоимость использования rtp в указанном мире
+Config:
+  TimeFormat:
+    Days: '{0} День(дней)'
+    Hours: '{0} Час(ов)'
+    Minutes: '{0} Мин(ут)'
+    Seconds: '{0} Сек(унд)'
+    ZeroAll: Нету
+    Infinite: Бесконечность
+    Separator:
+      Middle: ', '
+      Last: ' и '
+  CanRTP:
+    Success: '&aДа'
+    NoPermission: '&cНет разрешения'
+    Cooldown: '&fПерезаряжается'
+    Price: '&cНет. &7Причина: &eНет денег'
+    Hunger: '&cНет. &7Причина: &3Голод'

@@ -1,0 +1,22 @@
+location: spawn:-22.586:55.850:-3.444
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&7Обычный приват'
+    height: 0.3
+  - content: '&fДля &aполучения&f привата нужно'
+    height: 0.3
+  - content: '&aвскопать &fэту руду с &aшёлковым'
+    height: 0.3
+  - content: '&aкосанием &fи поставить её'
+    height: 0.3
+  - content: 'Владелец: &a%player_name%'
+    height: 0.3
+  - content: 'Радиус: &b8'
+    height: 0.3
+  actions: {}

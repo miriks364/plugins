@@ -1,0 +1,154 @@
+items:
+  TOTEM_OF_UNDYING:
+    group: totem_of_undying
+    chance: 10.0
+    index: 5
+    material:
+      id: TOTEM_OF_UNDYING
+      display-name: '&fТотем #FB9C08бессмертия &7(x1)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% totem_of_undying 1'
+    alternative-actions: []
+  GOLDEN_APPLE:
+    group: golden_apple
+    chance: 10.0
+    index: 6
+    material:
+      id: GOLDEN_APPLE
+      display-name: '&fЗолотые #FB9C08яблоки &7(x16)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% golden_apple 16'
+    alternative-actions: []
+  GOLDEN_CARROT:
+    group: golden_carrot
+    chance: 10.0
+    index: 2
+    material:
+      id: GOLDEN_CARROT
+      display-name: '&fЗолотая #FB9C08морковь &7(x32)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% golden_carrot 32'
+    alternative-actions: []
+  E_GOLDEN_APPLE:
+    group: e_golden_apple
+    chance: 10.0
+    index: 10
+    material:
+      id: GOLDEN_APPLE
+      display-name: '&fЗолотое #FB9C08зачарованное &fяблоко &7(x1)'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% enchanted_golden_apple 1'
+    alternative-actions: []
+  ENDER_PEARL:
+    group: ender_pearl
+    chance: 10.0
+    index: 4
+    material:
+      id: ENDER_PEARL
+      display-name: '&fЭндер #FB9C08жемчуг &7(x32)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% ender_pearl 32'
+    alternative-actions: []
+  SPAWNER:
+    group: spawner
+    chance: 10.0
+    index: 8
+    material:
+      id: SPAWNER
+      display-name: '&fРассадник #FB9C08мобов &7(x1)'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% spawner 1'
+    alternative-actions: []
+  EXPERIENCE_BOTTLE:
+    group: experience_bottle
+    chance: 10.0
+    index: 3
+    material:
+      id: EXPERIENCE_BOTTLE
+      display-name: '&fПузырьки #FB9C08опыта &7(x64)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% experience_bottle 64'
+    alternative-actions: []
+  FEATHER:
+    group: feather
+    chance: 10.0
+    index: 7
+    material:
+      id: FEATHER
+      display-name: '&fУникальное #FB9C08пёрышко &7(x1)'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] leave give %player% l-1'
+    alternative-actions: []
+  END_CRYSTAL:
+    group: end_crystal
+    chance: 10.0
+    index: 1
+    material:
+      id: END_CRYSTAL
+      display-name: '&fКристаллы #FB9C08энда &7(x8)'
+      enchanted: false
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% end_crystal 4'
+    alternative-actions: []
+  FIREWORK_ROCKET:
+    group: firework_rocket
+    chance: 10.0
+    index: 9
+    material:
+      id: FIREWORK_ROCKET
+      display-name: '&fФейерверки &7(x16)'
+      enchanted: true
+      lore: []
+      model-data: -1
+      rgb: []
+    give-type: ONE
+    actions:
+    - '[command] give %player% firework_rocket 16'
+    alternative-actions: []
+config:
+  version: 1
+  type: CASE_ITEMS

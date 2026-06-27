@@ -1,0 +1,110 @@
+menu-title: '&0&m|=            &r Квесты &0&m             =|'
+menu-rows: 5
+
+week-slots:
+  slots: '20,21,23,24'
+
+menu:
+  '40':
+    item:
+      material: conduit
+      name: '&3&m|=                       =|'
+      lore:
+        - '&f  Вернуться назад'
+        - '&3&m|=                       =|'
+    actions:
+      - '[menu] {portal}'
+      - '[sound] {BLOCK_NOTE_BLOCK_CHIME:1:1}'
+  filler:
+    slots: fill
+    item:
+      material: air
+  0:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  1:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  9:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+  35:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  44:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  43:
+    slots: fill
+    item:
+      material: purple_stained_glass_pane
+      name: '&f'
+  7:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  8:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  17:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  27:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  36:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+  37:
+    slots: fill
+    item:
+      material: orange_stained_glass_pane
+      name: '&f'
+
+static-items:
+  week-item:
+    material: writable_book
+    name: '&e&m|=         &r &fНеделя &e%week% &e&m         =|'
+    lore:
+      - '       %status%'
+      - ''
+      - '  &7Нажмите, чтобы перейти  '
+      - '    &7ко квестам недели &e%week%  '
+      - '&e&m|=                                =|'
+  locked-week-item:
+    material: writable_book
+    name: '&e&m|=         &r &fНеделя &e%week% &e&m         =|'
+    lore:
+      - '       %status%'
+      - ''
+      - '  &7Дождитесь недели &e%week%  '
+      - '   &7для доступа ко квестам  '
+      - '&e&m|=                                =|'
+  requires-previous-completion-item:
+    material: writable_book
+    name: '&e&m|=         &r &fНеделя &e%week% &e&m         =|'
+    lore:
+      - '       %status%'
+      - ''
+      - '  &7Нажмите, чтобы перейти  '
+      - '    &7ко квестам недели &e%week%  '
+      - ''
+      - '&e&m|=                                =|'

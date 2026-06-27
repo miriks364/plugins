@@ -1,0 +1,124 @@
+# 
+# 
+# This is the messsages file.
+# You can change any messages that are in this file
+# 
+# If you want to reset a message back to the default,
+# delete the entire line the message is on and restart the server.
+#   
+#
+
+Prefix: '&7[&e&lHOSTING&d&lMINECRAFT&7]'
+
+Times:
+  Days: дней
+  Day: день
+  Hours: часов
+  Hour: час
+  Minutes: минут
+  Minute: минуту
+  Seconds: секунд
+  Second: секунду
+
+Commands:
+  NoPerms: '%prefix% &cУ вас нет разрешения на использование этой команды!'
+  Reload: '%prefix% &aПлагин перезагружен без ошибок!'
+  Balance:
+    Cubelets: '&aУ вас есть &6%cubelets_available% &aкейсов для открытия!'
+    Points: '&aУ вас есть &6%points_available% &aОчков добычи!'
+  Cubelets:
+    Give: '%prefix% &aПередано &e%amount%x %cubelet% &aигроку &e%player%'
+    Remove:
+      Removed: '%prefix% &aУдалено &e%amount%x %cubelet% &aу игрока &e%player%'
+      NoBalance: '%prefix% &6%player% &cне имеет &6%amount%x %cubelet%&c. Текущий баланс: &6%balance%'
+    Clear: '%prefix% &aКейсы игрока &6%player% &aочищены!'
+    Gift:
+      Yourself: '%prefix% &cВы не можете дарить кейсы сами себе!'
+      Gifted: '%prefix% &aПодарено &e%amount%x %cubelet% &aигроку &e%player%'
+      Received: '%prefix% &aПолучено &e%amount%x %cubelet% &aот игрока &e%player%'
+    GiveKey:
+      Give: '%prefix% &aПередано &e%amount%x %cubelet% ключей &aигроку &e%player%'
+      Received: '%prefix% &aПолучено &e%amount%x %cubelet% ключей'
+    Info:
+      NotHave: '%prefix% &6&l%player% &cне имеет ни одного кейса'
+      Have:
+        Header: '%prefix% &6&l%player% &aимеет следующие кейсы:'
+        List: ' &7- %cubelet% &7x%amount%'
+  Points:
+    Give: '%prefix% &aПередано &e%amount%x очков &aигроку &e%player%'
+    Set: '%prefix% &aУстановлено &e%amount%x очков &aигроку &e%player%'
+    Remove:
+      Removed: '%prefix% &aУдалено &e%amount%x очков &aу игрока &e%player%'
+      NoBalance: '%prefix% &6%player% &cне имеет &6%amount%x очков&c. Текущий баланс: &6%balance%'
+    Info: '%prefix% &6&l%player% &aимеет &6%amount% &aочков.'
+
+Cubelet:
+  LoginReminder:
+  - ''
+  - '&6У вас есть &6%amount% &aкейсов!'
+  - '&6Откройте их прямо сейчас'
+  - ''
+  BoxInUse:
+    Me: '&cВы уже открываете кейс здесь!'
+    Other: '&6%player% &cуже открывает кейс!'
+  Reward:
+    Broadcast: '%prefix% &6&l%player% &aОткрыл кейс&l %cubelet%&r и получил &l%reward%'
+    New:
+    - ''
+    - '%center%%cubelet_type%'
+    - '%center%&5Вы получили: &a%reward_name%'
+    - ''
+    Duplicate:
+    - ''
+    - '%center%Лут из кейса & %cubelet_type%'
+    - '%center%&5Вы нашли: &a%reward_name%'
+    - '%center%&5Редкость: %reward_rarity%'
+    - '%center%Награда за дубликат: &a%points% очков добычи'
+    - ''
+  NoCubelets:
+  - ''
+  - '&aПриобретайте кейсы на сайте &e&l(Вставьте сюда свой сайт plugins/acubelets/language/messages_en.yml)'
+  - ''
+
+Holograms:
+  CubeletAvailable:
+  - '&l&eУ вас есть ключ от кейса!'
+  - '&e&lКейсы'
+  - '&x&f&c&9&8&6&1⇄ 29р — 59р. ⇄'
+  - ''
+  - 'Позволяют &aполучить'
+  - 'случайный донат или'
+  - 'рандомные &6вещи(&9&lТолько на Axan Pro)'
+  - ''
+  - 'Приобрести кейсы можно на'
+  - '&x&f&c&9&8&6&1(Вставьте сюда свой сайт plugins/acubelets/language/messages_en.yml)'
+  NoCubeletAvailable:
+  - '&e&lКейсы'
+  - '&x&f&c&9&8&6&1⇄ 29р — 59р. ⇄'
+  - ''
+  - 'Позволяют &aполучить'
+  - 'случайный донат или'
+  - 'рандомные &6вещи(&9&lТолько на Axan Pro)'
+  - ''
+  - 'Приобрести кейсы можно на'
+  - '&x&f&c&9&8&6&1(Вставьте сюда свой сайт plugins/acubelets/language/messages_en.yml)'
+  Reward:
+    New:
+      Me:
+      - ''
+      - '&aВы получили'
+      - '&e&l%reward_name%'
+      - ''
+      - '%reward_icon%'
+      Other:
+      - ''
+      - '&a%player% получил'
+      - '&e&l%reward_name%'
+      - '&aПриобретайте кейсы на сайте &e&l(Вставьте сюда свой сайт plugins/acubelets/language/messages_en.yml)'
+      - '%reward_icon%'
+    Duplicate:
+    - '&b&lДУБЛИКАТ'
+    - '&6+%points% очков добычи'
+    - '&e&l%reward_name%'
+    - '&5Редкость: %reward_rarity%'
+    - '%reward_icon%'

@@ -1,0 +1,509 @@
+# PlayerWarps by Olzie-12
+# https://www.spigotmc.org/resources/66692/
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerwarps
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+# 
+# If you wish to remove a list completely from the configuration, don't remove it otherwise the configuration updater
+# will add it back to the config, and you'll be back to square one. To solve this, make sure you set the list to []
+# For example:
+# list: []
+# 
+# DO NOT TOUCH THIS!
+config-version: 212
+settings:
+  lang: ru_RU
+  debug: NONE
+  notify-update: false
+  download-update: true
+  metrics: false
+  main-command: warp
+  command-aliases:
+  - playerwarp
+  - warps
+  order: ALPHABETICAL
+  order-name:
+    HIGHEST_VISITS: Highest Visits
+    LOWEST_VISITS: Lowest Visits
+    ALPHABETICAL: По алфавиту
+    OLDEST_DATE: Oldest Date
+    NEWEST_DATE: Newest Date
+    RATES: Rates
+    RATES_AVERAGE: Rates Average
+    FAVOURITE_COUNT: Favourite Count
+    RANDOM: Random
+    SERVER: Server Warps
+  order-random-time: 86400
+  world-type:
+    end: '&dЭнд'
+    nether: '&cНижний мир'
+    overworld: '&aВерхний мир'
+  timer-display:
+    day: '%day%д '
+    days: '%day%д '
+    hour: '%hour%ч '
+    hours: '%hour%ч '
+    minute: '%minute%м '
+    minutes: '%minute%м '
+    second: '%second%с '
+    seconds: '%second%с '
+  offline-message-pending: false
+  empty-line-removed: true
+  format-locale: en
+  number-format-short: false
+  number-format-short-suffix:
+  - ''
+  - K
+  - M
+  - B
+  - T
+  - Q
+  - s
+  - S
+  number-format: '#,###.##'
+  number-format-decimal: '#,##0.00'
+  date-format: dd/MM/yyy
+  date-format-time: dd/MM/yyy HH:mm:ss
+  date-format-timezone: ''
+  pwarp-limit-specific: false
+  pwarp-limit-op: false
+  pwarp-only-use-names: false
+  pwarp-separate-worlds: false
+  pauction-separate-group-worlds: true
+  sub-commands:
+    desc-command: true
+    list-command: true
+    open-command: true
+    remove-command: true
+    set-command: true
+    teleport-command: true
+    amount-command: true
+    icon-command: true
+    category-command: true
+    rate-command: true
+    password-command: false
+    whitelist-command: false
+    lock-command: false
+    cost-command: false
+    rtp-command: false
+    reset-command: true
+    rename-command: true
+    setowner-command: true
+    ban-command: true
+    managers-command: true
+    favourite-command: true
+    info-command: true
+    help-command-name: help
+    desc-command-name: desc
+    list-command-name: list
+    open-command-name: open
+    remove-command-name: remove
+    set-command-name: set
+    teleport-command-name: ''
+    amount-command-name: amount
+    icon-command-name: icon
+    category-command-name: category
+    rate-command-name: rate
+    password-command-name: password
+    whitelist-command-name: whitelist
+    lock-command-name: lock
+    cost-command-name: cost
+    rtp-command-name: rtp
+    reset-command-name: reset
+    rename-command-name: rename
+    setowner-command-name: setowner
+    ban-command-name: ban
+    managers-command-name: managers
+    favourite-command-name: favourite
+    info-command-name: info
+    desc-command-syntax: '%prefix% &b/%label% %args-0% set/remove <warp> <desc>'
+    remove-command-syntax: '%prefix% &b/%label% %args-0% <warp>'
+    set-command-syntax: '%prefix% &b/%label% %args-0% <name> [owner]'
+    teleport-command-syntax: '%prefix% &b/%label% %args-0% <warp> [player]'
+    icon-command-syntax: '%prefix% &b/%label% %args-0% set/remove <warp> [material]'
+    category-command-syntax: '%prefix% &b/%label% %args-0% set/remove/list <warp>
+      [category]'
+    rate-command-syntax: '%prefix% &b/%label% %args-0% <warp> <rate> <description>'
+    password-command-syntax: '%prefix% &b/%label% %args-0% set/remove <warp> <password>'
+    whitelist-command-syntax: '%prefix% &b/%label% %args-0% set/remove/list/enable
+      <warp> [player]'
+    lock-command-syntax: '%prefix% &b/%label% %args-0% <warp>'
+    cost-command-syntax: '%prefix% &b/%label% %args-0% set/remove <warp> <cost>'
+    reset-command-syntax: '%prefix% &b/%label% %args-0% <warp>'
+    rename-command-syntax: '%prefix% &b/%label% %args-0% <warp> <name>'
+    setowner-command-syntax: '%prefix% &b/%label% %args-0% <warp> <player>'
+    ban-command-syntax: '%prefix% &b/%label% %args-0% set/remove/list <warp> [player]
+      [time] [reason]'
+    managers-command-syntax: '%prefix% &b/%label% %args-0% set/remove/list <warp>
+      [player]'
+    favourite-command-syntax: '%prefix% &b/%label% %args-0% <warp>'
+    removeall-command-syntax: '%prefix% &b/%label% %args-0% <player>'
+    addwarps-command-syntax: '%prefix% &b/%label% %args-0% <player> <amount>'
+    dbexec-command-syntax: '%prefix% &b/%label% %args-0% <query>'
+    set-command-reason: You cannot set warps with a space!
+    set-subcommand-name: set
+    remove-subcommand-name: remove
+    list-subcommand-name: list
+    accept-subcommand-name: accept
+    cancel-subcommand-name: cancel
+    enable-subcommand-name: enable
+    disable-subcommand-name: disable
+    set-command-permission: false
+    open-command-permission: false
+  database:
+    convert: false
+    use-is-valid: true
+    sqlite:
+      backups:
+        enabled: true
+        maximum: 10
+    mysql:
+      enabled: false
+      close: false
+      server-name: ''
+      pending-warp-timeout: 3
+      teleport-delay: 20
+      hostname: spigotmc.org
+      port: 3306
+      database: PlayerWarps
+      username: root
+      password: root
+      arguments: ?characterEncoding=utf8&useSSL=true
+    refresh-time: 60
+  icon:
+    icon-set-item-in-hand: true
+    blacklisted-items:
+    - AIR
+    hidden-attributes:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+    - HIDE_DESTROYS
+    - HIDE_PLACED_ON
+    - HIDE_POTION_EFFECTS
+  set:
+    confirmation: false
+    confirmation-expire-time: 10
+    min-warp-name-chars: 1
+    max-warp-name-chars: 10
+    blacklisted-names:
+    - olzieisbad
+    display-space: _
+    cooldown: 5
+    disabled-worlds:
+    - world_nether
+    automatically-lock: false
+    commands: []
+    renting:
+      enabled: false
+      renting-price: 500
+      renting-ranks-price: {}
+      time: 1
+      time-reminding:
+      - 24
+      - 12
+      - 6
+      - 1
+      restricted-players:
+      - 5ca251ab-589d-4f04-8f0c-28404d0686b0
+      restricted-categories:
+      - ''
+      restricted-worlds:
+      - ''
+      placeholder-condition:
+        enabled: false
+        placeholder: '%pw_warp_name_%warp%_locked%'
+        condition: ==
+        value: 'false'
+    economy:
+      set-price: -1
+      set-ranks-price: {}
+      items:
+        name: ''
+        material: DIAMOND
+        data: 0
+        lore: []
+        amount: -1
+      price-free-limit: -1
+      free-ranks-limit: {}
+    sign:
+      enabled: false
+      lines:
+      - '[pwarp]'
+      - '%warp%'
+      finished-lines:
+      - '&b&lPLAYER WARP'
+      - '&d%warp_display%'
+      teleport-offset: 1
+  remove:
+    confirmation: false
+    confirmation-expire-time: 10
+    refund-player: true
+    commands: []
+    purge:
+      enabled: false
+      time: 30
+      restricted-players:
+      - 5ca251ab-589d-4f04-8f0c-28404d0686b0
+      restricted-categories:
+      - ''
+      restricted-worlds:
+      - ''
+      placeholder-condition:
+        enabled: false
+        placeholder: '%pw_warp_name_%warp%_locked%'
+        condition: ==
+        value: 'false'
+      commands:
+      - '[server] pwarp remove %warp%'
+      - '[server<delay=3>] pwarp remove %warp%'
+    remove-days:
+      enabled: false
+      time: 30
+      restricted-players:
+      - 5ca251ab-589d-4f04-8f0c-28404d0686b0
+      restricted-categories:
+      - ''
+      restricted-worlds:
+      - ''
+      placeholder-condition:
+        enabled: false
+        placeholder: '%pw_warp_name_%warp%_locked%'
+        condition: ==
+        value: 'false'
+      commands: []
+    limit-purge:
+      enabled: false
+    world-purge:
+      enabled: false
+      restricted-worlds:
+      - warp_world
+  teleport:
+    confirmation: false
+    confirm-placeholder-condition:
+      enabled: false
+      placeholder: '%pw_warp_name_%warp%_cost%'
+      condition: '>'
+      value: '10'
+    confirmation-expire-time: 10
+    unsafe-block: true
+    blocks-down-check: 1
+    unsafe-y-level: true
+    unsafe-blocks:
+    - STATIONARY_LAVA
+    - AIR
+    - MAGMA
+    unsafe-blocks-air:
+    - AIR
+    - CAVE_AIR
+    - VOID_AIR
+    time-expire-unsafe: 3
+    protect-boost-visits: true
+    visits-cooldown: 60
+    visits-placeholder-condition:
+      enabled: false
+      placeholder: '%statistic_hours_played%'
+      condition: '>'
+      value: '9'
+    visits-purge: -1
+    visit-purge-reset: false
+    teleport-wait: 3
+    specific-wait: false
+    specific-wait-list:
+    - ''
+    teleport-ranks-wait: {}
+    cooldown: 5
+    specific-cooldown: false
+    specific-cooldown-list:
+    - ''
+    reverse: false
+    same-world: false
+    keep-passenger: false
+    keep-vehicles: false
+    keep-vehicle-passenger: false
+    disabled-worlds: []
+    commands: []
+    password:
+      min-warp-pass-chars: 1
+      max-warp-pass-chars: 15
+      password-expire-time: 20
+      password-owner-bypass: true
+    particles:
+      particle-teleport: none
+      particle-count: 2
+      particle-only-player: true
+    sounds:
+      sound-teleport: none
+      volume-teleport: 1.0
+      pitch-teleport: 1.0
+    economy:
+      teleport-price: -1
+      teleport-ranks-price: {}
+      items:
+        name: ''
+        material: DIAMOND
+        data: 0
+        lore: []
+        amount: -1
+      give-to-owner: true
+      percentage-cut: -1
+      owner-pay: false
+      bypass-give-to-owner-pay: true
+      pay-once: false
+      pay-once-time: -1
+      max-cost: -1
+      max-ranks-cost: {}
+      min-cost: -1
+      min-ranks-cost: {}
+    sign:
+      enabled: false
+      lines:
+      - '[teleport]'
+      - '%warp%'
+      finished-lines:
+      - '&b&lTELEPORT WARP'
+      - '&d%warp_display%'
+  ban:
+    min-ban-reason-chars: -1
+    max-ban-reason-chars: 50
+    characters-per-line: 15
+    wrap-long-words: false
+  desc:
+    min-warp-desc-chars: 1
+    max-warp-desc-chars: 50
+    characters-per-line: 15
+    wrap-long-words: false
+    first-prefix: ''
+    line-prefix: ''
+    blacklisted-desc:
+    - bad
+  rate:
+    max-rates: 5
+    owner-rate: false
+    min-rate-desc-chars: 1
+    max-rate-desc-chars: 50
+    characters-per-line: 15
+    wrap-long-words: false
+    rate-cooldown: -1
+    rate-once: false
+    placeholder-condition:
+      enabled: false
+      placeholder: '%vault_eco_balance%'
+      condition: '>'
+      value: '49'
+    rate-rewards-owner:
+      '1':
+        required-amount: 50
+        maximum-amount: -1
+        allowed-ratings:
+        - 4
+        - 5
+        commands: []
+    rate-rewards-rater:
+      '1':
+        required-amount: 50
+        maximum-amount: -1
+        allowed-ratings:
+        - 4
+        - 5
+        commands: []
+  reset:
+    reset-cost: -1
+  rename:
+    rename-cost: -1
+  sponsor:
+    sponsor-cooldown: 3600
+    sponsor-per-player: 1
+  setowner:
+    confirmation: false
+    confirmation-expire-time: 60
+  category:
+    max-categories: -1
+  list:
+    page-length: 10
+  dangerous-ignore-update-inventory: false
+  wait-chat-event-priority: HIGHEST
+Config:
+  mysql_database:
+    enabled: false
+    host: localhost
+    port: 3306
+    username: root
+    password: root
+    database: database
+  nbt_alternative_data_save: false
+  claim_kit_short_command: false
+  inventory_pages_names:
+    '1': '&9Киты'
+    '2': '&bVIP Киты'
+  preview_inventory_requires_permission: false
+  player_data_save_time: 300
+  update_notify: true
+  preview_inventory_back_item_slot: 45
+  previewInventorySize: 54
+  drop_items_if_full_inventory: false
+  commands_before_items: false
+  close_inventory_on_claim: false
+  hide_kits_with_permissions: false
+  kit_page_sound: BLOCK_LAVA_POP;10;1
+  kit_error_sound: BLOCK_NOTE_BLOCK_PLING;10;0.1
+  kit_claim_sound: ENTITY_PLAYER_LEVELUP;10;1.5
+  kit_preview_back_item: true
+  kit_preview: true
+Messages:
+  prefix: "&f[&aКиты&f] "
+  noPermissions: "&cУ вас нет прав на это."
+  commandCreateError: "&cИспользуйте: &7/kit create <name>"
+  commandDeleteError: "&cИспользуйте: &7/kit delete <name>"
+  commandClaimError: "&cИспользуйте: &7/kit claim <kit>"
+  commandGiveError: "&cИспользуйте: &7/kit give <kit> <player>"
+  commandEditError: "&cИспользуйте: &7/kit edit <kit>"
+  commandPreviewError: "&cИспользуйте: &7/kit preview <kit>"
+  commandOpenError: "&cИспользуйте: &7/kit open <player> <page>"
+  kitAlreadyExists: "&cНабор &7%name% &cуже существует в конфигурации."
+  kitDoesNotExists: "&cНабор &7%name% &cне существует."
+  inventoryEmpty: "&cДля создания набора необходимо хотя бы один предмет в инвентаре."
+  kitCreated: "&aНабор &7%name% &aуспешно создан."
+  kitRemoved: "&aНабор &7%name% &aуспешно удален."
+  kitReceived: "&aВы получили набор &7%name%&a."
+  configReload: "&aКонфигурация перезагружена."
+  seconds: 'с'
+  minutes: 'м'
+  hours: 'ч'
+  days: 'д'
+  cooldownPlaceholderReady: "&a&lГотово!"
+  cooldownError: "&cВам нужно подождать &7%time% &c, чтобы снова получить этот набор."
+  kitNoPermissions: "&cУ вас нет прав на получение этого набора."
+  kitInCooldownLore:
+    - "&cВам нужно подождать &7%time%"
+    - "&c, чтобы снова получить этот набор."
+  commandList: "&6&lСписок наборов"
+  commandListKit: "&6%number% &8» &a%kit%"
+  commandListKitNoPermissions: "&6%number% &8» &c%kit% &7(Нет прав)"
+  commandListKitInCooldown: "&6%number% &8» &c%kit% &7(Перезарядка: &8%time%&7)"
+  commandListKitOneTime: "&6%number% &8» &c%kit% &7(Уже получено)"
+  noSpaceError: "&cВ вашем инвентаре недостаточно места."
+  materialNameError: "&cОшибка в конфигурации. Материал: &7&l%material% &cнедоступен для вашей версии Minecraft."
+  oneTimeError: "&cВы не можете получить этот набор снова."
+  kitOneTimeLore:
+    - "&cВы не можете получить этот набор снова."
+  previewInventoryName: "&9Просмотр набора"
+  backItemName: "&7Назад"
+  playerNotOnline: "&cИгрок &7%player% &cне в сети."
+  kitGive: "&aНабор &7%kit% &aвыдан игроку &e%player%&a!"
+  noMoneyError: "&cУ вас недостаточно денег для получения этого набора. &8(&a$&c%current_money%&7/&a$&c%required_money%&8)"
+  moneyInventoryName: "&9Подтверждение покупки набора"
+  moneyInventoryYes: "&a&lДА"
+  moneyInventoryNo: "&c&lНЕТ"
+  moneyInventoryConfirmationName: "&6Вы уверены?"
+  moneyInventoryConfirmationLore:
+    - "&7Это будет стоить вам: &a$%price%"
+  kitInventoryOpen: "&aОткрытие инвентаря наборов для &e%player%&a."
+  errorPage: "&cВведите правильную страницу."
+  commandResetError: "&cИспользуйте: &7/kit reset <kit> <player>"
+  kitResetCorrect: "&aНабор &7%kit% &aсброшен для &7%player%&a!"
+  kitResetFail: "&cНе удалось сбросить набор &7%kit% &cдля &7%player%&c!"
+  noPreviewError: "&cДля этого набора нечего просматривать."
+  cantPreviewError: "&cВы не можете просмотреть этот набор."
+
+# 08GWuWfUxDjUuebkekiLEdaNfuUorOVWITHc2s1ZpqiHETeMcVGM2G9zbP

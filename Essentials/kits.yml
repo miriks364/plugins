@@ -1,0 +1,250 @@
+kits:
+  tools:
+    delay: 10
+    items:
+    - stonesword 1
+    - stoneshovel 1
+    - stonepickaxe 1
+    - stoneaxe 1
+  dtools:
+    delay: 600
+    items:
+    - dpickaxe 1 efficiency:1 durability:1 fortune:1 name:&4Gigadrill lore:The_drill_that_&npierces|the_heavens
+    - dshovel 1 digspeed:3 name:Dwarf lore:Diggy|Diggy|Hole
+    - lhelm 1 color:255,255,255 name:Top_Hat lore:Good_day,_Good_day
+    - daxe:780 1
+    - /broadcast {USERNAME} just got some fancy tools!
+  notch:
+    delay: 6000
+    items:
+    - playerhead 1 player:Notch
+  color:
+    delay: 6000
+    items:
+    - writtenbook 1 title:&4Book_&9o_&6Colors author:KHobbits lore:Ingame_color_codes
+      book:Colors
+  firework:
+    delay: 6000
+    items:
+    - fireworkrocket 1 name:Angry_Creeper color:red fade:green type:creeper power:1
+    - fireworkrocket 1 name:Starry_Night color:yellow,orange fade:blue type:star effect:trail,twinkle
+      power:1
+    - fireworkrocket 2 name:Solar_Wind color:yellow,orange fade:red shape:large effect:twinkle
+      color:yellow,orange fade:red shape:ball effect:trail color:red,purple fade:pink
+      shape:star effect:trail power:1
+  start:
+    delay: 3600
+    items:
+    - wooden_sword 1 durability:1
+    - wooden_axe 1
+    - shield 1 basecolor:16383998
+    - bread 8
+    - apple 12
+    - chest 1
+    - furnace 1
+    - oak_log 4
+    - ender_chest 1
+    - wheat_seeds 6
+    - stone_bricks 32
+    - glass 16
+    - birch_sign 6
+    - leather_boots 1 protection_environmental:1 durability:1 color:8439583
+    - leather_leggings 1 protection_environmental:1 durability:1 color:8439583
+    - leather_chestplate 1 protection_environmental:1 durability:1 color:8439583
+    - leather_helmet 1 durability:1 color:8439583
+  warrior:
+    delay: 86400
+    items:
+    - diamond_sword 1 mending:1 damage_all:3
+    - bow 1 arrow_damage:2 durability:1
+    - iron_axe 1
+    - iron_pickaxe 1
+    - iron_hoe 1
+    - cooked_beef 32
+    - ender_chest 4
+    - golden_apple 8
+    - totem_of_undying 1
+    - stone_bricks 64
+    - stone_bricks 64
+    - birch_log 64
+    - spruce_log 64
+    - oak_log 64
+    - glass 64
+    - glass 64
+    - iron_ingot 32
+    - arrow 64
+    - iron_boots 1 protection_environmental:2 durability:2
+    - iron_leggings 1 protection_environmental:2 durability:2
+    - iron_chestplate 1 protection_environmental:2 durability:2
+    - iron_helmet 1 protection_environmental:2 durability:2
+    - totem_of_undying 1
+  elite:
+    delay: 172800
+    items:
+    - diamond_sword 1 mending:1 damage_all:4 sweeping_edge:1 durability:1
+    - golden_apple 24
+    - bow 1 arrow_fire:1 arrow_damage:3 durability:2
+    - iron_pickaxe 1 dig_speed:3 loot_bonus_blocks:2 durability:2
+    - iron_axe 1 dig_speed:3 loot_bonus_blocks:2 durability:2
+    - iron_hoe 1 dig_speed:3 loot_bonus_blocks:2 durability:2
+    - cooked_cod 32
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - oak_log 64
+    - redstone_block 6
+    - tnt 32
+    - birch_log 64
+    - arrow 64
+    - iron_ingot 64
+    - gold_ingot 16
+    - ender_chest 8
+    - arrow 64
+    - totem_of_undying 1
+    - diamond 8
+    - iron_boots 1 depth_strider:3 mending:1 protection_environmental:4 thorns:2 durability:3
+    - iron_leggings 1 protection_environmental:4 thorns:2 durability:3
+    - iron_chestplate 1 protection_environmental:4 thorns:2 durability:3
+    - iron_helmet 1 mending:1 protection_environmental:4 oxygen:3 thorns:2 durability:3
+  titan:
+    delay: 345600
+    items:
+    - diamond_sword 1 fire_aspect:2 damage_all:5 sweeping_edge:2 durability:3
+    - bow 1 arrow_fire:1 mending:1 arrow_damage:4 durability:3
+    - diamond_pickaxe 1 dig_speed:3 loot_bonus_blocks:2 mending:1 durability:3
+    - diamond_axe 1 dig_speed:4 mending:1 durability:3
+    - diamond_shovel 1 dig_speed:4 silk_touch:1 durability:3
+    - enchanted_golden_apple 4
+    - golden_apple 16
+    - cooked_cod 32
+    - ender_pearl 16
+    - emerald 16
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - sea_pickle 12 # 13j
+    - gold_ingot 32
+    - diamond 32
+    - arrow 64
+    - ender_pearl 16
+    - chorus_fruit 32
+    - obsidian 16
+    - end_crystal 4
+    - diamond_boots 1 protection_fall:2 protection_environmental:2 durability:3
+    - diamond_leggings 1 protection_environmental:2 durability:3
+    - diamond_chestplate 1 protection_environmental:2 thorns:1 durability:3
+    - diamond_helmet 1 protection_environmental:2 oxygen:2 durability:3
+  legend:
+    delay: 345600
+    items:
+    - netherite_sword 1 fire_aspect:2 mending:1 damage_all:5 sweeping_edge:2 durability:3
+    - bow 1 arrow_fire:1 mending:1 arrow_damage:5 durability:3
+    - netherite_pickaxe 1 dig_speed:3 loot_bonus_blocks:2 mending:1 durability:3
+    - netherite_axe 1 dig_speed:4 mending:1 durability:3
+    - ender_pearl 16
+    - trident 1 channeling:1 impaling:3 loyalty:1 durability:3
+    - golden_apple 32
+    - enchanted_golden_apple 8
+    - chorus_fruit 64
+    - arrow 64
+    - diamond 64
+    - end_crystal 16
+    - cooked_cod 64
+    - gold_ingot 64
+    - gold_ingot 64
+    - emerald 32
+    - arrow 64
+    - netherite_shovel 1 dig_speed:4 silk_touch:1 durability:3
+    - obsidian 64
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - chorus_fruit 64
+    - diamond_boots 1 depth_strider:3 protection_fall:4 protection_environmental:4
+      durability:3
+    - diamond_leggings 1 protection_environmental:4 durability:3
+    - diamond_chestplate 1 protection_environmental:4 thorns:3 durability:3
+    - diamond_helmet 1 water_worker:1 protection_environmental:4 oxygen:3 durability:3
+  overlord:
+    delay: 345600
+    items:
+    - netherite_sword 1 fire_aspect:2 knockback:2 loot_bonus_mobs:3 mending:1 damage_all:5
+      sweeping_edge:3 durability:3
+    - trident 1 channeling:1 impaling:5 loyalty:2 mending:1 durability:3
+    - bow 1 arrow_fire:1 mending:1 arrow_damage:5 arrow_knockback:2 durability:3
+    - golden_apple 64
+    - enchanted_golden_apple 12
+    - chorus_fruit 64
+    - swiftness_potion 1
+    - long_regeneration_potion 1
+    - strength_potion 1
+    - chorus_fruit 64
+    - arrow 64
+    - arrow 64
+    - diamond 64
+    - netherite_ingot 2
+    - ender_pearl 16
+    - end_crystal 48
+    - arrow 64
+    - gold_ingot 64
+    - emerald 64
+    - obsidian 64
+    - obsidian 64
+    - arrow 64
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - netherite_boots 1 depth_strider:3 protection_fall:4 mending:1 protection_environmental:4
+      thorns:3 durability:3
+    - netherite_leggings 1 mending:1 protection_environmental:4 thorns:3 durability:3
+    - netherite_chestplate 1 mending:1 protection_environmental:4 thorns:3 durability:3
+    - netherite_helmet 1 water_worker:1 mending:1 protection_environmental:4 oxygen:3
+      thorns:3 durability:3
+  master:
+    delay: 345600
+    items:
+    - netherite_sword 1 damage_arthropods:5 fire_aspect:2 knockback:2 loot_bonus_mobs:3
+      mending:1 damage_all:5 damage_undead:5 sweeping_edge:3 durability:3
+    - netherite_pickaxe 1 dig_speed:5 loot_bonus_blocks:3 mending:1 durability:3
+    - netherite_hoe 1 dig_speed:5 loot_bonus_blocks:3 mending:1 durability:3
+    - netherite_shovel 1 dig_speed:5 loot_bonus_blocks:3 mending:1 silk_touch:1 durability:3
+    - fishing_rod 1 luck:3 lure:3 mending:1 durability:3
+    - netherite_axe 1 dig_speed:5 loot_bonus_blocks:3 mending:1 durability:3
+    - golden_apple 64
+    - totem_of_undying 1
+    - strong_strength_potion 1
+    - trident 1 channeling:1 impaling:5 loyalty:3 mending:1 riptide:3 durability:3
+    - trident 1 channeling:1 impaling:5 loyalty:3 mending:1 durability:3
+    - end_crystal 64
+    - diamond 64
+    - obsidian 64
+    - totem_of_undying 1
+    - chorus_fruit 64
+    - long_invisibility_potion 1
+    - netherite_ingot 4
+    - totem_of_undying 1
+    - totem_of_undying 1
+    - arrow 64
+    - totem_of_undying 1
+    - arrow 64
+    - enchanted_golden_apple 32
+    - strong_regeneration_potion 1
+    - beacon 1
+    - ender_pearl 16
+    - ender_pearl 16
+    - bow 1 arrow_fire:1 arrow_infinite:1 mending:1 arrow_damage:5 arrow_knockback:2
+      durability:3
+    - long_fire_resistance_potion 1
+    - gold_ingot 64
+    - chorus_fruit 64
+    - emerald 64
+    - strong_swiftness_potion 1
+    - netherite_boots 1 protection_explosions:4 depth_strider:3 protection_fall:4
+      protection_fire:4 mending:1 protection_environmental:4 thorns:3 durability:3
+    - netherite_leggings 1 protection_explosions:4 protection_fire:4 mending:1 protection_environmental:4
+      thorns:3 durability:3
+    - netherite_chestplate 1 protection_explosions:4 protection_fire:4 mending:1 protection_environmental:4
+      thorns:3 durability:3
+    - netherite_helmet 1 water_worker:1 protection_explosions:4 protection_fire:4
+      mending:1 protection_environmental:4 oxygen:3 thorns:3 durability:3

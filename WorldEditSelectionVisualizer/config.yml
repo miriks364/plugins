@@ -1,0 +1,94 @@
+# WorldEditSelectionVisualizer configuration
+
+# When enabled, if a new update is available it will display a message in the console on enable
+check-updates: true
+
+# You can edit the plugin messages here
+messages:
+  no-permissions: "&cУ вас нет прав на использование этой команды."
+  config-reloaded: "&a Конфигурация перезагружена."
+  selection-too-large: "&6Визуализатор работает только с выборками размером до %blocks% блоков."
+  visualizer-enabled: "&6Ваш визуализатор был &aвключен&6."
+  visualizer-disabled: "&6Ваш визуализатор был &cотключен&6."
+  visualizer-clipboard-enabled: "&6Визуализатор буфера обмена был &aвключен&6."
+  visualizer-clipboard-disabled: "&6Ваш визуализатор буфера обмена был &cотключен&6."
+  lock-enabled: "&6Блокировка источника буфера обмена теперь &aвключена &6в вашей текущей позиции. Используйте &3/wesv lock tp &6, чтобы вернуться в это положение."
+  lock-disabled: "&6Блокировка источника буфера обмена теперь &cdisabled&6."
+  lock-no-position: "&cБлокировка источника буфера обмена не включена&6."
+
+# When enabled, if a player disables the selection visualization and leaves the server, when he will
+# come back, the selection visualization will be still disabled until he activates it again with /wesv toggle.
+save-toggle: true
+
+# Delay in ticks when the WorldEdit selection and clipboard are updated.
+# This doesn't affect particles spawning and players performances.
+# The server impact is medium
+selection-update-interval: 20
+
+# When enabled, the particles are displayed only when holding the WorldEdit selection wand item (by default a wooden axe)
+# You can change the WorldEdit wand item in the WorldEdit configuration
+need-we-wand: false
+
+# When enabled, top and bottom particles will be displayed for cuboid selections
+cuboid-top-bottom: false
+
+# Settings for visualization
+# 'selection': текущий выбор WorldEdit # 'буфер обмена': The WorldEdit clipboard (when you use //copy or //schem load )
+# 'primary': Первичные точки выделения (границы области) # 'secondary': The secondary selection points
+# 'origin': Исходная точка выделения (позиция 1 для прямоугольного выделения и центр для эллипсоида/цилиндра) # 'fade-delay': The number of seconds before the particles disappears. You can set it to 0 to remove the fade delay
+#   'макс-выбор-размер' : The maximum size of a selection to be display. A big value (> 1000000) can cause important lags
+#   'points-distance': расстояние между каждой частицей. Чем выше это число, тем меньше частиц будет появляться # 'lines-gap' (secondary selection only): The distance between each particles lines on cuboid and polygon. The higher this number is, less particles will be spawn. Set it to 0 to remove cuboid lines
+#   'update-interval': задержка в тиках между появлением частиц. Это влияет на выступления игроков # 'view-distance':  The maximum distance in which players can see the particles. On 1.7.10 the particle distance is limited to 16 (Minecraft limitation)
+#   'частиц': тип частиц и данные. Данные могут быть цветом для красного камня, как в форме 'r,g,b' or a Material for block crack/item crack
+#     The particle types are available on https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+visualization:
+  selection:
+    fade-delay: 0
+    max-selection-size: 50000
+    primary:
+      points-distance: 1.0
+      update-interval: 12
+      view-distance: 64
+      particles:
+        type: "FLAME"
+        data: ""
+    secondary:
+      points-distance: 3.0
+      lines-gap: 5.0
+      update-interval: 18
+      view-distance: 32
+      particles:
+        type: "REDSTONE"
+        data: "RED"
+    origin:
+      update-interval: 15
+      view-distance: 64
+      particles:
+        type: "VILLAGER_HAPPY"
+        data: ""
+  clipboard:
+    fade-delay: 0
+    max-selection-size: 50000
+    primary:
+      points-distance: 1.0
+      update-interval: 12
+      view-distance: 64
+      particles:
+        type: "FLAME"
+        data: ""
+    secondary:
+      points-distance: 3.0
+      lines-gap: 5.0
+      update-interval: 18
+      view-distance: 32
+      particles:
+        type: "REDSTONE"
+        data: "BLUE"
+    origin:
+      update-interval: 15
+      view-distance: 64
+      particles:
+        type: "VILLAGER_HAPPY"
+        data: ""
+
+# 21TrhNsgkMwJhmoCrcvxRPnVsVHiebIYVOUB2l1ocNvBRrrxpBTy2H9Goo

@@ -1,0 +1,16 @@
+location: spawn:-6.5:54.5:-25.5
+enabled: true
+display-range: 48
+update-range: 48
+update-interval: 20
+facing: 0.0
+down-origin: false
+pages:
+- lines:
+  - content: '&eДобро пожаловать на сервер &e&lMine&d&lVibe'
+    height: 0.3
+  - content: '&bОбязательно осмотрите спавн!'
+    height: 0.3
+  - content: '&bНаш сайт: &6&l&nminevibe.easydonate.ru'
+    height: 0.3
+  actions: {}

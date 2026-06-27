@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 92.36.46.25
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1781343029953
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1781608131463
+  login: 1781607353925
+money: '342.1460868471488863'
+last-account-name: Miriksd
+lastlocation:
+  world: f0a13dc8-0cd6-41fd-bbdf-d247a9410625
+  world-name: spawn
+  x: 0.49833885279024015
+  y: 52.0
+  z: -31.589884442014938
+  yaw: -359.9096374511719
+  pitch: 6.275219440460205
+logoutlocation:
+  world: 50a8b4d9-ba34-46b3-841b-0302f0011cf2
+  world-name: test
+  x: 104.39815228698444
+  y: 9.619130906753611
+  z: 149.78067042707883
+  yaw: 319.0477294921875
+  pitch: 17.85005760192871
